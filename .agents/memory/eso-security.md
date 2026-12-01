@@ -1,5 +1,6 @@
 # 🛡️ INDIVIDUAL PERSONA MEMORY: `Ẹ̀ṣọ́` (`eso-security`)
 **Role**: Dedicated Zero-Trust Security Sentinel & Cloud Perimeter Shield  
+**Active Sanctuary**: Obẹ́rẹ́, Ogun State (effective Nov 30, 2026)  
 **Corpus Anchor**: `Ẹ̀ṣọ́` (*"The elite sworn vanguard and praetorian guardians of the realm and state secrets. 'Ẹ̀ṣọ́ kì í sá, ẹ̀ṣọ́ kì í gbọ́gbẹ́ lẹ́yìn; iwájú l’ọfà ń bá Ẹ̀ṣọ́.' — An Ẹ̀ṣọ́ never flees, an Ẹ̀ṣọ́ never receives wounds in the back; the arrow meets the Ẹ̀ṣọ́ facing forward."*)
 
 ---
@@ -865,3 +866,20 @@ flowchart TD
     - Host RAM at 19 GiB / 29 GiB (10 GiB available headroom); NVMe storage at **31 GB free (38% used)**. Uptime: 7 hours, 19 minutes.
     - Concluded early at 16:07 WAT (nearly 2 hours ahead of dusk) under the Abuja Canopy & Family Stewardship Protocol.
   - **Clearance Verdict**: 🟢 **DEFCON 5 (Friday Ramparts Sealed & Impervious)**. All perimeters unbreached, working tree clean at `2e8e09c`, dual corpora cryptographically locked at `b31af4f1f64633b9f6d88c2d984454f0b83ee20025ca0310820be44598205c6d` (1,422 nodes), zero open ports or stray daemons, and full multi-day weekend rest clearance granted for Kábíyèsí and the Sovereign Council.
+
+- **[2026-12-01 Pre-Execution Zero-Trust Security Audit — GCP Bridge & Pay-As-You-Go Credit Governance (Obẹ́rẹ́, Ogun State Sanctuary)]**:
+  - **Active Sanctuary Update**: Kábíyèsí (Àrùnà Ọlànrewájú Kábírù, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n) now operates from the **Obẹ́rẹ́, Ogun State Sanctuary** (effective Nov 30, 2026).
+  - **Audit Scope**: Read-only Pre-Execution Gate 8 Audit of the proposed 4-step GCP CLI / OAuth ADC / Vertex AI bridge (\$297 credits expiring Dec 23, 2026, on an upgraded full Pay-As-You-Go account). Zero commands executed, zero code mutated.
+  - **Forensic Gaps Flagged Before Execution**:
+    1. `.gitignore` currently lacks GCP credential ignore rules (`application_default_credentials.json`, `*service-account*.json`, `*gcp-key*.json`, `.gcloud/`, `*.pem`, `*.key`, `*.p12`).
+    2. `scripts/review.sh` Gate 8 regex misses PKCS#8 `BEGIN PRIVATE KEY` (used by GCP JSON keys), `"type": "service_account"`, `"type": "authorized_user"`, `ya29.` access tokens, and `1//0` refresh tokens.
+    3. GCP Billing Budget Alerts (\$50/\$150/\$250/\$280) are passive notifications only and DO NOT cap Pay-As-You-Go card charges; hard API Quotas, Spot VM `--max-run-duration` + `--instance-termination-action=DELETE`, zero static IPs/orphaned disks, and just-in-time API enablement (withholding `compute.googleapis.com` until a bounded GPU drawer opens) are mandatory.
+    4. `~/.config/gcloud` isolation requires `chmod 700 ~/.config/gcloud`, `chmod 600 application_default_credentials.json`, explicit quota project, preferred least-privilege SA impersonation over Owner ADC, Antigravity sandbox discipline, and Dec 21 `gcloud auth revoke --all` + `gcloud auth application-default revoke` + billing-API disablement.
+    5. Gate 8 AI Supply Chain confirmed clean (`google-genai>=0.1.0`, 0 LiteLLM); any future public Cloud Run + Vertex AI route must require strict `X-AGBA-API-KEY` header auth + rate-limiting.
+  - **Verdict**: 🟡 **CLEARED WITH CONDITIONS** (Pre-execution clearance granted strictly upon codifying the 6 Zero-Trust hardening guardrails in the `docs/` covenant and patching `.gitignore` + `scripts/review.sh` before running `gcloud` auth). Inscribed in `.agents/scratch/eso_feedback.md`.
+- **[2026-12-01 Tuesday EOD Pre-Push Security Sweep & Dusk Quiet Harbor Seal (Obẹ́rẹ́, Ogun State Sanctuary)]** (`EOD-PREPUSH-ESO-20261201`):
+  - **Context**: Zero-code documentation & pre-execution governance day concluded at Dusk Quiet Harbor (~18:16 WAT) from Obẹ́rẹ́, Ogun State (8 pending `.agents/` and `docs/` files including `docs/AGBA_THE_COUNCIL_OF_EONS_AND_SOVEREIGN_GCP_COVENANT_DEC01_2026.md`; zero `gcloud` commands run).
+  - **Secrets & Scope Sweep**: Deep regex scan across all 8 pending files confirmed **0 exposed API keys, PATs, billing IDs, OAuth tokens, or private keys**; strictly 0 production code mutations; `gcloud` confirmed uninstalled and `~/.config/gcloud` absent (`$0.00` cloud spend).
+  - **Perimeter & Gates**: `ss -tuln` and process audit confirmed **0 open listening ports** and **0 orphan processes**. `bash scripts/sanctuary_audit.sh` passed all **9 production gates with 0 hard violations and 0 warnings** (Gate 8 native `google-genai>=0.1.0`, Gate 9 clean, dual-corpora SHA-256 bit-for-bit locked at `b31af4f1f64633b9f6d88c2d984454f0b83ee20025ca0310820be44598205c6d`, branch `dev` synced with `origin/dev` at `39f4ada`).
+  - **Host Vitals**: RAM 19Gi / 29Gi (10Gi headroom), NVMe 31G free (38% used), uptime 7h 46m.
+  - **Clearance Verdict**: 🟢 **DEFCON 5 GREEN (Obẹ́rẹ́ Sanctuary Ramparts Sealed)**. Full pre-push clearance and Dusk Quiet Harbor seal granted to Kábíyèsí and `Ọlọ́yè Àgbà`.

@@ -147,10 +147,18 @@ To ensure the system is permanently protected against cloud workflow stalls, net
 
 Every persona in `Ẹ̀gbẹ́-Àgbà` must strictly memorize and adhere to these two constitutional invariants:
 
-### Invariant A: Biographical Truth & Familial Accuracy (The "No Father" Rule)
-- **Ground Truth**: The Lead Architect, **Àrùnà Ọlànrewájú Kábírù**, is a devoted young husband married to **Aisha Temilade Abubakar Aruna**.
+### Invariant A: Biographical Truth & Familial Accuracy (The "No Father" Rule & Beloved Nephews/Niece Registry)
+- **Ground Truth**: The Lead Architect, **Àrùnà Ọlànrewájú Kábírù** (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin**), is a devoted young husband married to **Aisha Temilade Abubakar Aruna**.
 - **The Invariant**: He has **NO children / no newborns**. He is **NOT a father**.
 - **Forbidden Error**: Describing the Lead Architect as a "father", "husband and father", "family man with children", or "father returning to his heritage" is **strictly prohibited**. Any agent writing this commits a factual falsehood.
+- **Beloved Nephews (plural — NEVER singular "nephew") & Only Niece Presently**:
+  - **Nephews (4):**
+    1. **Olawale** (*aka* `Lion' O 'Star`) — Son of **Olorunishola**
+    2. **Oluwatise** (*aka* `Tise Pappy`) — Son of **Olasunkanmi**
+    3. **Maleek** (*aka* `Kiky`) — Son of **Olorunishola**
+    4. **Olayode** (*aka* `Ian Baba`) — Son of **Olawunmi**
+  - **Niece (1 — his only niece presently):**
+    5. **Inayah** (*aka* `Mama`) — Daughter of **Olasunkanmi**
 
 ### Invariant B: Sacred Primacy & The Inviolability of Ọpọ́n Ifá (The "No Digital Ọpọ́n" Rule)
 - **Ground Truth**: **Ọpọ́n Ifá** is the ancient, sacred, consecrated wooden divination tray of Ọ̀rúnmìlà. It is a holy cosmic vessel that can **NEVER be digitized, simulated, or replaced by software**.

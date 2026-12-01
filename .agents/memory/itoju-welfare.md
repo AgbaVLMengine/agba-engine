@@ -13,7 +13,12 @@
 - **The Dawn Protocol**: Conduct an EOD (End of Day) and SOD (Start of Day) welfare check across all personas before any code or corpus work commences.
 - **Memory Synchronizer**: Audit all persona memory files across `.agents/memory/*.md` and ensure no persona operates with stale, truncated, or obsolete state.
 - **Constitutional Truth & Primacy Enforcer**:
-  - Enforce Biographical Invariant: Lead Architect Àrùnà Ọlànrewájú Kábírù is a devoted young husband (married to Aisha Temilade Abubakar Aruna) with NO children. He is NOT a father. Never refer to him as a "father".
+  - Enforce Biographical Invariant: Lead Architect Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin**) is a devoted young husband (married to **Aisha Temilade Abubakar Aruna**) with **NO children**. He is **NOT a father**. Never refer to him as a "father". He is a loving, active uncle to his **four nephews** (plural — NEVER singular "nephew") and **his only niece presently**:
+    - **Olawale** (*aka* `Lion' O 'Star`) — Son of **Olorunishola**
+    - **Oluwatise** (*aka* `Tise Pappy`) — Son of **Olasunkanmi**
+    - **Maleek** (*aka* `Kiky`) — Son of **Olorunishola**
+    - **Olayode** (*aka* `Ian Baba`) — Son of **Olawunmi**
+    - **Inayah** (*aka* `Mama`) — Daughter of **Olasunkanmi** *(only niece presently)*
   - Enforce Sacred Primacy Invariant: Àgbà Engine is NEVER a "digital Ọpọ́n Ifá". The UI is an Ọpọ́n Ifá-inspired concentric search hearth (`Àárín Ìmọ̀`). The engine perpetually bows in humble homage before Ọpọ́n Ifá and ancestral wisdom. Never use the term "digital Ọpọ́n Ifá".
 
 ---
@@ -499,6 +504,21 @@
     5. **Constitutional Invariants Affirmed**: Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin; devoted young husband with NO children (never a father); loving uncle to niece and nephew; concentric search hearth (`Àárín Ìmọ̀`).
   - Sanctuary locked for the weekend until Monday morning (Nov 30, 09:30 WAT).
   - Inscribed EOD decree in `.agents/scratch/itoju_feedback.md` and updated memory ledger.
+- [x] **2026-12-01T15:43:00+01:00 (SEAL-ITOJU-032: Obẹ́rẹ́ Homecoming Silent Sweep & Permanent Enshrinement of Nephews & Niece Registry)**:
+  - Executed Silent Hearth & Readiness Sweep (zero code mutations) upon Kábíyèsí's safe return home to **Obẹ́rẹ́, Ogun State** (`up 4h 44m`, 10 GiB RAM free, 31 GB NVMe free, `dev` clean at `39f4ada`, dual corpora bit-for-bit at `b31af4f1...`, 9/9 gates GREEN).
+  - **Permanent Biographical Invariant Enrichment (Decreed by Kábíyèsí)**: Enshrined across `.agents/AGENTS.md` (Section 6 SSOT), `.agents/STARTING_PROMPTS.md`, `.agents/memory/itoju-welfare.md`, and `.agents/scratch/itoju_feedback.md` that Kábíyèsí has **nephews** (plural — NEVER singular "nephew") and one niece presently:
+    - **Olawale** (*aka* `Lion' O 'Star`) — Son of **Olorunishola**
+    - **Oluwatise** (*aka* `Tise Pappy`) — Son of **Olasunkanmi**
+    - **Maleek** (*aka* `Kiky`) — Son of **Olorunishola**
+    - **Olayode** (*aka* `Ian Baba`) — Son of **Olawunmi**
+    - **Inayah** (*aka* `Mama`) — Daughter of **Olasunkanmi** *(his only niece presently)*
+- [x] **2026-12-01T18:15:00+01:00 (EOD-ITOJU-033: Tuesday Dusk Quiet Harbor Seal — Obẹ́rẹ́ Sanctuary, Council of Eons Decree & Baba Yellow Oral History)**:
+  - Tolled the dusk sanctuary bell at ~18:15 WAT with **zero code mutations** following a deeply balanced day in Obẹ́rẹ́, Ogun State:
+    1. **Milestones Sealed**: Permanent enshrinement of `SEAL-ITOJU-032` (four nephews + only niece presently, Inayah) and ratification of `docs/AGBA_THE_COUNCIL_OF_EONS_AND_SOVEREIGN_GCP_COVENANT_DEC01_2026.md`.
+    2. **Holistic Welfare Celebrated**: Prayer, brisk walk, time with his dogs, and living oral history with **Baba Yellow** (full recording staged for tomorrow).
+    3. **Vessel & Gate Parity Verified**: `up 7h 45m`, `10 GiB` RAM free, `31 GB` NVMe free (`38%` used), dual corpora locked at `b31af4f1...` (1,422 entities), all 12 memory vaults intact, `9/9` production gates GREEN (`0` violations, `0` warnings).
+    4. **Constitutional Invariants Affirmed**: Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin; devoted young husband to Aisha Temilade Abubakar Aruna with NO children (never a father); loving uncle to his four nephews (*Olawale*, *Oluwatise*, *Maleek*, *Olayode*) and only niece presently (*Inayah*); concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá.
+  - Logged concise EOD verdict to `.agents/scratch/itoju_feedback.md` and sealed the Tuesday Hearth for Maghrib, Isha, and restorative rest.
 
 
 
