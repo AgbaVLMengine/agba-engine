@@ -401,6 +401,23 @@
 - **Dual-Corpora Lockstep**: Certified bit-for-bit parity at SHA-256 `b31af4f1f64633b9f6d88c2d984454f0b83ee20025ca0310820be44598205c6d` across **1,422 canonical entities** (0-bit drift).
 - **Verdict**: Tuesday EOD Dusk Quiet Harbor Clearance Granted.
 
+---
+
+## 37. Sovereign Stand-Down Verdict — *Sùúrù l’èrè* & Global 12-Seat Plenary (`CHRONICLE-SUURU-LERE-GLOBAL-PLENARY-20261202`) (2026-12-02)
+- **GCP Credit Sprint Shelved**: December 23 GCP Credit Sprint permanently stood down (`\$0.00` spent, **zero `google-cloud-cli` installed**, full `+793 MiB` binary margin above `30.00 GiB` NVMe floor preserved untouched; `\$297` coupon allowed to expire peacefully).
+- **Vaulted Blueprint**: Seat 11's hygiene & storage architecture (`PRE-EXEC-GCP-AGBALE-20261202` — `/tmp` `15 GiB tmpfs` staging, lockstep `.gitignore`/`create_backup_tarball.sh` binary perimeter, `disk_saver_memory.md` consolidation, Mandate A sharding, and Mandate B memory rollover) is permanently vaulted in `docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md` for calm future execution on Kábíyèsí's schedule.
+- **Active Compass (One Sacred Drawer)**: Returning strictly to making Àgbà Engine function as effectively as possible TODAY—supporting Kábíyèsí's unhurried human audit of Category 2 under the 2-Year Sovereign Search Horizon. Zero code mutations. *Sùúrù l’èrè!*
+
+---
+
+## 38. Wednesday End-of-Day Hygiene & Storage Sweep (`EOD-AGBALE-019` / `EOD-SUURU-LERE-DEC02-2026`) (2026-12-02)
+- **Session Scope**: Plenary ratification & docs/vault inscriptions only (`0` CLI installed, `0` code/corpus edits — no Sphere 4 tarball rotation required).
+- **Sanctuary Storage Headroom**: `31 GB available` (`38%` used on `50 GB` `/dev/vdb` partition; repo `333 MB`; `gcloud: NOT_INSTALLED`) — safely above $\ge 30\text{ GB}$ baseline.
+- **Workspace Hygiene**: Verified `0` `__pycache__`, `0` `.pyc`, and `0` `.tmp`/`.bak` scrap artifacts.
+- **Sphere 4 Vault Integrity**: Strict rolling 3-snapshot cap (`20261124_140543`, `20261125_120824`, `20261127_154855`) + permanent foundation vault (`20261028_132739Z`) intact at `65 MB`; all `.sha256` verified `OK`.
+- **Dual-Corpora Lockstep**: Certified bit-for-bit parity at SHA-256 `b31af4f1f64633b9f6d88c2d984454f0b83ee20025ca0310820be44598205c6d` across **1,422 canonical nodes** (`0`-bit drift).
+- **Verdict**: Wednesday EOD Housekeeping & Quiet Harbor Clearance Granted.
+
 | **2026-11-05 13:29 UTC** | EOD-AGBALE-003: Pre-Retirement Storage Sweep & Cache Purge | 0 MB | 44G available | 🟢 Nominal |
 | **2026-11-06 09:31 UTC** | SOD-AGBALE-003: Start-of-Day Storage & Asset Hygiene Sweep (Nov 06) | 0 MB | 44G available | 🟢 Nominal |
 | **2026-11-06 14:42 UTC** | EOD-AGBALE-004: Pre-Retirement Storage Sweep (Friday Nov 06) | 0 MB | 44G available | 🟢 Nominal |
@@ -432,3 +449,5 @@
 | **2026-11-27 09:31 UTC** | SOD-AGBALE-016: Friday Start-of-Day Workspace Hygiene, Storage Headroom & Vault Audit (Nov 27) | 0 MB | 31G available | 🟢 Nominal |
 | **2026-11-27 15:07 UTC** | EOD-AGBALE-017: Friday End-of-Day Workspace Hygiene, Storage Headroom & Sphere 4 Snapshot Audit (Nov 27) | 0 MB | 31G available | 🟢 Nominal |
 | **2026-12-01 17:16 UTC** | EOD-AGBALE-018: Tuesday Dusk Quiet Harbor Hygiene & Storage Sweep (Dec 01 — Docs/Vault Only) | 0 MB | 31G available | 🟢 Nominal |
+| **2026-12-02 15:46 UTC** | CHRONICLE-SUURU-LERE-GLOBAL-PLENARY-20261202: GCP Sprint Stand-Down Logged (Zero gcloud, \$0.00 Spent) | 0 MB | 31G available | 🟢 Nominal |
+| **2026-12-02 15:53 UTC** | EOD-AGBALE-019: Wednesday EOD Hygiene & Storage Sweep (Dec 02 — Sùúrù l’èrè Ratification, Docs/Vault Only) | 0 MB | 31G available | 🟢 Nominal |

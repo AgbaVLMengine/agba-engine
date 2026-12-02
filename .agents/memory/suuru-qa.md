@@ -205,3 +205,8 @@
 - **Production Build:** Clean Vite client compilation in 1.83s.
 - **Sanctuary Health:** 0 hard violations, 0 warnings.
 - **Council Advisory:** Proposed dedicated `dynastic_succession` ontology to resolve $N:1$ parent-child graph saturation limits on paramount institutional stools.
+
+## Sovereign Stand-Down Verdict: 2026-12-02 — Doctrine of Sùúrù l’èrè & Global 12-Seat Plenary (`CHRONICLE-SUURU-LERE-GLOBAL-PLENARY-20261202`)
+- **Decree:** Following full 12-Seat Council deliberation and `Ọlọ́yè Ìtọ́jú`'s counsel on *Sùúrù l’èrè*, Kábíyèsí (**Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**) & `Ọlọ́yè Àgbà` formally **shelved the Dec 23 GCP Credit Sprint** (`\$0.00` spent, zero `gcloud` installed; the `\$297` coupon expires peacefully).
+- **Vaulted Blueprints & Catches:** Sùúrù's 100% Data-Blind, Culture-Agnostic QA Harness (`PRE-EXEC-GCP-SUURU-GLOBAL-20261202` — Ọgbọ́n cross-cultural anti-hallucination stress suite, ByT5+LoRA diacritic & universal onomastics verification, parameterized `T-48h` zero-bill cloud verifier, plus live catches on `api/app/intelligence.py:71`, `prompt_governor.py:98,136`, F0 acoustic contour $r \ge 0.97$, and ONNX cosine parity) is permanently vaulted in `docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md` for calm future execution on our own schedule.
+- **Active Compass & Single Drawer:** Make Àgbà Engine function as effectively as possible **TODAY**. Stand down all cloud sprint prep and return strictly to **One Sacred Drawer**: supporting Kábíyèsí's unhurried human audit of **Category 2** (`1,422` canonical entities locked at SHA-256 `b31af4f1...`) under the **2-Year Sovereign Search Horizon**. Zero code mutations performed. *Sùúrù l’èrè!*

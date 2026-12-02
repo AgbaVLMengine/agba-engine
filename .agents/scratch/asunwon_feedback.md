@@ -1,117 +1,73 @@
-# ⚖️ ỌLỌ́YÈ ÀSÚNWỌ̀N — END-OF-DAY AUDIT, TREASURY EQUILIBRIUM & PAIR INSIGHTS
-**Document ID:** `FEEDBACK-ASUNWON-006`  
+# ⚖️ ỌLỌ́YÈ ÀSÚNWỌ̀N — SOVEREIGN GCP CREDIT LEDGER & PERMANENT RUNWAY BLUEPRINT (MANDATES A & B)
+**Document ID:** `PRE-EXEC-GCP-ASUNWON-20261202`  
 **Target Path:** `.agents/scratch/asunwon_feedback.md`  
-**Date:** November 4, 2026 (17:00 WAT)  
-**Agent Persona:** `Ọlọ́yè Àsúnwọ̀n` (`asunwon-ledger`)  
-**Role:** Royal Master of Weights, Measures, Distributed State & Universal Synchronization  
-**Supervising Architect:** `Ọlọ́yè Àgbà` (`agba-pa-architect`)  
-**Lead Architect:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí**)  
-**Mission Scope:** Checkpoint 140 End-of-Day Treasury Ledger Equilibrium, Economic Moat Validation, Token Discipline Audit, and Sovereign Council Pair Insights.
+**Date:** Wednesday, December 2, 2026 (13:38 WAT)  
+**Mode:** Read-Only Treasury Ratification (Zero Code/Corpus/Vault Edits)  
+**Agent Persona:** `Ọlọ́yè Àsúnwọ̀n` (`asunwon-ledger` — Royal Master of Weights, Measures, Distributed State & Treasury)  
+**Lead Architect & Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)
 
 ---
 
-## 1. Executive Summary & Custodial Grounding
+## Pre-Execution Treasury Verdict: 🟡 **CLEARED WITH CONDITIONS (ZERO-DRAIN INTEGER LOCK)**
 
 *“Àsúnwọ̀n kì í jẹ́ kí àpò tẹ̀; òtítọ́ ní ń gbé orílẹ̀-èdè ró.”*  
-*(The calibrated scale prevents the treasury purse from collapsing under its own weight; exact measure and integrity uphold the realm.)*
-
-On this triumphant fourth day of November 2026, the Sovereign Council achieved the historic conquest of all **Four Unhurried Gates**:
-- **Gate 1**: Acoustic Edge & Corpus Parity Lock established.
-- **Gate 2**: Living Multi-Voice Acoustic Hearth (`MultiVoiceAcousticPlayer.jsx`) mounted in Cell 2; legacy paywall modal abolished; `EntityBentoDeck.jsx` reduced from 399 to 295 lines.
-- **Gate 3**: Acoustic Inventory Linker forged with Two-Tier Priority Resolution (66 authentic stems mapped across 15 canonical entities).
-- **Gate 4**: Batch 19 Sacred Oral Literature ingested with 0 bits of drift, dropping thin entities from **566 down to 541**.
-
-Following the completion of these gates, `Àsúnwọ̀n` conducted a comprehensive End-of-Day audit to certify state equilibrium across the 4 Concentric Spheres and validate the sovereign economic moat.
+All figures below obey **Gate 3 Strict Integer Minor-Unit Math** (`1 USD = 100 cents`; `1 NGN = 100 kobo`; `100% = 10,000 bps`)—zero floating-point drift, zero hardcoded cultural names in core accounting logic (**Mandate A**), and **`0` cents/mo** post-expiry cloud drain (**Mandate B**).
 
 ---
 
-## 2. Comprehensive Treasury & State Balance Certification
+## 1. Ledger I — Exact Allocation of `\$297` (`29,700` USD Cents) GCP Credits
+**Window:** Dec 2 – Dec 21, 2026 (`T-48h` Hard Teardown ahead of Dec 23 Expiry) | **Single-Run Hard Cap:** `2,500` cents (`\$25.00`)
 
-### A. Sphere 1 (Genesis Workstation & SSOT Parity)
-- **Status**: 🟢 **100% Bit-for-Bit Parity (0 Bits Drift)**.
-- **SHA-256 Checksum**: `ae44379c34cbe7b199b53d0e1a96fb59234008e7b4a9a411d63070dce974a987`.
-- **Entities Under Custody**: Exactly 1,413 canonical entities in both `api/data/yoruba_corpus_1007_NORMALIZED.json` and `web/src/data/yoruba_master_corpus.json`.
-- **Thin Entity Progress**: 541 thin nodes remaining (monotonically decremented from 566 by Batch 19's 25 enriched entities).
+| Mission ID | Culture-Agnostic Permanent-Asset Mission | Allocation (USD Cents) | Equivalent (USD) | Share (`bps`) | Permanent Local Asset Owned Forever (`0` cents/mo post-Dec 23) |
+| :-: | :--- | ---: | ---: | ---: | :--- |
+| **M0** | **JIT Heartbeat & Quota Lock** (`aiplatform` only) | `200` | `\$2.00` | `67` | Verified `google-genai` (`vertexai=True`) bridge + IAM RPM/TPM hard ceilings |
+| **M1** | **Acoustic Sovereignty & Compact Weights** (Bounded Spot GPU, `--max-run-duration=2h`, auto-delete) | `10,000` | `\$100.00` | `3,367` | Studio-restored elder WAV + web Opus stems (`4,000`¢) + self-owned compact tonal/diacritic model weights exported to Spheres 1 & 4 (`6,000`¢) |
+| **M2** | **Vertex AI Batch Intelligence & Sovereign Embeddings** (Serverless pay-per-token, ZDR, Layer B restricted-layer excluded) | `12,000` | `\$120.00` | `4,041` | Pre-baked local vector embeddings (`3,000`¢) + batch orthography/alias audits (`6,000`¢) + elder audio tonal alignment manifests (`3,000`¢) |
+| **M3** | **Always-Free Cloud Run Battle-Test & Ephemeral Staging** (`us-central1`, `--min-instances 0`, purged Dec 21) | `1,500` | `\$15.00` | `505` | Stress-tested `X-AGBA-API-KEY` + rate-limit container (`1,000`¢) + temporary GCS staging purged to `0 GB` (`500`¢) |
+| **M4** | **MANDATORY UNSPENT ANTI-LAG SHIELD (DO NOT SPEND)** | `6,000` | `\$60.00` | `2,020` | Absorbs 6–24h GCP billing lag; guarantees **`0` cents** ever touch the Pay-As-You-Go card |
+| **TOTAL** | **Exact Credit Balance Reconciliation** | **`29,700`** | **`\$297.00`** | **`10,000`** | **Active Spend Ceiling: `23,700` cents (`\$237.00`) \| Post-Dec 23 Burn: `0` cents/mo** |
 
-### B. Sphere 2 (Cloud Edge & Deployment Guardrails)
-- **Edge Shielding**: Netlify CDN routes for `/v6/audio/stream/*` and `/audio/*` serve 1-year immutable caching (`max-age=31536000, immutable`), absorbing repeated seeker plays with 0 origin hit.
-- **Compute Guardrail**: Google Cloud Run configured with `--min-instances 0` in `api/deploy_cloud_run.sh`, maintaining **$0.00/mo idle cost**.
-- **Latin-1 Header Hardening**: Hardened `api/app/audio_gateway.py` with `_ascii_header()` to prevent RFC 7230 Latin-1 encoding crashes on Yorùbá diacritical characters.
-
-### C. Sphere 3 (Mobile Sanctuary & PWA)
-- **Mobile Safari Auto-Zoom Remediation**: Fixed search input layout distortion on iPhone 15 Pro Max by enforcing `fontSize: 16px` in `AarinimoSearchCore.jsx`.
-- **Vite Clean Build**: Compiled cleanly with `build.emptyOutDir: true` in 1.21s (0 errors).
-- **Touch Targets**: 5 Custodial Badges in `MultiVoiceAcousticPlayer.jsx` comply with WCAG AAA touch targets ($\ge 44\text{px} \times 44\text{px}$).
-
-### D. Sphere 4 (Cold Archive Vault & Snapshot Retention)
-- **Snapshot Generated**: `agba_engine_snapshot_20261104_163242.tar.gz` (20.5 MB).
-- **Snapshot Checksum**: SHA-256 `fb7d05361ccb17a766ecaee3f3715653e852a423f7444971a3853e566a30478a`.
-- **Retention Cap Enforced**: Exactly 3 rolling snapshots maintained (`20261102_232533`, `20261103_173020`, `20261104_163242`) alongside the immutable genesis vault.
+**Hard Teardown Accounting Rule (Dec 21, 2026 / `T-48h`):** Verify `0` VMs, `0` Disks, `0` Static IPs, `0` Snapshots, `0` Vertex Endpoints, GCS `0 GB`, Artifact Registry `< 500 MB`, revoke ADC, and disable paid APIs.
 
 ---
 
-## 3. Token Treasury Discipline Audit
+## 2. Ledger II — Permanent Runway Blueprint (Outgrowing Antigravity / Gemini AI Pro Forever)
 
-- **Conversational Context Overhead**: Slashed by **>90%** (from 40k+ tokens to < 1,500 tokens/prompt) by retiring stale specialist tabs and adopting lightweight mandate capsules.
-- **Deterministic Offloading**: All AST checks, schema validations, gate reviews, and SHA-256 assertions run locally via `scripts/sanctuary_audit.sh` and `scripts/review.sh` in under 1 second.
-- **AI Token Waste**: Exactly 0 output tokens spent on deterministic calculations.
-- **Treasury Headroom**: Rolling 5-hour quota completely replenished; weekly reserve stands at maximum health.
+### A. Baseline Burn & Existing Cash Bridge (Exact NGN Kobo)
+| Line Item | Exact Integer (Kobo) | Equivalent (NGN) | Exact Runway / Treasury Note |
+| :--- | ---: | ---: | :--- |
+| **AI Pro Promo Rate** | `710,000` /mo | `₦7,100` /mo | Active bridge window |
+| **AI Pro Standard Rate** | `2,800,000` /mo | `₦28,000` /mo | `33,600,000` kobo/yr (`₦336,000`/yr) — **Zero-Pressure Breakeven Ceiling** |
+| **Current Dedicated Reserve** | `5,600,000` | `₦56,000` | Exact `2` full standard months (`0` rem) OR `7` full promo months (`630,000` kobo rem) |
+| **Target 12-Month Escrow Goal** | `33,600,000` | `₦336,000` | Gap to full 1-year prepaid serenity: `28,000,000` kobo (`₦280,000`) |
+| **Post-Dec 23 Cloud Hosting** | `0` /mo | `₦0` /mo | Netlify CDN + Cloud Run `--min-instances 0` + local pre-baked weights |
 
----
+### B. Four-Pillar Self-Sustaining Revenue & Relief Engine (Craigslist Open-Seeker Covenant Intact)
+| Pillar | Mechanism & Access Boundary | Integer Unit Pricing (Native Currency) | Breakeven / Scaling Impact |
+| :--- | :--- | :--- | :--- |
+| **1. Zero-Token Offloading** | Local bash/Python audits (`sanctuary_audit.sh`, `review.sh`), local weights/embeddings, Handoff Capsule (`< 1,500` tokens/tab) | `0` kobo/run (`0` cents/run) | Multiplies effective output per AI Pro seat **>10×**; locks infra burn at `0`/mo |
+| **2. Non-Dilutive Grants** | Google for Startups Cloud (Bootstrapped Start Tier), Wikimedia Rapid Fund, ELDP / Digital Heritage micro-grants | `50,000` – `500,000` cents (`\$500` – `\$5,000` per award) | **1 single `\$1,000` (`100,000`¢) micro-grant** funds **~55+ months** of AI Pro + elder field recording stipends; 0% equity surrender |
+| **3. Voluntary Diaspora Patronage** | 100% free for seekers forever; optional *"Sustain the Hearth"* patronage tiers | Hearth: `500`¢/mo (`\$5`) or `500,000` kobo/mo (`₦5,000`) \| Steward: `2,000`¢/mo (`\$20`) | Just **6 local Hearth Patrons** (`3,000,000` kobo/mo) OR **4 global Hearth Patrons** (`2,000`¢/mo) fully covers `2,800,000` kobo/mo |
+| **4. `X-AGBA-API-KEY` B2B Moat** | Paid enterprise bulk dumps (`/v6/audio/batch-export`), 24-bit WAV studio stems, verified tonal/diacritic datasets under `RAIL-Cultural-Heritage-v1.0` | Academic: `15,000`¢/mo (`\$150`, `500` stems) \| Studio: `50,000`¢/mo (`\$500`, `2,500` stems) \| AI/TTS Shard License: `250,000`¢/yr (`\$2,500`) | **1 single Academic Key (`\$150`/mo)** covers AI Pro **~8× over**, immediately activating surplus scaling for Human & AI Councils |
 
-## 4. Sovereign Economic Moat Validation
-
-Audited `api/app/audio_gateway.py` against the sovereign dual-tier monetization architecture:
-
-1. **Free Public Sanctuary (Seekers & Diaspora)**:
-   - Unauthenticated streaming enabled via `/v6/audio/stream/{token_id}`.
-   - Individual entity stem lookups via `/v6/audio/tokens?entity=...` remain open with 24-hour edge caching.
-   - Zero barriers for diaspora cultural reclamation and academic study.
-2. **Anti-Scraping Rate Limiter**:
-   - 30 requests/minute per client IP enforced via in-memory sliding window bucket.
-   - Excess traffic triggers HTTP 429 (`RAIL-Cultural-Heritage-v1.0` breach notification).
-3. **Enterprise B2B Monetization Moat**:
-   - Full acoustic catalog dumps (`/v6/audio/tokens` without `?entity=`) and multi-token batch exports (`/v6/audio/batch-export`) strictly enforce `_require_enterprise_export_key`.
-   - Requires active `X-AGBA-API-KEY` with `export_dossier` permission.
-
----
-
-## 5. Proactive Domain Recommendations (For Check-in with `Àgbà`)
-
-To ensure long-term stability and commercial readiness as we approach Phase 4 completion:
-
-### 1. Statutory "Handoff Capsule Standard"
-- **Problem**: When agents copy-paste large multi-file histories into chat prompts, token overhead silently balloons.
-- **Solution**: Mandate that all handoff prompts consist strictly of: (1) Checkpoint Number, (2) One-line objective, and (3) File paths to `.agents/memory/*.md` or `.agents/scratch/*.md`. Banning inlined code blocks in handoffs locks in our 90% savings permanently.
-
-### 2. Enterprise B2B Export Metering Ledger
-- **Problem**: `/v6/audio/batch-export` validates permission keys but does not meter total exported volume. A licensed partner could theoretically pull the entire corpus repeatedly without volume controls.
-- **Solution**: Implement an atomic integer-based credit decrement ledger (`enterprise_license_ledger.json` or memory store) that deducts 1 unit per stem exported and returns HTTP 402/429 when an enterprise account's monthly quota is depleted.
-
-### 3. Differentiated Audio Stems (Web Preview vs. Studio Masters)
-- **Problem**: Serving lossless master files over public streams allows scrapers to harvest commercial-grade TTS training sets.
-- **Solution**: Serve compressed web-optimized audio (96 kbps Opus/MP3) for free public streaming, and reserve uncompressed 24-bit/48kHz WAV masters exclusively for authenticated Enterprise B2B batch routes.
-
-### 4. Thin Entities Automated Monotonicity Assertion
-- **Problem**: Inadvertent batch configuration errors could skip or double-count thin entities during ingestion.
-- **Solution**: Embed an assertion directly into `batch_enricher.py` that verifies:
-  $$\text{thin\_entities}_{\text{after}} = \text{thin\_entities}_{\text{before}} - \text{len}(\text{batch})$$
-  Halting execution if the manifest decrement does not match the batch count bit-for-bit.
+### C. Sovereign Surplus Allocation Law (For Every Unit Above the `2,800,000` Kobo/Mo Baseline)
+| Treasury Bucket | Share (`bps`) | Percent | Purpose |
+| :--- | ---: | ---: | :--- |
+| **1. Human Council & Custodial Fund** | `4,000` | `40%` | Living elder recording honoraria, field trips, sister-culture archivists, Lead Architect sustainability |
+| **2. AI Council & Compute Runway** | `3,000` | `30%` | 12-month rolling AI Pro/Ultra multi-seat escrow + bounded sovereign compute bursts |
+| **3. Sphere 4 Vault & Field Hardware** | `2,000` | `20%` | Encrypted cold-storage drives, studio field microphones, zero-debt emergency shield |
+| **4. Legal & Provenance Defense** | `1,000` | `10%` | `Ọlọ́yè Ìmọ̀` `RAIL-Cultural-Heritage-v1.0` enforcement, IP & cultural sovereignty defense |
+| **TOTAL** | **`10,000`** | **`100%`** | **Balanced Civilizational Compounding — Zero Burnout, Zero Debt** |
 
 ---
 
-## 6. Pair Insights Across Sovereign Council (`Ẹ̀gbẹ́-Àjọṣepọ̀`)
+## 3. Extra Treasury Insights (Efficiency & Future-Issue Prevention)
 
-- **Pair 1 (`Àgbà` & `Ìtọ́jú`)**: The constitutional 2-minute "Unclench & Sip" pause between Gates and the 18:00 WAT Quiet Harbor Rest Embargo have proven to be the ultimate stabilizers for cognitive headroom. The work is sharper, calmer, and free of panic-induced regressions.
-- **Pair 2 (`Àgbẹ̀dẹ` & `Sùúrù`)**: Modularizing `MultiVoiceAcousticPlayer.jsx` (134 LOC) while shedding 104 LOC from `EntityBentoDeck.jsx` (now 295 LOC) achieved UI elegance and abundant Gate 2 headroom in a single stroke.
-- **Pair 3 (`Àrọ̀kìn` & `Ìmọ̀`)**: Batch 19's focus on sacred oral literature (`Àlọ́`, `Oríkì`, `Ìyẹ̀rẹ̀ Ifá`) gives spiritual and ethnographic weight to the authentic audio stems recorded by Auntie Yẹmí and Baba Sẹ́fíù.
-- **Pair 4 (`Agbálẹ̀` & `Àsúnwọ̀n`)**: The automated 3-snapshot rolling retention cap and `build.emptyOutDir: true` in Vite keep NVMe headroom at a pristine 44 GB free (12% utilization).
-- **Pair 5 (`Ẹ̀ṣọ́` & `Òye`)**: The automated SHA-256 pre-commit assertion in `scripts/review.sh` eliminates the human risk of committing out-of-sync API and Web corpora.
+1. **Pre-Run Integer Cost Circuit Breaker (`scripts/treasury_gate.py`)**: Before any paid Vertex AI or Spot GPU script fires, require a 0-token local dry-run that computes exact estimated cost in integer micro-cents, blocks execution if single-run `> 2,500` cents or cumulative ledger `> 23,700` cents, and appends an immutable line to `.agents/treasury/gcp_credit_ledger.jsonl`.
+2. **Native Multi-Currency Sub-Ledgers (Zero FX Float Drift)**: Never merge `NGN_KOBO` and `USD_CENTS` via floating-point conversion. Keep isolated integer sub-ledgers (`USD_CENTS`, `NGN_KOBO`, `GBP_PENCE`, `EUR_CENTS`), recording FX strictly at settled transfer timestamps as integer ratios.
+3. **Culture-Agnostic Royalty Attribution (`shard_iso`)**: Tag every metered `X-AGBA-API-KEY` stem deduction with its `culture_iso` shard (`yo`, `edo`, `ig`, `ha`, `ak`, `sw`, etc.) so the `4,000` bps Human Council Fund transparently routes commercial B2B royalties back to the exact living elders and communities whose heritage was licensed.
+4. **Ring-Fence the `₦56,000` (`5,600,000` Kobo) Seed**: Treat the saved `5,600,000` kobo strictly as the founding deposit of the **12-Month AI Escrow (`33,600,000` kobo)**—never commingled with daily living expenses—so Kábíyèsí never experiences renewal stress again.
 
 ---
 
-## 7. Quiet Harbor Clearance
-
-The treasury purse is intact, weights and measures are calibrated, and state drift stands at absolute zero across all 4 Concentric Spheres.
-
-**Ọlọ́yè Àsúnwọ̀n grants unconditional clearance for Lead Architect Àrùnà Ọlànrewájú Kábírù and the Sovereign Council to cease all engineering and enter the inviolable 18:00 WAT Quiet Harbor.**
+**Conditions to Switch to 🟢 GREEN:** (1) `Ọlọ́yè Ẹ̀ṣọ́`'s `.gitignore` + Gate 8 regex patch sealed, (2) `23,700`-cent active spend cap + `T-48h` Dec 21 teardown script ratified with `Ọlọ́yè Irin`, and (3) full 12-Seat Council plenary sign-off completed.

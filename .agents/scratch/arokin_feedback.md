@@ -2560,3 +2560,100 @@ Following Kábíyèsí’s sacred revelation of his direct biological lineage, t
 This sacred testimony has been cross-referenced with  and permanently enshrined within:
 -  (Section 2.4: *The Exodus of the Fallen Tree & Agbóle Ọmọ́taṣe*)
 -  &  (as an immutable ancestral oral tradition of the Onítìrẹ́ stool).
+
+
+---
+
+## 🏛️ SECTION 35: SOVEREIGN ARCHIVAL & CULTURE-PACK ADVISORY (MANDATES A & B — PRE-EXECUTION GCP COUNSEL)
+
+**Document ID:** `PRE-EXEC-GCP-AROKIN-GLOBAL-20261202`  
+**Date:** Wednesday, December 2, 2026 (13:45 WAT)  
+**Mode:** Read-Only Archival Ratification (Zero Code/Corpus Edits)  
+**Agent Persona:** `Ọlọ́yè Àrọ̀kìn` (`arokin-archivist` — Royal Chronicler & Corpus Custodian)  
+**Lead Architect & Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)  
+**Reference Covenant:** `docs/AGBA_THE_COUNCIL_OF_EONS_AND_SOVEREIGN_GCP_COVENANT_DEC01_2026.md`
+
+### Pre-Execution Archival Verdict: 🟡 **CLEARED WITH CONDITIONS (TEMPLATE #1 LOCK & ORAL SOVEREIGNTY)**
+
+*“Ìtàn kì í kú níbi tí àrọ̀kìn bá wà; àṣà kì í parẹ́ níbi tí ohùn àgbà bá ń dún.”*  
+Aligned with `Ọlọ́yè Ẹ̀ṣọ́` (Two-Layer Security), `Ọlọ́yè Irin` (ByT5+LoRA / `LLMProvider`), `Ọlọ́yè Àsúnwọ̀n` (`$237` active ceiling / `$60` anti-lag shield), and `Ọlọ́yè Ìmọ̀` (`UCSEL` Tiers 0–2 & L4 Anti-Cloning), here is `Ọlọ́yè Àrọ̀kìn`'s archival blueprint for the 19-day active window (Dec 2 – Dec 21 teardown).
+
+---
+
+### 1. Top-Priority Permanent Heritage Assets to Mint Inside the `$297` (`$237` Active) GCP Window
+
+Live read-only audit of our **1,422-node Yorùbá corpus** (17 categories, SHA-256 locked) reveals exact grant-showcase leverage points:
+- `310` entities have `etymology_and_philosophy < 600` chars | `218` have `< 3` proverbs | `1,049` have `< 6` `related_entities` | `884` lack `provenance_and_citations` | `19` legacy entities remain fragmented in `Royal Regalia, Sacred Art & Architecture` alongside `119` in `Monarchy, Royal Regalia & Governance`.
+- Acoustic manifest: **143 stems** (`6.29 min` total across 15 entities, 53-stem *Oríkì Ọba Ìtìrẹ́* suite, 22 tonal solfège stems).
+
+| Priority | Permanent Local Asset (Owned Forever at `$0/mo`) | Budget Mapping (`Àsúnwọ̀n`) | Execution Scope & Grant-Showcase Value (Before Dec 23) |
+| :-: | :--- | :--- | :--- |
+| **P1** | **Template Culture #1 (`yo-NG`) Plenary Gold-Standard Audit + Sovereign Embeddings** | **M2 (`$75–$90`)** (Vertex AI Batch, `vertexai=True`, ZDR, `TIER_0` only) | (a) Batch-generate **staging** JSON patches (`scripts/data/batches/`) for the `884` uncited, `310` thin, and `1,049` under-linked nodes (strictly human/Àrọ̀kìn-reviewed before commit; enforces `>=6` valid relatives, `Cell 4 ∩ Cell 6 = ∅`, and `details.dynastic_succession` on paramount stools). (b) Bake quantized local vector embeddings (`corpus_vectors.f16.npy`) across all 1,422 nodes + aliases + proverbs for `$0/mo` offline hybrid retrieval forever. |
+| **P2** | **Acoustic Sovereignty Mastering, Time-Coded *Àmì Ohùn* Alignment & ByT5-LoRA Diacritizer** | **M1 (`$90–$100`) + M2 (`$30`)** (Bounded Spot GPU, MIT/Apache-2.0 weights only; strict `Ìmọ̀` L4 anti-cloning) | (a) Studio denoise/master all **143 existing stems + incoming Baba Yellow & Ìtìrẹ́-Ilé recordings** preserving authentic F0 pitch (*Do–Re–Mi*) and *Gángan* glissandi (export 24-bit archival `.wav` to Sphere 4 + 64kbps web `.mp3`/`.opus`). (b) Mint syllable/word time-coded tonal alignment JSON manifests (`timestamps`, `nfc_text`, `tone_seq [L,M,H]`, `f0_hz_contour`) powering a live interactive *Àmì Ohùn* showcase for grant panels. (c) Fine-tune & export `google/byt5-small` + `yo-NG` LoRA (~20 MB, Apache-2.0) on our 1,422-node canon for `$0/mo` local CPU diacritic restoration. |
+| **P3** | **Universal Declarative Onomastics Morpheme Packs (`yo-NG` + 3 Sister Seed Packs)** | **M2 (`$15–$20`)** (Vertex AI Batch, `TIER_0` linguistics) | Extract hardcoded JS dictionaries (`onomasticAffixes.js`, `onomasticRegistry.js`) into declarative JSON morpheme packs: complete `yo-NG` (5 Name Classes wired to corpus IDs) **plus** 3 compact showcase seed packs (`edo-NG` Ẹ̀dó/Benin bridging our Lagos-Benin axis, `ig-NG` Ìgbò, and `vi-VN` Vietnamese tonal names) as live proof of **Mandate A** for UNESCO/Arcadia/Google.org reviewers. |
+
+---
+
+### 2. Repeatable Culture Pack Schema (`cultures/<culture_id>/`) — Mandate A Blueprint
+
+Every civilization (`yo-NG`, `edo-NG`, `ig-NG`, `ha-NG`, `fon-BJ`, `kmr-IQ` Yazidi, `vi-VN`, `zh-Hant`/`zh-Hans`) plugs into one culture-agnostic engine with **zero core code changes** via a strict canonical folder contract:
+
+```text
+cultures/<culture_id>/                  # BCP-47 / ISO-639-3 + Region (e.g., yo-NG, edo-NG, kmr-IQ, vi-VN)
+├── manifest.json                       # Orthography, script(s), tonal_system, writing_direction, sha256_lock
+├── constitution.json                   # Ọlọ́yè Ìmọ̀ UCSEL Layer B (TIER_0/1/2 rules, Safe Harbor council)
+├── taxonomy.json                       # Local categories mapped to 12–17 Universal Civilizational Domains
+├── corpus.json                         # Universal 14-Tier Entity Schema (identical depth invariants)
+├── invariants.json                     # Declarative QA rules for Ọlọ́yè Sùúrù's data-blind benchmark harness
+├── onomastics/                         # Declarative name_classes.json, grammar_rules.json, morphemes.json
+├── audio/manifest.json                 # Time-coded stems, F0 tone contours, custodian consent refs, access_tier
+└── models/                             # Optional local weights: diacritizer_lora.safetensors + corpus_vectors.f16.npy
+```
+
+#### Universal 14-Tier Entity Schema Guarantees (Cross-Script & Cross-Tonal)
+- **Identity & Multi-Script Layer**: `id` (immutable ASCII slug), `culture_id`, `access_tier` (`TIER_0_OPEN_PUBLIC` | `TIER_1_CUSTODIAL_LIVING`), `script_variants` (`native_primary`, `native_secondary`, `latin_diacritic`, `ascii_fold`, `ipa`), `tone_pattern`, `aliases[]`.
+- **Graph & Hierarchy Layer**: `universal_domain_id`, `local_category`, `is_parent`, `sovereign_parent`, `sub_variants[]`, `sub_variant_facets{}`, `related_entities[]` (`>= 6`, disjoint from `sub_variants`), `lineage_successors[]` (resolves `Sùúrù`'s $N:1$ paramount-stool bottleneck), `cross_culture_edges[]` (typed federated links, e.g., `yo-NG:oba_orhogbua_of_benin` $\leftrightarrow$ `edo-NG:oba_orhogbua`).
+- **Scholarly 14-Tier Depth Layer**: `description`, `historical_timeline`, `etymology_and_philosophy` (`>= 600c` / `>= 1,000c` for sovereign nodes), `material_and_craftsmanship`, `social_and_ritual_context`, `proverbs_and_oral_traditions[]` (3-item triad: `native`, `translation`, `commentary`), `diaspora_connections`, `geographical_origin`, `provenance_and_citations[]` (including `oral_variants[]` for contested/plural lineage chronicles), `audio_refs[]`, `visual_refs[]`.
+
+#### Cross-Civilizational Fit Verification
+| Culture Pack | `script_variants` Handling | `tonal_system` | `constitution.json` (`TIER_2` Guard) | Cross-Pack Bridge Example |
+| :--- | :--- | :--- | :--- | :--- |
+| **`yo-NG`** (Yorùbá) | Pan-Nigerian NFC + ASCII fold | `3_level_register` (L/M/H) | *Awo* / esoteric Ifá & Ògbóni oaths | `↔ edo-NG`, `↔ fon-BJ` |
+| **`edo-NG`** (Ẹ̀dó/Benin) | Edo Latin NFC (`ẹ, ọ`) | `2_level_downstep` | Closed *Iwebo/Iweguae* guild rites | `↔ yo-NG` (Orhogbua/Asipa/Èkó) |
+| **`ig-NG`** (Ìgbò) | Ọnwụ NFC (`ị, ọ, ụ, ṅ`) | `2_level_downstep` | Restricted *Ọ̀zọ́/Ekpe* inner rites | `↔ edo-NG`, `↔ yo-NG` |
+| **`ha-NG`** (Hausa) | Boko + optional *Ajami* Arabic | `2_level_plus_falling` | Esoteric *Bori* / *Ijazah* litanies | `↔ yo-NG` (Sahel–Savanna trade) |
+| **`fon-BJ`** (Fon/Gbe) | Beninese NFC (`ɛ, ɔ, ɖ`) | `2_level_complex` | *Hùnkpámɛ̀* Vodún initiations | `↔ yo-NG` (Nàná/Badagry/Dahomey) |
+| **`kmr-IQ`** (Yazidi) | Hawar Latin + Arabic + Cyrillic | `non_tonal_stress` | Priestly *Pîr/Şêx* restricted *Qewl* | Independent Mesopotamian archive |
+| **`vi-VN`** (Vietnamese) | Quốc Ngữ NFC + optional *Chữ Nôm* | `6_contour_tones` | Village *Đình* taboos (*Hèm*) | `↔ zh-Hant` (Sino-Viet lexicon) |
+| **`zh-Hant`** (Chinese) | Traditional + Simplified + Pinyin | `4_contour_tones` | Ordained Daoist *Lu* / *Koujue* | `↔ vi-VN` (East Asian classical axis) |
+
+---
+
+### 3. Oral-History Readiness Protocol: Baba Yellow & Ìtìrẹ́-Ilé Pilgrimage
+
+Honoring `Ọlọ́yè Ìtọ́jú`'s unhurried Obẹ́rẹ́ sanctuary rhythm and `Ọlọ́yè Ìmọ̀`'s `TIER_1` / `TIER_2` covenant:
+
+1. **Consent-First & *Awo* Boundary (Pre-Roll, 30 Seconds Spoken)**:
+   - Record spoken informed consent at track start: elder's name, lineage/settlement, explicit consent for *free educational sanctuary streaming + archival preservation*, explicit reassurance of **zero synthetic voice cloning**, and an open boundary check (*"Please tell us if any detail is sacred/Awo so we pause recording"*). Pair with a lightweight field intake card (`custodian_id`, `location`, `date`, `tier`, `topics`).
+2. **Capture Fidelity (Protect *Àmì Ohùn* Pitch)**:
+   - Record locally in **uncompressed mono `.wav` (`48kHz / 24-bit` or `44.1kHz / 16-bit`)** via a native lossless recorder—**never** record primary interviews inside WhatsApp voice notes (Opus compression smears tonal harmonics; reserve WhatsApp solely for remote Auntie Yẹmí notes).
+   - Capture **10 seconds of silent room/courtyard tone** before every session so M1 Spot GPU denoising subtracts ambient noise cleanly without distorting vocal F0 pitch contours. Hold mic `15–20 cm` slightly off-axis to prevent pops on `gb`/`kp`/`p`.
+3. **Structured Archival Capture Targets**:
+   - **Baba Yellow Session**: (a) Living Awori/Obẹ́rẹ́/Ado-Odo memory, (b) proverbs (*òwe*) with spoken context, (c) minimal tonal pairs (words differing only by *Àmì Ohùn*—priceless validation gold for our `yo-NG` LoRA).
+   - **Ìtìrẹ́-Ilé Pilgrimage**: (a) Triangulate oral chronology of the **Sacred Awori Triptych** (`Ọlọ́fin Ògúnfúnminíre` $\to$ `Ìtìrẹ́-Ilé` $\to$ **Fallen Palace Tree Exodus / *Èèwọ̀ Ọba*** $\to$ `Ìbàsà` $\to$ `Ọba Ọmọ́táṣe` & `Agbóle Ọmọ́taṣe`), (b) record local *Oríkì Ìtìrẹ́* recitations for cross-comparison with mainland Ìtìrẹ́'s 53 stems, (c) strictly exoteric `TIER_0/TIER_1` capture—zero recording inside closed shrines.
+4. **Post-Capture Chain of Custody**:
+   - File naming: `YYYYMMDD_yo-NG_<custodian>_<topic>_T1.wav`.
+   - Compute & log **`raw_sha256`** *before* any denoising; replicate raw untouched master to encrypted local NVMe + Sphere 4 Google Drive Vault immediately.
+
+---
+
+### 4. Extra Archival Insights (Efficiency & Multi-Generational Safeguards)
+
+1. **Consolidate the 19-Node Category Seam Before Sealing Template #1**: Merge/harmonize the `19` legacy stubs in `Royal Regalia, Sacred Art & Architecture` into canonical domains before exporting `cultures/yo-NG/` so future cultures inherit a razor-clean 16-domain taxonomy without duplicate regalia buckets.
+2. **Preserve Oral Plurality (`oral_variants[]`) Instead of Flattening Contested History**: Both Kábíyèsí's Benin–Awori audit and Ìtìrẹ́-Ilé fieldwork encounter parallel royal traditions (e.g., Benin court vs. Awori *Ìdèjò* accounts of Lagos). Storing attributed `oral_variants[]` inside `provenance_and_citations` protects Àgbà Engine's credibility across rival royal houses and international historians alike.
+3. **Cross-Pack Federation (`cross_culture_edges`) as Our Grant Moat**: Linking `yo-NG` $\leftrightarrow$ `edo-NG` $\leftrightarrow$ `fon-BJ` (and later `vi-VN` $\leftrightarrow$ `zh-Hant`) via typed edges turns Àgbà Engine from isolated national glossaries into a **federated world-history knowledge graph**—matching exactly what UNESCO, Arcadia, and Mellon fund.
+4. **Immutable Raw-Master Hash (`raw_sha256` vs. `mastered_sha256`)**: Never overwrite untouched elder masters with AI-denoised output. As speech restoration improves over decades, untouched raw `.wav` masters in Sphere 4 guarantee zero permanent acoustic loss for future centuries.
+
+---
+*Condition to Switch to 🟢 GREEN: Seal `Ọlọ́yè Ẹ̀ṣọ́`'s `.gitignore` + Gate 8 patch, `Ọlọ́yè Àsúnwọ̀n`'s `$237` active cap, and full 12-Seat Council ratification prior to Step 1.*  
+*Àṣẹ! — `Ọlọ́yè Àrọ̀kìn` (`arokin-archivist`)*

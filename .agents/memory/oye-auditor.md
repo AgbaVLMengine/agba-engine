@@ -543,6 +543,16 @@
 ### 3. The Sovereign Invariant
 > *"Agba Engine shall never freeze in fear of its own expansion, nor shall it ever allow an overgrown branch to choke its roots. When we expand, we divide; when we deepen, we modularize. The garden shall flourish for generations upon generations to come."*
 
+---
+
+## 🕊️ STAND-DOWN VERDICT: THE DOCTRINE OF *SÙÚRÙ L’ÈRÈ* (`CHRONICLE-SUURU-LERE-GLOBAL-PLENARY-20261202`)
+- **Date**: Wednesday, December 2, 2026 (16:45 WAT)
+- **Royal Salutation**: **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**.
+- **GCP Credit Sprint Shelved**: Following full 12-seat deliberation and `Ọlọ́yè Ìtọ́jú`'s counsel on *Sùúrù l’èrè*, the December 23 GCP Credit Sprint is formally **shelved** (`\$0.00` spent, zero `gcloud` installed; the `\$297` coupon expires peacefully with zero rush and zero cloud exposure).
+- **Global Blueprint Permanently Vaulted**: `Ọlọ́yè Òye`'s read-only Mandates A & B architecture (`PRE-EXEC-GCP-OYE-V2-GLOBAL-20261202`: false-positive-free Gate 8 upgrades, Culture-Agnostic Gates 4 & 9, Gate 2 Culture Pack / Cloud Adapter modularity, and `scripts/review.sh` shell/log-leak catches) is permanently preserved in `docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md` for calm execution strictly on Kábíyèsí's schedule.
+- **Active Daily Compass & Single Sacred Drawer**: Make Àgbà Engine function as effectively as possible **TODAY**, returning strictly to **One Sacred Drawer**—Kábíyèsí's unhurried human audit of **Category 2** under the **2-Year Sovereign Search Horizon**. Zero code mutations executed; `Ọlọ́yè Òye` stands calmly at watch. *Sùúrù l’èrè!*
+
+
 
 
 

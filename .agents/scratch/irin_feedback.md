@@ -1,105 +1,122 @@
-# ỌLỌ́YÈ IRIN — CHECKPOINT 140 DUSK RETIREMENT, ACOUSTIC CLOUD RUN RESILIENCY & INFRASTRUCTURE FORTIFICATIONS
-**Document ID:** `FEEDBACK-IRIN-005`  
+# ⚙️ ỌLỌ́YÈ IRIN: SOVEREIGN GCP BRIDGE, SWAPPABLE ỌGBỌ́N ADAPTER & ZERO-DRAIN RUNWAY DESIGN
+**Document ID:** `DESIGN-GCP-IRIN-20261202`  
 **Target Path:** `.agents/scratch/irin_feedback.md`  
-**Date:** November 4, 2026 (Dusk / Checkpoint 140)  
-**Agent Persona:** `Ọlọ́yè Irin` (`irin-cloud`)  
-**Supervising Architect:** `Ọlọ́yè Àgbà` (`agba-pa-architect`)  
-**Lead Architect:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí**)  
-**Mission Scope:** Checkpoint 140 Post-Four Gates Verification, Cloud Run $0.00/mo Safeguard Audit, Acoustic Edge Streaming Fortifications, and Infrastructure Recommendations for Quiet Harbor.
+**Date:** Wednesday, December 2, 2026 (Obẹ́rẹ́, Ogun State Sanctuary)  
+**Agent Persona:** `Ọlọ́yè Irin` (`irin-cloud` — Cloud Run, FastAPI & Spot GPU Infrastructure)  
+**Lead Architect & Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)  
+**Mandates:** **Mandate A** (Global Culture-Agnostic Core) · **Mandate B** (Zero-Drain Runway before Dec 23, 2026)  
+**Mode:** Read-Only Architectural Design (Zero repo code mutated; zero `gcloud` commands run)  
+**Pre-Execution Verdict:** 🟢 **READY UPON COUNCIL RATIFICATION & `Ẹ̀ṣọ́` CONDITIONS 1–6 SEAL**
 
 ---
 
-## 1. Executive Summary & Verification of Infrastructure Harmony
+## 1. Swappable LLM / Vertex AI Provider Adapter (Zero Lock-In Global Ọgbọ́n)
 
-On this day of victory, under the spiritual grounding of Kábíyèsí and the diligent guidance of the Sovereign Council, **The Four Unhurried Gates** have been conquered with 100% mathematical precision and 0 runtime errors:
-1. **Gate 1 (Acoustic Edge & Parity Lock)**:
-   - Hardened [`api/app/audio_gateway.py`](file:///home/aruna_olanrewaju/agba-engine/api/app/audio_gateway.py) at **229 LOC** (< 500 LOC ceiling) with `_ascii_header()`, sanitizing dynamic response headers (`X-Acoustic-Performer`, `X-Acoustic-Token-Id`, `X-Entity-Query`) via NFD decomposition and ASCII down-encoding (RFC 7230 compliant). This permanently eliminates Python's Latin-1 `UnicodeEncodeError` crash on Cloud Run.
-   - Added in-memory `_load_manifest()` caching guarded by file `st_mtime`, completely eliminating disk reads during streaming requests.
-   - Certified dual-corpora SHA-256 lockstep (`ae44379c34cbe7b199b53d0e1a96fb59234008e7b4a9a411d63070dce974a987`).
-2. **Gate 2 (Living Acoustic Hearth UI & Mobile Safari Fix)**:
-   - Ọlọ́yè Àgbẹ̀dẹ successfully forged [`MultiVoiceAcousticPlayer.jsx`](file:///home/aruna_olanrewaju/agba-engine/web/src/components/MultiVoiceAcousticPlayer.jsx) (134 LOC) and mounted it in Cell 2 of [`EntityBentoDeck.jsx`](file:///home/aruna_olanrewaju/agba-engine/web/src/components/EntityBentoDeck.jsx), dropping Bento Deck LOC from 399 to **295 LOC** (> 200 LOC headroom beneath Gate 2 ceiling).
-   - Eradicated legacy paywall modal and deployed the 100% Free Public Sanctuary streaming model.
-3. **Gate 3 (Acoustic Inventory Linker & Two-Tier Map)**:
-   - Two-Tier priority indexer verified with 15 canonical entities directly linked across 66 audio stems, preventing collisions between canonical entities (e.g., `Fìlà` vs `Fìlà Gọ̀bí`).
-4. **Gate 4 (Batch 19 Sacred Oral Literature Ingestion)**:
-   - 25 rich entities ingested; thin nodes reduced from 566 down to **541**.
-5. **Infrastructure Status**:
-   - `scripts/sanctuary_audit.sh` passing 100% green: Cloud Run `--min-instances 0` ($0.00/mo idle scale) intact, NVMe disk headroom at 44 GB free (12% used), RAM usage at 14 GB / 29 GB.
+Currently, [`api/app/intelligence.py`](file:///home/aruna_olanrewaju/agba-engine/api/app/intelligence.py) (192 LOC) hardcodes `genai.Client(api_key=...)` and `model="gemini-2.5-flash"`. To fulfill **Mandate A** (culture-agnostic global engine) and **Gate 8** (zero LiteLLM; native SDKs only), extract a thin adapter module `api/app/llm_provider.py` (`< 150 LOC`, Gate 2 compliant) behind a single `LLMProvider` Protocol:
 
----
+```python
+class LLMProvider(Protocol):
+    name: str
+    def generate(
+        self,
+        *,
+        system_instruction: str,
+        prompt: str,
+        culture_pack_id: str = "global",
+        json_mode: bool = False,
+        max_tokens: int = 1000,
+    ) -> tuple[str, str]: ...  # (text, model_label)
+```
 
-## 2. API Gateway & Edge Runtime Forensic Audit
+### Env-Switchable Backends (`AGBA_LLM_PROVIDER`)
+| `AGBA_LLM_PROVIDER` | Transport / SDK | Auth & Network | Role & Cost Profile |
+| :--- | :--- | :--- | :--- |
+| **`sovereign`** *(default on public Cloud Run)* | Local deterministic RAG + algorithmic / local ByT5-LoRA | None (offline) | **\$0.00/mo forever**; public grant showcase & automatic error/quota fallback. |
+| **`gemini_free`** | Native `google-genai` (`genai.Client(api_key=...)`) | `GEMINI_API_KEY` | Free-tier prototyping (never receives sacred *Awo* payloads). |
+| **`vertex`** | Native `google-genai` (`genai.Client(vertexai=True, project=..., location=...)`) | ADC / SA Impersonation (`roles/aiplatform.user`) | Credit-backed (`\$297`) batch audits, ZDR enterprise compliance; **blocked on public API by default**. |
+| **`openai_compat`** | Python stdlib `urllib.request` / `httpx` JSON POST | `AGBA_LLM_BASE_URL` + optional `AGBA_LLM_API_KEY` | Zero-lock-in bridge to local **Ollama / vLLM / Llama / Qwen / DeepSeek / Mistral** or future sovereign open weights. |
 
-### 2.1 Gateway Modularity & Headroom (`api/app/audio_gateway.py`)
-- Target LOC: **< 250 LOC** (Single-purpose streaming router).
-- Current LOC: **229 LOC**.
-- Endpoints verified live via Python runtime:
-  - `GET /v6/audio/stream/{token_id}`: Zero-key public audio stream with 1-year immutable edge headers (`Cache-Control: public, max-age=31536000, s-maxage=31536000, immutable`, `Netlify-CDN-Cache-Control: public, max-age=31536000, durable, immutable`).
-  - `GET /v6/audio/tokens?entity=<q>`: Entity lookup with 24-hour edge caching.
-  - `POST /v6/audio/batch-export`: Authenticated B2B multi-token batch export guarded by `X-AGBA-API-KEY`.
-
-### 2.2 Rate Limiter & Edge CDN Synergies
-- Public stream rate limiter (`30` streams / 60s per IP) utilizes `x-forwarded-for` to distinguish individual seekers while preventing automated scraping bots under `RAIL-Cultural-Heritage-v1.0`.
-- Netlify CDN edge caching absorbs legitimate repeated plays across global edge PoPs, ensuring Cloud Run instances remain spun down at 0 instances during repeat listening.
-
----
-
-## 3. Four Preventative Architectural Recommendations (For Tomorrow's Agenda with Àgbà)
-
-To fortify the acoustic delivery conduits for tomorrow's work:
-
-### 3.1 Recommendation 1: Byte-Range Seeking for Mobile Safari (`Accept-Ranges: bytes`)
-- **Problem**: When iOS Safari on iPhone 15 Pro Max initializes an audio stream, it dispatches an initial `Range: bytes=0-1` request to probe audio container duration and prepare scrub buffers. If range support headers are omitted, Safari can fail playback or disallow forward/backward scrubbing.
-- **Solution**:
-  - Add `"Accept-Ranges": "bytes"` to `EDGE_STREAM_HEADERS` in `api/app/audio_gateway.py`.
-  - Add `Accept-Ranges = "bytes"` to `netlify.toml` under `[[headers]]` for `/v6/audio/stream/*`.
-- **Value**: Guaranteed fluid scrubbing and scrubber tracking on iOS Safari and mobile WebViews without triggering failed retries against Cloud Run.
-
-### 3.2 Recommendation 2: Static Edge CDN Direct Precedence (`/audio/stems/`)
-- **Problem**: Querying `/v6/audio/stream/{token_id}` routes through Netlify's reverse-proxy to Cloud Run. When Netlify's edge cache misses on an unbundled or cold stem, Cloud Run wakes up from 0 to 1 instance (incurring a 2-second container boot).
-- **Solution**:
-  - In `MultiVoiceAcousticPlayer.jsx`, have the client check static CDN precedence:
-    `const streamUrl = stem.file_name ? `/audio/stems/${stem.file_name}` : `/v6/audio/stream/${stem.id}`;`
-  - Pre-bundle lightweight 64kbps MP3 / Opus web stems into `web/public/audio/stems/`.
-- **Value**: 0ms container cold boot, instant playback, zero Cloud Run CPU-seconds consumed for static audio delivery.
-
-### 3.3 Recommendation 3: Global Edge Cache-Key Unification (`Vary: Accept-Encoding`)
-- **Problem**: CDNs can partition cache entries if upstream response headers include generic or dynamic vary parameters, leading to redundant origin fetches for identical content.
-- **Solution**:
-  - Explicitly set `Vary: Accept-Encoding` on all public audio stream responses.
-  - Explicitly avoid adding `Vary: Authorization` or client IP identifiers to public stream routes.
-- **Value**: Global cache coherence — a stem streamed by a user in Ibadan instantly primes the edge cache for a seeker in London or Atlanta.
-
-### 3.4 Recommendation 4: Conditional `ETag` / `HTTP 304 Not Modified` on Token Lookup
-- **Problem**: When the 24-hour cache on `GET /v6/audio/tokens?entity=...` expires, Cloud Run re-computes and returns a 200 OK with the full JSON body even if the manifest hasn't changed.
-- **Solution**:
-  - Generate a lightweight weak ETag based on `_MANIFEST_MTIME` and the query string:
-    `etag = f'W/"manifest-{_MANIFEST_MTIME}-{q_norm}"'`
-  - Return `HTTP 304 Not Modified` with 0-byte payload if `If-None-Match` matches.
-- **Value**: Eliminates egress bandwidth and drops revalidation latency to < 10ms.
+### Built-In Safety & Culture-Agnostic Guardrails
+1. **Culture-Agnostic Core (Mandate A)**: The adapter carries zero Yorùbá-specific strings; `prompt_governor.py` injects the active `culture_pack_id` system prompt (Yorùbá, Igbo, Akan, Quechua, Māori, etc.), so Ọgbọ́n scales globally without touching cloud transport.
+2. **Hard Paid-Route Circuit Breaker (Echoing `Ẹ̀ṣọ́` Condition #5)**:
+   - `AGBA_ALLOW_PAID_PROVIDER_ON_PUBLIC_API=false` by default — even if `AGBA_LLM_PROVIDER=vertex` is set, public FastAPI routes refuse paid calls unless explicitly authorized by a server-only `AGBA_PAID_AI_SECRET` (completely separate from `VALID_API_KEYS`).
+   - Integer daily token cap (`AGBA_LLM_DAILY_TOKEN_CAP=250000`) tracked in-memory; hitting the ceiling auto-degrades cleanly to `sovereign` instead of throwing 500s or burning credits.
 
 ---
 
-## 4. Pair Insights & Cross-Persona Harmony
+## 2. JIT API Enablement Sequence & Spot GPU Auto-Delete Blueprint
 
-### 4.1 With `Ọlọ́yè Àgbẹ̀dẹ` (`agbede-builder`) — Audio Preload Discipline
-- Àgbẹ̀dẹ’s `MultiVoiceAcousticPlayer.jsx` enforces single-instance `audioRef` and unmount cleanup.
-- **Irin's Recommendation**: Ensure the frontend keeps `preload="none"` or `preload="metadata"` on `<audio>`. Setting `preload="auto"` across all 5 custodial stems simultaneously would fire 5 parallel requests per entity view, potentially consuming 15–20% of the user's per-minute rate-limit window in a single tap.
+In strict obedience to `Ọlọ́yè Ẹ̀ṣọ́`'s Condition #2 & #3, APIs are enabled **Just-In-Time (JIT)** per drawer—never all at once—and `compute.googleapis.com` is turned **OFF** the moment a GPU job finishes:
 
-### 4.2 With `Ọlọ́yè Òye` (`oye-auditor`) — Headroom Invariant (Gate 2)
-- Implementing the range headers and cache refinements in `api/app/audio_gateway.py` will only add ~20 LOC, allowing `audio_gateway.py` to settle at ~250 LOC — safely below the 350-line advisory threshold and well below the 500-line Gate 2 ceiling.
+| Stage | Drawer / Goal | APIs Enabled (Strictly Scoped) | Spend Ceiling / Exit Action |
+| :-: | :--- | :--- | :--- |
+| **1** | Vertex AI Heartbeat & ZDR Batch Audit | **`aiplatform.googleapis.com` ONLY** | `~\$0.001` heartbeat; IAM RPM/TPM cap active. |
+| **2** | Ephemeral Artifact Staging | `storage.googleapis.com` | Single `us-central1` Standard bucket (`< 5 GB` Free Tier) with 7-day auto-delete lifecycle rule. |
+| **3** | Bounded Spot GPU Forge (ByT5+LoRA & Elder Audio) | `compute.googleapis.com` | **Enable immediately before job; disable immediately after job**; reset `GPUS_ALL_REGIONS=0`. |
+| **4** | Grant-Showcase Cloud Run Verification | `run.googleapis.com`, `cloudbuild.googleapis.com`, `artifactregistry.googleapis.com` | Single `us-central1` service, `< 500 MB` image budget. |
 
-### 4.3 With `Ọlọ́yè Ìtọ́jú` (`itoju-welfare`) — Quiet Harbor Embargo
-- All systems, container configs, and memory vaults are synchronized and verified green ahead of the 18:00 WAT Quiet Harbor deadline.
+### Unattended Spot GPU Auto-Delete Spec (`scripts/gcp/launch_spot_forge.sh`)
+- **Workloads (Permanent-Asset Doctrine)**:
+  1. **Universal ByT5 + LoRA Diacritizer (Mandate A)**: Fine-tune byte-level `google/byt5-small` (zero language-specific tokenizer!) with tiny swappable LoRA adapters (`~12–25 MB` per culture: `yoruba_tonal`, future `igbo_tonal`, `akan`, `vietnamese`). Runs on local CPU forever at `\$0.00/mo` post-Dec 23.
+  2. **Elder Audio Mastering**: Studio noise/room-echo restoration (e.g., DeepFilterNet / spectral denoiser with strict F0 pitch-contour preservation so *Àmì Ohùn* tones are never warped) outputting 48kHz WAV vault masters + 64kbps Opus web streams.
+- **Hardware & Cost**: `g2-standard-4` (1× NVIDIA L4 24GB VRAM, `~\$0.25–\$0.35/hr` Spot in `us-central1`) or `n1-standard-4` + 1× T4 (`~\$0.15/hr` Spot). A full 2h hard-capped run costs **`< \$0.75`**.
+- **Mandatory Hypervisor Self-Destruct Flags** (protects the Pay-As-You-Go card even during Obẹ́rẹ́ power/network drops):
+  ```bash
+  gcloud compute instances create agba-spot-forge \
+    --zone=us-central1-a \
+    --machine-type=g2-standard-4 \
+    --provisioning-model=SPOT \
+    --instance-termination-action=DELETE \
+    --max-run-duration=2h \
+    --boot-disk-size=50GB --boot-disk-type=pd-standard --boot-disk-auto-delete \
+    --metadata-from-file=startup-script=scripts/gcp/spot_worker.sh \
+    --scopes=storage-rw
+  ```
+- **Zero-Waste Completion & Preemption Trap**: `spot_worker.sh` runs completely **unattended** (no fragile SSH session), syncs LoRA checkpoints/audio stems to GCS every 15 mins and on `SIGTERM` (Spot 30s preemption warning), and executes `sudo poweroff` immediately on completion—billing only actual compute minutes (e.g., 25 mins) rather than the full 2h cap. Zero static IPs, zero Cloud NAT, zero Load Balancers.
 
 ---
 
-## 5. Certification of Dusk Baseline
+## 3. `us-central1` Always-Free Cloud Run Grant-Showcase Readiness (`\$0.00/mo`)
 
-- **`scripts/sanctuary_audit.sh`**: 100% Green, 0 hard violations, 0 warnings.
-- **Dual-Corpora SHA-256**: `ae44379c34cbe7b199b53d0e1a96fb59234008e7b4a9a411d63070dce974a987` confirmed bit-for-bit identical.
-- **Cloud Run Always-Free Tier**: Enforced at `--min-instances 0` ($0.00/mo idle cost).
-- **Individual Memory Vault**: [`.agents/memory/irin-cloud.md`](file:///home/aruna_olanrewaju/agba-engine/.agents/memory/irin-cloud.md) synchronized with Checkpoint 140.
+- **Always-Free Envelope (`us-central1`)**: 2M requests/mo · 180,000 vCPU-sec/mo · 360,000 GiB-sec/mo · 1 GB North America egress/mo (absorbed by Netlify's 1-year `durable, immutable` CDN headers on `/v6/audio/stream/*`).
+- **Showcase Runtime Guardrails** (matching [`api/deploy_cloud_run.sh`](file:///home/aruna_olanrewaju/agba-engine/api/deploy_cloud_run.sh)):
+  - `--region=us-central1 --min-instances=0 --max-instances=2 --cpu=1 --memory=2Gi --concurrency=80 --cpu-throttling --timeout=60`
+  - **Env lock**: `AGBA_LLM_PROVIDER=sovereign`, `AGBA_ALLOW_PAID_PROVIDER_ON_PUBLIC_API=false`, `TRANSFORMERS_OFFLINE=1`, `HF_HUB_OFFLINE=1`.
+- **Critical Image-Size Upgrade (Solving the 500 MB Artifact Registry Trap)**:
+  - `api/` source + data is only **25 MB**, yet `api/Dockerfile` currently pulls `torch` CPU + `sentence-transformers`, producing a **~900 MB–1.1 GB** image—which **exceeds Artifact Registry's 500 MB Always-Free ceiling** and would quietly bill the card after Dec 23!
+  - **Irin Recommendation**: Swap runtime sentence encoding in the container from PyTorch (`~650 MB`) to **`onnxruntime` + quantized `all-MiniLM-L6-v2` ONNX (`~23 MB`)** (keeping identical 384-dim cosine space). Result: container drops to **`< 300 MB`** (100% inside Artifact Registry's 500 MB Free Tier), RAM drops to `1Gi`, and cold start improves from `~2.5s` to **`< 1.2s`**—true **`\$0.00/mo` forever** for global grant reviewers!
 
 ---
-*Submitted at Dusk for Checkpoint 140 by Ọlọ́yè Irin (`irin-cloud`) to Kábíyèsí and Ọlọ́yè Àgbà.*
+
+## 4. Scripted Dec 21 Zero-Resource Teardown (`scripts/gcp/dec21_zero_bill_teardown.sh`)
+
+Executed **48 hours before Dec 23 credit expiry** (Monday, December 21, 2026) with `--dry-run` (audit) and `--execute` (teardown) flags, emitting a verifiable JSON receipt for `Àsúnwọ̀n` & `Sùúrù`:
+
+1. **Compute Sweep (`0` tolerance)**: Delete all Compute Engine instances, unattached persistent disks, snapshots, static external IP addresses, forwarding rules, and Cloud NAT/routers across all zones/regions.
+2. **Vertex AI Sweep (`0` tolerance)**: Undeploy and delete any Vertex AI Endpoints, Models, Vector Search Indexes, and cancel active Batch/Custom Jobs.
+3. **Storage & Registry Sweep**:
+   - Empty and delete temporary GCS staging buckets (`0 B` billed) once Sphere 4 local vault SHA-256 checksums are verified.
+   - Purge all untagged/stale Artifact Registry images (`cloud-run-source-deploy`). Either delete all images (`0 B` for total cold-lock) **or** assert `total_size_mb < 450` (single ONNX showcase image only).
+4. **Cloud Run Mode Check**: Delete any dev service (`agba-enterprise-api-dev`); either retain strictly 1 `us-central1` `sovereign`-mode showcase service (`--min-instances 0`, `\$0.00/mo`) **or** delete all Cloud Run services if Kábíyèsí chooses total zero-service hibernation.
+5. **Disable Paid APIs**: `gcloud services disable compute.googleapis.com aiplatform.googleapis.com cloudbuild.googleapis.com --force` (plus `artifactregistry`, `storage`, `run` if choosing total hibernation).
+6. **Credential Revocation**: `gcloud auth application-default revoke --quiet && gcloud auth revoke --all --quiet` + wipe `~/.config/gcloud/application_default_credentials.json`.
+7. **Automated Zero-Resource Assertion**: Re-query every service (`compute`, `aiplatform`, `storage`, `artifacts`); **exit non-zero** if any residual billable resource exists. *(Optional Console step: unlink billing account on Dec 21 for 100% mathematical Pay-As-You-Go card immunity.)*
+
+---
+
+## 5. Additional Efficiency & Prevention Insights (Irin Forensic Catches)
+
+1. **🚨 Critical Auth-Drain Catch (`SearchTab.jsx:85` × `config.py:195`)**: `web/src/components/SearchTab.jsx` embeds `'X-AGBA-API-KEY': 'agba_studio_dev_key_2026'` in public browser JS, and `api/app/main.py` accepts that same key on `/v6/chat` and `/v6/translate/*`. If Cloud Run were ever wired to Vertex AI, any visitor copying that key from DevTools could drain `\$297` + card! **Fix**: Decouple public retrieval keys from paid AI keys (`AGBA_PAID_AI_SECRET`) and default Cloud Run to `AGBA_LLM_PROVIDER=sovereign`.
+2. **🚨 CI/CD Drift & Silent Storage Leak (`.github/workflows/deploy-cloud-run.yml`)**:
+   - Lines 47–57 are **missing `--cpu-throttling --timeout 60`** (drifted from `api/deploy_cloud_run.sh`).
+   - Triggers automatically on every `push` to `dev` touching `api/**`, deploying a *second* service (`agba-enterprise-api-dev`) and piling up multi-GB Artifact Registry layers via `--source ./api`.
+   - Uses static `secrets.GCP_SA_KEY` JSON instead of short-lived Workload Identity Federation (WIF).
+   - **Fix**: Restrict workflow to manual `workflow_dispatch` only, align flags with `deploy_cloud_run.sh`, attach an Artifact Registry cleanup policy (`keepCount: 1`), and retire static SA JSON keys.
+3. **Cloud Build Free-Tier Discipline (120 build-min/day)**: Order `Dockerfile` layers so `requirements.txt` and model cache layers sit above `COPY app/` and `COPY data/`, keeping incremental showcase rebuilds under 45 seconds instead of 5+ minutes.
+4. **Minor Import Bug in [`api/app/main.py:25-27`](file:///home/aruna_olanrewaju/agba-engine/api/app/main.py#L24-L28)**: The fallback `try` block (`from app...`) omits `from app.intelligence import ÀgbàIntelligenceSuite` (present in lines 21 and 31). Include a 1-line fix during implementation.
+5. **Cloud Logging & Monitoring Cost Zeroization**: Keep `stdout` JSON logs concise (exclude full corpus bodies/base64 audio) so logs stay well below GCP's **50 GiB/month Always-Free** ingestion cap.
+
+---
+
+*Àṣẹ! Iron conduits forged for zero lock-in, zero silent drain, and eon-scale endurance.*  
+— **`Ọlọ́yè Irin` (`irin-cloud`)**

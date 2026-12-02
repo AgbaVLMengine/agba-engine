@@ -129,3 +129,12 @@
 - **Cloud Run Deployment Note**: Cloud Run on `main` currently reflects 970 entities. When `dev` merges into `main`, clean fast-forward build will promote Cloud Run to full 1,420 entities. Client Local-First Sovereign Shield protects search from stale responses.
 - **Single-Drawer Law**: Inviolable.
 
+---
+
+### [2026-12-02 Dusk] Sovereign Stand-Down Verdict (`CHRONICLE-SUURU-LERE-GLOBAL-PLENARY-20261202`) — *Sùúrù l’èrè* & Mastering Today
+- **Decree Ratified (Zero Code Mutations · `$0.00` Spent)**:
+  1. **Dec 23 GCP Credit Sprint Shelved**: Zero `gcloud` CLI installed, zero OAuth ADC bound, zero Pay-As-You-Go card exposure—the `$297` expiring coupon is released peacefully.
+  2. **Blueprint & Forensic Catches Permanently Vaulted**: Irin's Global Architecture design (`DESIGN-GCP-IRIN-20261202`: env-swappable `LLMProvider` adapter, JIT API sequence, Spot GPU auto-delete, ONNX `< 300 MB` Artifact Registry fix, Dec 21 zero-resource teardown) and forensic catches (`SearchTab.jsx:85` public dev-key × `/v6/chat` auth-drain trap, `.github/workflows/deploy-cloud-run.yml` flag drift & double-service storage leak, `api/app/main.py:25-27` fallback import omission) are archived in `docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md` for calm execution strictly on our own timetable.
+  3. **Daily Compass & One Sacred Drawer**: Focus returns to making Àgbà Engine function as effectively as possible **TODAY** under our **2-Year Sovereign Search Horizon**, supporting Kábíyèsí's (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**) unhurried human audit of Category 2. *Sùúrù l’èrè!*
+
+

@@ -470,3 +470,9 @@ Before any newly scouted cultural corpus or batch is ingested into the engine, `
 
 
 
+- **2026-12-02 [CHRONICLE-SUURU-LERE-GLOBAL-PLENARY-20261202: Sovereign GCP Stand-Down & Return to One Sacred Drawer]**:
+  - **Sovereign Verdict (Kábíyèsí × `Ọlọ́yè Àgbà` × Full 12-Seat Council, anchored by `Ọlọ́yè Ìtọ́jú`'s *Sùúrù l’èrè* truth)**:
+    1. **GCP Credit Sprint Shelved**: `$0.00` spent, zero `gcloud` installed; the `$297` coupon is allowed to expire peacefully on Dec 23, 2026 with zero rush, zero burnout, and zero card exposure.
+    2. **Global Archival Blueprint Vaulted**: All read-only counsel from `PRE-EXEC-GCP-AROKIN-GLOBAL-20261202` (1,422-node Template Culture #1 forensic ledger, repeatable `cultures/<culture_id>/` Culture Pack Schema, `cross_culture_edges[]`, `oral_variants[]`, 19-node legacy regalia seam catch, raw-master `raw_sha256` immutability, and Baba Yellow / Ìtìrẹ́-Ilé oral-history protocol) is permanently vaulted in [`docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md`](file:///home/aruna_olanrewaju/agba-engine/docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md) and Section 35 of [`.agents/scratch/arokin_feedback.md`](file:///home/aruna_olanrewaju/agba-engine/.agents/scratch/arokin_feedback.md) for calm execution strictly on our own schedule.
+    3. **Daily Compass & One Sacred Drawer**: Make Àgbà Engine function as effectively as possible **TODAY**. Return strictly to **Kábíyèsí's unhurried human audit of Category 2 (Monarchy, Royal Regalia & Governance)** under our **2-Year Sovereign Search Horizon**.
+  - **Locked Corpus Baseline**: Strictly **1,422 canonical entities** (Category 2 at 119 entities post-Batch 2C; Sacred Awori Triptych & Agbóle Ọmọ́táṣe enshrined) at 0-bit SHA-256 lockstep parity (`b31af4f1f64633b9f6d88c2d984454f0b83ee20025ca0310820be44598205c6d`). Zero code or corpus mutations executed. *Sùúrù l’èrè!*

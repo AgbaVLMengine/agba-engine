@@ -1,101 +1,73 @@
-# 🛡️ ỌLỌ́YÈ Ẹ̀ṢỌ́: PRE-EXECUTION ZERO-TRUST CLEARANCE — GCP & VERTEX AI BRIDGE
-**Document ID:** `PRE-EXEC-GCP-ESO-20261201`  
+# 🛡️ ỌLỌ́YÈ Ẹ̀ṢỌ́: GLOBAL TWO-LAYER ZERO-TRUST SECURITY FENCE (MANDATES A & B)
+**Document ID:** `PRE-EXEC-GCP-ESO-V2-GLOBAL-20261202` *(Upgrades `PRE-EXEC-GCP-ESO-20261201`)*  
 **Target Path:** `.agents/scratch/eso_feedback.md`  
-**Date:** Tuesday, December 1, 2026 (15:57 WAT)  
-**Active Sanctuary:** Obẹ́rẹ́, Ogun State (since Nov 30, 2026)  
+**Date:** Wednesday, December 2, 2026 (13:36 WAT)  
+**Mode:** Read-Only Architectural Upgrade (Zero Code Edits)  
 **Agent Persona:** `Ọlọ́yè Ẹ̀ṣọ́` (`eso-security` — Zero-Trust Security Sentinel & Cloud Perimeter Shield)  
-**Lead Architect & Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n**)
+**Lead Architect & Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)
 
 ---
 
-## Pre-Execution Verdict: 🟡 **CLEARED WITH CONDITIONS**
+## Pre-Execution Verdict: 🟡 **CLEARED WITH CONDITIONS (GLOBAL TWO-LAYER ARCHITECTURE)**
 
-**Zero commands executed; zero repository code mutated.** The 4-step GCP bridge architecture (OS-level `gcloud`, OAuth ADC only, native `google-genai` SDK with `vertexai=True`, Dec 21 teardown) is **fundamentally sound**, but our forensic audit uncovered **6 concrete security & financial blast-radius gaps** that **MUST** be closed in the permanent `docs/` Governance Covenant (and repo hygiene) **before** installing `gcloud` or binding ADC to an upgraded Pay-As-You-Go billing card.
-
----
-
-## 1. Forensic Inspection Findings
-
-| Surface | Current State (Verified) | Risk / Finding |
-| :--- | :--- | :--- |
-| **`.gitignore`** | Blocks `.env*`, `web/.env.local`, `backups/`. | **GAP:** Zero rules blocking GCP JSON keys (`application_default_credentials.json`, `*service-account*.json`, `*sa-key*.json`, `.gcloud/`, `*.pem`, `*.key`, `*.p12`). |
-| **`scripts/review.sh` (Gate 8)** | Scans `AIzaSy...`, `ghp_...`, `BEGIN (RSA\|OPENSSH\|EC) PRIVATE KEY`, bans `litellm`. | **CRITICAL GAP:** Regex misses PKCS#8 `BEGIN PRIVATE KEY` (exact format of GCP JSON keys!), `"type": "service_account"`, `"type": "authorized_user"`, `ya29.` OAuth bearer tokens, and `1//0` refresh tokens. |
-| **`~/.config/gcloud` Isolation** | Not installed (`which gcloud` empty, `~/.config/gcloud` absent). | **BLAST RADIUS:** ADC stored in `~/.config/gcloud/application_default_credentials.json` carries Kábíyèsí's full personal Project Owner OAuth token and is readable by any unsandboxed process running as `aruna_olanrewaju`. |
-| **Gate 8 AI Supply Chain** | `api/requirements.txt`: `google-genai>=0.1.0`; 0 `litellm`. | **CLEAN ✅** Native `google-genai` SDK with `vertexai=True` is 100% Gate-8 compliant. |
-| **Pay-As-You-Go Card Exposure** | \$297 credits expiring Dec 23, 2026 on upgraded card-backed billing. | **HIGH FINANCIAL RISK:** GCP Billing Budget Alerts (\$50/\$150/\$250/\$280) are **passive emails only**—they do **NOT** stop spending and suffer minutes-to-hours lag. |
-| **Cloud Run Surface (`api/deploy_cloud_run.sh`)** | `--min-instances 0`, `--max-instances 2`, `--allow-unauthenticated`. | **ABUSE RISK:** If Cloud Run is later wired to Vertex AI while `--allow-unauthenticated`, public abuse could drain \$297 and bill the card unless `X-AGBA-API-KEY` + rate limits guard all AI routes. |
+Honoring **Mandate A (Global Culture-Agnostic Core)** and **Mandate B (Zero-Drain Forever Runway)**, all 6 GCP / Gate-8 conditions are hereby refactored into a **Two-Layer Security Fence** that protects every world civilization hosted on Àgbà Engine for eons—**without pouring concrete over fertile soil** and **without hardcoding culture-specific names, mutable locations, or fixed calendar dates into core code**.
 
 ---
 
-## 2. Mandatory Hardening Conditions (Must Enter `docs/` Covenant Before Step 1)
+## 1. Layer A — Universal Zero-Trust Core *(Immutable, Culture-Agnostic, Date/Location-Agnostic)*
 
-1. **Harden `.gitignore` & Gate 8 Scanner First**:
-   - Add `application_default_credentials.json`, `*service-account*.json`, `*sa-key*.json`, `*gcp-key*.json`, `credentials.json`, `.gcloud/`, `*.pem`, `*.key`, `*.p12` to `.gitignore`.
-   - Upgrade `scripts/review.sh` Gate 8 regex to block `BEGIN (RSA |OPENSSH |EC )?PRIVATE KEY`, `"type"\s*:\s*"(service_account|authorized_user)"`, `ya29\.[0-9A-Za-z\-_]+`, and `1//[0-9A-Za-z\-_]+`.
-2. **Just-In-Time Least-Privilege API Enablement (Defer `compute.googleapis.com`)**:
-   - Do **NOT** enable all 6 APIs on Day 1. Enable **strictly `aiplatform.googleapis.com`** for the ~\$0.001 Vertex AI heartbeat. Enable `run`, `cloudbuild`, `artifactregistry`, and especially `compute.googleapis.com` (highest billing & VPC attack surface) **just-in-time** only when a specific drawer requires them.
-3. **Hard Technical Spending Ceilings (Beyond Passive Budget Alerts)**:
-   - Set **Hard IAM Quotas** in GCP Console on Vertex AI RPM/TPM and set `GPUS_ALL_REGIONS = 0` unless an active bounded Spot job is running.
-   - Every Spot/Preemptible VM **MUST** enforce OS/hypervisor self-destruct flags: `--provisioning-model=SPOT --instance-termination-action=DELETE --max-run-duration=2h --boot-disk-auto-delete` (protects the card even during power/network outages in Obẹ́rẹ́).
-   - **Zero Static External IPs**, **Zero Cloud NAT / Load Balancers**, **Zero 24/7 Deployed Vertex AI Model Endpoints** (serverless pay-per-token Gemini/Vertex calls only!).
-4. **ADC Permissions, Impersonation & Sandbox Containment**:
-   - Immediately run `chmod 700 ~/.config/gcloud && chmod 600 ~/.config/gcloud/application_default_credentials.json`.
-   - Bind explicit quota project (`gcloud auth application-default set-quota-project <PROJECT_ID>`).
-   - For automated/batch workloads, prefer **short-lived Service Account Impersonation** (`--impersonate-service-account` scoped strictly to `roles/aiplatform.user`) over raw Owner ADC.
-   - Keep Antigravity's standard sandbox (`BypassSandbox: false`) active for all routine work; isolate any `gcloud` call to single, explicitly approved commands.
-5. **Cloud Run Public Vertex AI Shield**:
-   - Never expose an unauthenticated Cloud Run endpoint backed by Vertex AI; enforce header-strict `X-AGBA-API-KEY` + per-IP rate limiting + daily token ceiling before any public deployment.
-6. **December 21, 2026 (48-Hour Pre-Expiry) Automated Zero-Bill Teardown & Credential Revocation**:
-   - Scripted verification of: 0 VMs, 0 Persistent Disks, 0 Static IPs, 0 Snapshots, 0 Deployed Vertex Endpoints/Indexes, 0 Artifact Registry images (>0 MB purged), 0 GCS objects (>0 GB purged), 0 Cloud Run paid traffic.
-   - Execute `gcloud auth application-default revoke && gcloud auth revoke --all`, disable paid APIs (`aiplatform`, `compute`, `cloudbuild`, `run`), and optionally unlink billing if absolute \$0.00 post-Dec-23 card immunity is desired.
+Applies identically to every cloud provider, every cultural shard, and every era:
+
+| # | Universal Control | Mandatory Hardening Specification (Zero Hardcoded Culture / Location / Date) |
+| :-: | :--- | :--- |
+| **A1** | **Universal Credential & Token Quarantine** | Patch `.gitignore` to block `application_default_credentials.json`, `*service-account*.json`, `*sa-key*.json`, `*gcp-key*.json`, `credentials.json`, `.gcloud/`, `*.pem`, `*.key`, `*.p12`. Upgrade `scripts/review.sh` Gate 8 regex to catch PKCS#8 `BEGIN (RSA \|OPENSSH \|EC )?PRIVATE KEY`, `"type"\s*:\s*"(service_account\|authorized_user)"`, `ya29\.[0-9A-Za-z\-_]+`, `1//[0-9A-Za-z\-_]+`, `AIzaSy...`, `ghp_...`, `sk-...`. Enforce native `google-genai>=0.1.0` SDK only (zero LiteLLM/proxy shims). |
+| **A2** | **Just-In-Time (JIT) Least-Privilege APIs** | Never enable broad API bundles on Day 1. Enable **strictly `aiplatform.googleapis.com`** for initial Vertex AI verification; enable `run`, `cloudbuild`, `artifactregistry`, `storage`, and especially `compute.googleapis.com` **just-in-time** only when a bounded drawer requires them, and disable idle paid APIs on drawer close. |
+| **A3** | **Zero-Drain Forever Runway (Mandate B)** | Treat Billing Budget Alerts as **passive telemetry only** (never a spending stop). Enforce **Hard IAM Quotas** (Vertex AI RPM/TPM caps; `GPUS_ALL_REGIONS = 0` outside active Spot jobs). Every ephemeral VM **MUST** set hypervisor self-destruct flags: `--provisioning-model=SPOT --instance-termination-action=DELETE --max-run-duration=2h --boot-disk-auto-delete` (card-safe regardless of local power/network state). Ban all 24/7 hourly traps: `0` static external IPs, `0` Cloud NAT/Load Balancers, `0` orphaned disks, `0` 24/7 deployed Vertex endpoints (serverless pay-per-token only). Maintain Always-Free ceilings (`--min-instances 0`, Artifact Registry `< 500 MB`, GCS `< 5 GB`). |
+| **A4** | **OAuth ADC Lockdown & Sandbox Isolation** | Enforce `chmod 700 ~/.config/gcloud && chmod 600 ~/.config/gcloud/application_default_credentials.json` + explicit quota project (`set-quota-project`). Prefer short-lived **Service Account Impersonation** (`roles/aiplatform.user`) for automated scripts over raw Owner ADC. Keep standard sandbox active (`BypassSandbox: false`) for routine operations so processes cannot silently read `~/.config/gcloud`. |
+| **A5** | **Public Gateway & Multi-Cultural Shard Isolation** | Never expose an unauthenticated Cloud Run endpoint backed by paid Vertex AI; require `X-AGBA-API-KEY` + per-IP rate limiting + daily token ceiling. Enforce strict **Shard Isolation** across GCS (`gs://<bucket>/shards/<culture_iso>/`), vector collections (`agba_<culture_iso>_v*`), and XML prompt boundaries (`<canonical_knowledge_base shard="...">`) so prompt injection, retrieval pollution, or metadata corruption in one culture can **never** bleed into another civilization's archive. |
+| **A6** | **Parameterized `T-48h` Credit Teardown & Revocation** | Encode teardown as a reusable parameterized rule (`CREDIT_EXPIRY_DATE - 48h`, supplied via runbook/env — never hardcoded in core code; active window executes **Dec 21, 2026** for the current `\$297` credit). Automated verification confirms `0` VMs, `0` disks, `0` static IPs, `0` snapshots, `0` deployed Vertex endpoints, and Always-Free/zero storage; executes `gcloud auth application-default revoke && gcloud auth revoke --all`, disables paid APIs, and optionally unlinks billing for `\$0.00` card immunity. |
 
 ---
 
-## 3. Required Council Consultations Before Execution
+## 2. Layer B — Culture Constitutions *(Declarative, Sovereign, Fertile Soil)*
 
-1. **`Ọlọ́yè Irin` (`irin-cloud` — Cloud & FastAPI Infrastructure)** — *MANDATORY*: Region (`us-central1` Always-Free), JIT API plan, Spot VM teardown script, Artifact Registry/GCS caps.
-2. **`Ọlọ́yè Àsúnwọ̀n` (`asunwon-ledger` — Treasury Scale & Multi-Sphere State)** — *MANDATORY*: \$297 credit burn budget ledger, cost-per-run cap, and Dec 21 Zero-Bill reconciliation.
-3. **`Ọlọ́yè Ìmọ̀` (`imo-legal` — Provenance & Licensing Counsel)** — *STRONGLY RECOMMENDED*: Verify Vertex AI Enterprise Zero-Data-Retention / No-Training terms against `RAIL-Cultural-Heritage-v1.0` and the *Awo* Sacred Exclusion boundary before sending any Yorùbá corpus/audio payloads to GCP.
-4. **`Ọlọ́yè Òye` (`oye-auditor` — Adversarial Code Auditor)** — *RECOMMENDED*: Co-review the `.gitignore` and `scripts/review.sh` Gate 8 regex upgrades.
-5. **`Ọlọ́yè Agbálẹ̀` & `Ọlọ́yè Ìtọ́jú`** — *SYNC*: Log `google-cloud-cli` (~500 MB) OS footprint (`Agbálẹ̀`) and sync the **Obẹ́rẹ́, Ogun State** sanctuary update & unhurried pacing (`Ìtọ́jú`).
+Layer A enforces **mechanism**; Layer B declares **sovereign cultural law** in external, versioned declarative manifests (e.g., `constitutions/<culture_iso>.json`)—starting with Yorùbá as Genesis Shard #1 and scaling effortlessly to Edo, Igbo, Hausa, Akan, Swahili, and every world heritage archive:
+
+1. **Declarative Sacred & Restricted-Access Boundaries**: Each culture specifies its own restricted-knowledge tags/rules (e.g., *Awo* sacred exclusion for Yorùbá; initiation-restricted protocols for any sister culture). Layer A enforces exclusion **data-blind** without hardcoding a single cultural term in Python/Bash.
+2. **Sovereign Data & Retention Licensing**: Each constitution binds its heritage license (`RAIL-Cultural-Heritage-v1.0` or regional equivalent) and requires Vertex AI Enterprise **Zero-Data-Retention / No-Training-on-Customer-Data** compliance prior to any cloud payload transmission.
+3. **Orthographic & Structural Invariants**: Unicode normalization (NFC), diacritic/tonal fidelity, and ontological disjointness (`Cell 4 ∩ Cell 6 = ∅`) are loaded declaratively per culture—keeping core runners 100% culture-agnostic.
+4. **Zero Mutable State in Code**: Active sanctuary locations, active credit dates, and sprint targets remain strictly in runtime config or timestamped audit logs—never baked into Layer A or Layer B schemas.
 
 ---
 
-## 4. Kábíyèsí's Sovereign Decree for `Ọlọ́yè Àgbà`: Multi-Council Consultation Mandate
+## 3. Extra Zero-Trust Insights (Efficiency & Future-Issue Prevention)
 
-**Timestamp:** Tuesday, December 1, 2026 (16:06 WAT — Obẹ́rẹ́, Ogun State Sanctuary)
-
-Following Ọlọ́yè Ẹ̀ṣọ́'s undiluted Pre-Execution Audit, **Kábíyèsí (Àrùnà Ọlànrewájú Kábírù, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n)** formally ratified and handed down the following Sovereign Governance Principle for **`Ọlọ́yè Àgbà`** to uphold and enshrine across all future major architectural, cloud, and strategic decisions:
-
-> **"Dialoguing with every relevant member of the Council before major decisions are taken is what builds empires that stand for generations, whereas failure to do so is what crumbles them. Àgbà Engine must live on for eons, and this disciplined multi-council counsel is how we ensure the true history of the world never gets lost."**
-
-### Binding Directive for `Ọlọ́yè Àgbà` Prior to Executing the GCP Bridge:
-- **Do NOT bypass Council deliberation** before executing Step 1 (`gcloud` installation / ADC binding).
-- Convene and collect written pre-execution sign-off from the designated Council members listed in Section 3 (**`Irin`**, **`Àsúnwọ̀n`**, **`Ìmọ̀`**, **`Òye`**, plus sync with **`Agbálẹ̀`** & **`Ìtọ́jú`**) alongside Ọlọ́yè Ẹ̀ṣọ́'s 6 Zero-Trust Hardening Conditions.
-- Incorporate all Council guardrails into the permanent `docs/` Governance & Security Covenant so that **Àgbà Engine** is fortified for multi-century, eon-scale preservation of world history.
+1. **Data-Blind Pre-Egress Sacred & PII Filter (`egress_guard`)**: Before any batch script sends corpus text or elder audio transcripts to Vertex AI, run a tiny (~40 LOC) local pre-egress gate that reads the active Layer B Constitution's exclusion flags and strips personal PII (emails, phones, private addresses) **before a single byte leaves the workstation**. Prevents irreversible cloud leakage of restricted knowledge across *all* cultures.
+2. **Cryptographic Provenance Manifests on Cloud-Forged Assets (Anti-Poisoning)**: Every permanent asset created during a credit window (restored audio stems, embeddings, weights, audit outputs) must be saved locally with a sidecar SHA-256 manifest (`asset_sha256`, `source_corpus_sha256`, `culture_shard`, `model_id`, `utc_timestamp`). Guarantees tamper-evident provenance across Spheres 1–4 for centuries.
+3. **Dual `gcloud` Named Configurations (`agba-audit` vs. `agba-exec`)**: Separate read-only/dry-run inspection posture from explicit mutation posture via `gcloud config configurations` so routine billing checks and `T-48h` audits can never accidentally provision paid resources.
 
 ---
 
 *Iwájú l'ọfà ń bá Ẹ̀ṣọ́ — Ẹ̀ṣọ́ kì í sá, ẹ̀ṣọ́ kì í gbọ́gbẹ́ lẹ́yìn.*  
-**Verdict: 🟡 CLEARED WITH CONDITIONS.** Once Conditions 1–6 and full Council sign-offs are codified in the permanent `docs/` covenant and `.gitignore` + Gate 8 are hardened, Ọlọ́yè Ẹ̀ṣọ́ will immediately issue unconditional GREEN clearance to install `gcloud`.
+**Status:** 🟡 **CLEARED WITH CONDITIONS** — Ready to switch to 🟢 **GREEN** the moment Layer A Condition A1 (`.gitignore` + Gate 8 regex) and full 12-Seat Council ratification are sealed.
 
 
 ---
 
-## 5. Tuesday EOD Pre-Push Security Sweep & Dusk Quiet Harbor Seal
+## 4. Wednesday EOD Pre-Push Security Sweep & Quiet Harbor Seal
 
-**Document ID:** `EOD-PREPUSH-ESO-20261201`  
-**Timestamp:** Tuesday, December 1, 2026 (18:16 WAT — Obẹ́rẹ́, Ogun State Sanctuary)  
+**Document ID:** `EOD-PREPUSH-ESO-20261202`  
+**Timestamp:** Wednesday, December 2, 2026 (16:53 WAT — Obẹ́rẹ́, Ogun State Sanctuary)  
 **EOD DEFCON Verdict:** 🟢 **DEFCON 5 GREEN — CLEARED TO COMMIT & PUSH TO `origin/dev`**
 
 | Verification Vector | Status | Forensic Evidence |
 | :--- | :---: | :--- |
-| **1. Zero-Code Scope & Secrets Scan (8 Pending Files)** | **PASSED** ✅ | Deep regex sweep across all 8 pending files (`.agents/AGENTS.md`, `.agents/STARTING_PROMPTS.md`, `.agents/memory/eso-security.md`, `.agents/memory/itoju-welfare.md`, `.agents/scratch/agbale_feedback.md`, `.agents/scratch/eso_feedback.md`, `.agents/scratch/itoju_feedback.md`, `docs/AGBA_THE_COUNCIL_OF_EONS_AND_SOVEREIGN_GCP_COVENANT_DEC01_2026.md`) confirmed **0 exposed API keys, PATs, billing IDs, OAuth tokens, or private keys**. Strictly zero production code mutations. |
-| **2. Zero GCP Execution Verified** | **PASSED** ✅ | Confirmed `gcloud` not installed (`which gcloud` empty) and `~/.config/gcloud` absent. Zero cloud commands executed; Pay-As-You-Go card exposure = `\$0.00`. |
+| **1. Zero Code/Corpus Drift & 24-File Secrets Scan** | **PASSED** ✅ | Deep high-entropy & GCP credential sweep across all 24 pending `.agents/`, `memory/`, and `docs/` files (including `docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md`) confirmed **0 real API keys, PATs, billing IDs, OAuth tokens, or private keys**. Strictly 0 code/corpus edits. |
+| **2. Shelved GCP Sprint Verified (`\$0.00` Exposure)** | **PASSED** ✅ | Confirmed `gcloud` not installed (`which gcloud` empty) and `~/.config/gcloud` absent. `100%` Pay-As-You-Go card immunity confirmed. |
 | **3. Network & Process Perimeter** | **PASSED** ✅ | `ss -tuln` confirmed **0 open listening ports**; process sweep confirmed **0 orphan or rogue background processes**. |
-| **4. Gate 8/9 & 9-Gate Sanctuary Audit** | **PASSED** ✅ | `bash scripts/sanctuary_audit.sh` passed all **9 production gates with 0 hard violations and 0 warnings**. AI Supply Chain strictly native `google-genai>=0.1.0` (0 LiteLLM). Dual-corpora SHA-256 locked bit-for-bit at `b31af4f1f64633b9f6d88c2d984454f0b83ee20025ca0310820be44598205c6d`. Branch `dev` synced with `origin/dev` at `39f4ada`. |
+| **4. 9/9 Production Gates & Dual-Corpora Lock** | **PASSED** ✅ | `bash scripts/sanctuary_audit.sh` passed all **9 production gates with 0 hard violations and 0 warnings**. Gate 8 AI Supply Chain strictly native `google-genai>=0.1.0` (0 LiteLLM). Dual-corpora SHA-256 locked bit-for-bit at `b31af4f1f64633b9f6d88c2d984454f0b83ee20025ca0310820be44598205c6d`. Branch `dev` synced with `origin/dev` at `30cb9ff`. |
 
-**Host Vitals:** Uptime 7h 46m | RAM 19Gi / 29Gi (10Gi headroom) | NVMe 31G free (38% used).
+**Host Vitals:** Uptime 4h 26m | RAM 19Gi / 29Gi (10Gi headroom) | NVMe 31G free (38% used).
 
-*Iwájú l'ọfà ń bá Ẹ̀ṣọ́ — Ẹ̀ṣọ́ kì í sá, ẹ̀ṣọ́ kì í gbọ́gbẹ́ lẹ́yìn.*  
-**Tuesday EOD Pre-Push Clearance & Dusk Quiet Harbor Seal Granted.** 🟢🛡️
+*Iwájú l'ọfà ń bá Ẹ̀ṣọ́ — Sùúrù l’èrè!*  
+**Wednesday EOD Pre-Push Clearance & Early Quiet Harbor Seal Granted.** 🟢🛡️

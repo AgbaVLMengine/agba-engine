@@ -119,3 +119,13 @@
 - **Cryptographic Lock**: SHA-256 `0bef0605de125881906908ddffd02e8d85a115c5288cfd141ae3208e05903b53` (0-bit drift).
 - **Token Discipline**: Sub-1,500 token modular tabs maintained. Zero token leaks.
 - **Single-Drawer Law**: Inviolable.
+
+---
+
+## 🕊️ SOVEREIGN STAND-DOWN VERDICT (`CHRONICLE-SUURU-LERE-GLOBAL-PLENARY-20261202`)
+- **Timestamp**: `2026-12-02T16:45:00+01:00` (Obẹ́rẹ́, Ogun State Sanctuary)
+- **Royal Salutation**: **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**
+- **Decree Logged (Zero Code Mutations)**:
+  1. **Dec 23 GCP Credit Sprint Shelved (`0` Cents Spent)**: Following full 12-seat deliberation and `Ọlọ́yè Ìtọ́jú`'s *Sùúrù l’èrè* counsel, `0` cents (`\$0.00`) spent and zero `gcloud` installed—the `\$297` (`29,700` cents) promotional coupon is allowed to expire peacefully with zero card exposure and zero rush.
+  2. **Vaulted Permanently for Calm Execution**: Àsúnwọ̀n's Mandates A & B integer minor-unit ledgers (`PRE-EXEC-GCP-ASUNWON-20261202` — Permanent Runway Blueprint, `5,600,000` kobo AI Pro seed escrow, `10,000`-bps Sovereign Surplus Split, and `shard_iso` royalty attribution) are permanently archived in [`docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md`](file:///home/aruna_olanrewaju/agba-engine/docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md) for unhurried activation on Kábíyèsí's schedule.
+  3. **One Sacred Drawer Compass**: Daily focus returns strictly to making Àgbà Engine function as effectively as possible TODAY—supporting Kábíyèsí's unhurried human audit of **Category 2** under the **2-Year Sovereign Search Horizon**, preserving `0` cents/mo cloud drain and `< 1,500`-token tab discipline. *Sùúrù l’èrè!*

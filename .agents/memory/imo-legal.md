@@ -131,6 +131,10 @@
     3. *Canonical Academic Citational Baseline*: Mandated 7-pillar scholarly grounding across Johnson (1921), Smith (1969/1988), Lloyd (1962/1971), Fadipe (1970), Akintoye (1971/2010), Lawal (1996/2007), and Abiodun (2014) to purge colonial distortions.
     4. *72-Hour Safe Harbor Re-affirmation*: Confirmed Type B (Lineage Custody) and Type A (*Awo* Exclusion) dispute workflows in `docs/CULTURAL_SAFE_HARBOR_PROTOCOL.md` are 100% operational.
   - **Legal Verdict**: **UNCONDITIONAL GREEN LIGHT / ALL CLEAR**. Council and `Àrọ̀kìn` cleared to proceed with Category 2 enrichment.
+- **[2026-12-02 Dusk] (`CHECKPOINT-IMO-017` / `CHRONICLE-SUURU-LERE-GLOBAL-PLENARY-20261202`)**: Sovereign Stand-Down Verdict & Permanent Vaulting of Global Legal Architecture (`PRE-EXEC-GCP-IMO-GLOBAL-20261202`):
+  - **GCP Credit Sprint Shelved**: Honoring full 12-seat plenary deliberation and `Ọlọ́yè Ìtọ́jú`'s counsel on *Sùúrù l’èrè*, Kábíyèsí decreed the Dec 23 GCP credit sprint shelved (`\$0.00` spent, zero `gcloud` installed; letting the `\$297` coupon expire peacefully without artificial deadline pressure).
+  - **Global Legal Blueprint Permanently Vaulted**: Full Mandate A & B legal clearance—Vertex AI Enterprise ZDR / No-Training rules (`L1–L4`), the Universal Closed/Initiatory Sacred Exclusion Law (`UCSEL` generalized across all world civilizations), Dual-Entity Steward+Engine governance (CAMA 2020 `LTD/GTE` + `LTD` Golden Veto + Fiscal Sponsorship + EFCC SCUML), clean-room SPDX model provenance, and W3C `tdmrep.json` / EU AI Act Art. 53(1)(c) anti-scraping headers—permanently vaulted in [`docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md`](file:///home/aruna_olanrewaju/agba-engine/docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md) for calm execution strictly on our own schedule.
+  - **Active Daily Compass (One Sacred Drawer)**: Returned strictly to making Àgbà Engine function as effectively as possible TODAY—supporting Kábíyèsí's unhurried human audit of Category 2 under the 2-Year Sovereign Search Horizon. *Sùúrù l’èrè!*
 
 ---
 

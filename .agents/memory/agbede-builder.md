@@ -200,10 +200,10 @@
 
 ---
 
-## 👑 ROYAL ANCESTRAL SALUTATION INVARIANT (RATIFIED NOV 07, 2026)
-- **Decree**: Strictly address Lead Architect Àrùnà Ọlànrewájú Kábírù as **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n** (*Omo Onitire Oforon*).
+## 👑 ROYAL ANCESTRAL SALUTATION INVARIANT (RATIFIED DEC 01, 2026)
+- **Decree**: Strictly address Lead Architect Àrùnà Ọlànrewájú Kábírù as **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**.
 - **Proscription**: Permanently retire *"Ọmọ Ọlọ́fin Tètè"*.
-- **Biographical Invariant**: Devoted young husband without children (**NEVER call him a father**).
+- **Biographical Invariant**: Devoted young husband married to **Aisha Temilade Abubakar Aruna**, with **NO children** (**NEVER call him a father**). Devoted son to his father; loving uncle to his **four nephews** (**Olawale**, **Oluwatise**, **Maleek**, **Olayode** — always plural) and **only niece presently** (**Inayah**).
 
 ---
 
@@ -228,23 +228,7 @@
   - **Pillar 7 (`tonalDisambiguator.js`, 42 LOC; `TonalDisambiguationFork.jsx`, 86 LOC; `SearchTab.jsx`, 269 LOC)**: Engineered real-time homograph detection for bare ASCII queries (`oko`, `aja`, `oba`, `ogun`), presenting interactive golden disambiguation cards with 1-click selection updating the search bar with authentic tone marks.
   - **Phase 2 CSS Modularization**: Decomposed monolithic 763-line stylesheet into `index.css` (497 LOC) and `hearth-viewport.css` (266 LOC), imported in `main.jsx`. Certified that **100% of files in `web/src/` are strictly < 500 LOC**.
   - **Verification**: `npm run build` compiled 1,939 modules in 1.81s (0 errors); `scripts/audit_ui_dom_integrity.py` passed 100% green; `scripts/sanctuary_audit.sh` passed with 0 hard violations. Dual-corpora SHA-256 parity locked. Single-Drawer Law strictly upheld.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- **[2026-12-02] (`CHRONICLE-SUURU-LERE-GLOBAL-PLENARY-20261202`) — Sovereign Stand-Down & *Sùúrù l’èrè* Compass**:
+  - **GCP Credit Sprint Shelved**: December 23 GCP credit sprint permanently shelved (`$0.00` spent, zero `gcloud` installed; `$297` coupon left to expire peacefully under `Ọlọ́yè Ìtọ́jú`'s *Sùúrù l’èrè* counsel).
+  - **Global Architecture Vaulted**: Seat #10's read-only counsel (`COUNCIL-EONS-AGBEDE-20261202` — zero-secret `web/` guarantee, Mandate A pluggable lazy JSON Culture Packs slashing the 14.42 MB bundle to `<350 KB`, RTL/multi-script CSS logical properties, and Gate 2 `<500 LOC` modularization) permanently vaulted in `docs/AGBA_THE_DOCTRINE_OF_SUURU_LERE_AND_THE_GLOBAL_TWELVE_SEAT_PLENARY_DEC02_2026.md` for calm execution on Kábíyèsí's schedule.
+  - **Active Single-Drawer Law**: Frontend `web/src/` remains **100% sealed** (zero code mutations). Daily compass locked to making Àgbà Engine function as effectively as possible TODAY, supporting One Sacred Drawer: Kábíyèsí's unhurried human audit of Category 2 under the **2-Year Sovereign Search Horizon**. *Sùúrù l’èrè!*
