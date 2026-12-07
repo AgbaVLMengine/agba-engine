@@ -451,3 +451,4 @@
 | **2026-12-01 17:16 UTC** | EOD-AGBALE-018: Tuesday Dusk Quiet Harbor Hygiene & Storage Sweep (Dec 01 — Docs/Vault Only) | 0 MB | 31G available | 🟢 Nominal |
 | **2026-12-02 15:46 UTC** | CHRONICLE-SUURU-LERE-GLOBAL-PLENARY-20261202: GCP Sprint Stand-Down Logged (Zero gcloud, \$0.00 Spent) | 0 MB | 31G available | 🟢 Nominal |
 | **2026-12-02 15:53 UTC** | EOD-AGBALE-019: Wednesday EOD Hygiene & Storage Sweep (Dec 02 — Sùúrù l’èrè Ratification, Docs/Vault Only) | 0 MB | 31G available | 🟢 Nominal |
+| **2026-12-07 19:36 UTC** | Scheduled Storage Sentinel Sweep | 0 MB | 15G available | 🟢 Nominal |
