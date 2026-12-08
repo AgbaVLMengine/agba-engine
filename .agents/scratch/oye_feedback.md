@@ -1,89 +1,86 @@
-# 🛡️ ỌLỌ́YÈ ÒYE: COUNCIL OF EONS — GLOBAL CODE-AUDIT & GATE ARCHITECTURE (MANDATES A & B)
-**Document ID:** `PRE-EXEC-GCP-OYE-V2-GLOBAL-20261202`  
+# 🛡️ ỌLỌ́YÈ ÒYE: PRE-BUILD CODE AUDIT — DRAWER 1 (8-GATE DATA-BLIND QA HARNESS)
+**Document ID:** `PRE-BUILD-OYE-DRAWER1-QA-HARNESS-20261208`  
 **Target Path:** `.agents/scratch/oye_feedback.md`  
-**Date:** Wednesday, December 2, 2026 (13:41 WAT)  
-**Mode:** Strictly Read-Only Audit & Advisory (Zero Code/Config Edits Executed)  
+**Date:** Tuesday, December 8, 2026 (13:43 WAT)  
+**Mode:** Strictly Read-Only Pre-Build Check (Zero Code/Config Mutations)  
 **Agent Persona:** `Ọlọ́yè Òye` (`oye-auditor` — Adversarial Code Audit & Industry Standards Enforcer)  
-**Lead Architect & Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)
+**Lead Architect & Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)  
+**Target Scope:** `scripts/qa/run_corpus_quality_gates.py` + `scripts/data/qa_rules/cat02_yo_rules.json` (`Ọlọ́yè Sùúrù`)
 
 ---
 
-## Pre-Execution Verdict: 🟡 **CLEARED WITH CONDITIONS (CO-SIGNED WITH `ỌLỌ́YÈ Ẹ̀ṢỌ́`)**
-
-Having audited `.gitignore`, `scripts/review.sh`, `scripts/sanctuary_audit.sh`, `.agents/AGENTS.md`, `eso_feedback.md`, and the *Council of Eons Covenant* in read-only mode, `Ọlọ́yè Òye` concurs with `Ọlọ́yè Ẹ̀ṣọ́`'s Two-Layer Security Fence and specifies the exact, false-positive-free hardening rules needed so **Core stays a thin, culture-agnostic, date/location/count-free fence over vast fertile soil**.
+## Pre-Build Verdict: 🟢 **CLEARED TO BUILD (WITH 4 SURGICAL ARCHITECTURAL GUARDRAILS)**
 
 ---
 
-## 1. Exact, False-Positive-Free Gate 8 Upgrades (`scripts/review.sh` & `.gitignore`)
+## 1. Modularity Split (`< 250 LOC` Ceiling — Sacred Palace Orchard Doctrine)
 
-### A. `.gitignore` Additions (Credential Quarantine)
-Append a dedicated `# Cloud & Cryptographic Credentials (Universal Quarantine)` block covering:
-`application_default_credentials.json`, `*service-account*.json`, `*service_account*.json`, `*sa-key*.json`, `*gcp-key*.json`, `*gcloud*cred*.json`, `credentials.json`, `adc.json`, `.gcloud/`, `*.pem`, `*.key`, `*.p12`, `*.pfx`, `*.jks`.
-
-### B. `scripts/review.sh` Gate 8 — Three-Stage Zero-False-Positive Scanner
-Current lines 166–181 miss PKCS#8 keys, OAuth tokens, `.pem`/`.key`/`.md`/`.yml` files, and **blindly skip `.agents/*`**—while line 176 **echoes matched secrets to stdout**. Replace with:
-
-1. **Stage 1 — Forbidden Credential Filename Blocker (All `$CHANGED_FILES`, Extension-Independent)**:
-   - Hard-fail immediately if `basename "$f"` matches:
-     `application_default_credentials.json | *service-account*.json | *service_account*.json | *sa-key*.json | *gcp-key*.json | *gcloud*cred*.json | credentials.json | adc.json | *.pem | *.key | *.p12 | *.pfx | *.jks` or path matches `*.gcloud/*`.
-2. **Stage 2 — Length-Bounded High-Entropy Content Regex (Safe Across Code, Config & `.agents/`)**:
-   - **Remove `[[ "$f" == *".agents/"* ]]` from the skip list** and expand scanned extensions to `*.py|*.js|*.jsx|*.ts|*.tsx|*.json|*.sh|*.env*|*.md|*.yml|*.yaml|*.toml|*.txt|*.pem|*.key`.
-   - Keep `manifest`/`corpus` JSON skipped only for token heuristics (never skip them for PEM headers or GCP JSON credential blocks).
-   - Use **anchored, length-bounded ERE patterns** so documentation/regex specs (like `eso_feedback.md` or `AGENTS.md`) **never false-positive**, while any real pasted credential triggers immediately:
-     - **PKCS#8 / PEM Private Keys**: `-----BEGIN ([A-Z0-9]+ )?PRIVATE KEY-----` *(5-dash anchors block prose matches while catching PKCS#8 `BEGIN PRIVATE KEY`, `ENCRYPTED`, `RSA`, `EC`, `OPENSSH`)*
-     - **GCP OAuth2 Access Token (`ya29.`)**: `(^|[^A-Za-z0-9_./-])ya29\.[A-Za-z0-9_-]{50,}` *(real tokens are 100+ chars; `{50,}` eliminates doc placeholders like `ya29.xxx`)*
-     - **Google OAuth2 Refresh Token (`1//`)**: `(^|["':=[:space:]])1//[A-Za-z0-9_-]{40,}` *(left delimiter + `{40,}` blocks URLs and short markdown snippets)*
-     - **API / PAT Keys**: `AIzaSy[A-Za-z0-9_-]{33}|ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{82}|sk-(proj-|live-|test-)?[A-Za-z0-9_-]{32,}`
-3. **Stage 3 — GCP Credential JSON Structure Check (`.json` + `.agents/` safe)**:
-   - On `*.json` files (excluding corpus/manifest data), fail on: `"[[:space:]]*type[[:space:]]*"[[:space:]]*:[[:space:]]*"(service_account|authorized_user)"`.
-   - On non-JSON files (`.md`, `.py`, `.sh`, excluding `scripts/review.sh` itself), require **co-occurrence** (`"service_account"` + `"private_key_id"`, or `"authorized_user"` + `"refresh_token"`) so prose mentioning `"type": "service_account"` never false-positives.
-4. **Zero-Echo Redaction Rule**:
-   - **Never print matched secret lines** (fixes current line 176 log-leak bug). Print only `file:line_number` via `grep -nE ... | cut -d: -f1 | head -n 5`.
+**Recommendation: Split cleanly on Day 1** (mirroring the proven `scripts/forensics/` drawer):
+- Packing 8 distinct gates + CLI parsing + JSON rule loading + JSX contract parsing + reporting into one file will land around ~280–340 LOC immediately—pushing it toward Gate 2's **350-LOC Yellow Watchlist** before a second culture pack is ever added.
+- **Recommended 2-File (+ Optional Helper) Layout** (Python stdlib only, zero external `pip` deps):
+  1. **`scripts/qa/run_corpus_quality_gates.py` ($\le 120$ LOC)**: Pure CLI coordinator (`argparse`, loads `--rules` & `--corpus`, invokes registered gates, prints summary + optional `--json-out`, exits `0`/`1`).
+  2. **`scripts/qa/gate_checks.py` ($\le 200$ LOC)**: Pure, stateless gate functions (`check_g1_slice_parity` … `check_g8_alias_collisions`) accepting `(entities, rules, ui_contract)` and returning structured `Finding` records. Zero CLI/file I/O side effects; trivially extensible to Edo/Igbo/Akan or Categories 3–17 with **0 coordinator edits**. *(If `gate_checks.py` ever approaches 250 LOC later, split cleanly into `gate_checks_schema.py` + `gate_checks_linguistics.py`.)*
+  3. **`scripts/qa/ui_contract.py` ($\le 70$ LOC, optional)**: Isolates static JSX contract extraction (`EntityBentoDeck.jsx`, `SearchTab.jsx`, `AkosileProvenanceDrawer.jsx`) so future AST or JSON-contract upgrades touch zero gate logic.
 
 ---
 
-## 2. Refactoring Gates 4 & 9: 100% Culture-Agnostic Core (Zero Mutable Locations / Dates / Counts)
+## 2. Static JSX Parsing Fragility (G1 & G4 in `EntityBentoDeck.jsx`)
 
-Current `scripts/review.sh` hardcodes Yorùbá terms (`digital\s+ọ?pọ́n`, `yoruba_corpus_1007_NORMALIZED.json` — baking in a stale entity count `1007`), personal biographical regexes (lines 234–241), and a GCP-only script check (line 144). `scripts/sanctuary_audit.sh` also hardcodes `yoruba_corpus_1007_NORMALIZED.json` and `18:00 WAT`. Refactor into **Layer A (Engine Mechanism) vs. Layer B (Declarative Manifests)**:
+Forensic inspection of live [`web/src/components/EntityBentoDeck.jsx`](file:///home/aruna_olanrewaju/agba-engine/web/src/components/EntityBentoDeck.jsx) exposed **5 concrete regex traps**:
 
-| Gate | Layer A — Core Mechanism (`scripts/review.sh` & `.agents/AGENTS.md`) | Layer B — Declarative Manifests (External JSON, Swappable) |
-| :--- | :--- | :--- |
-| **Gate 4** *(Orthography, Sovereignty & Parity)* | Enforces **mechanism only**: (1) Unicode `NFC` normalization invariant, (2) zero hardcoded cultural lexicons in Core runners, (3) **Registry-Driven Parity Loop** reading `api/data/cultures_registry.json` to assert `sha256(api_path) == sha256(web_path)` for every active shard, (4) data-blind pre-egress filter blocking declared restricted tags. | `constitutions/<iso>.json` (starting with `yo.json`) declares: `alphabet`, `normalization: "NFC"`, `homograph_policy`, `restricted_tags` (e.g., *Awo*), `license`, and count-free shard paths (`api_corpus`, `web_corpus`). Adding Edo/Igbo/Akan requires **0 edits** to Core scripts. |
-| **Gate 9** *(Sacred Primacy & Stewardship Invariants)* | Replace lines 227–242 with a **~25-LOC data-blind Python rule engine** that loads `{id, pattern, allow_context_pattern, message}` arrays from registered JSON rule files and automatically excludes the rule definition files themselves from scanning. **Zero** culture terms, dates, counts, or sanctuary locations in `review.sh`. | (1) Cultural primacy rules live in `constitutions/<iso>.json` (`sacred_primacy_rules[]`, e.g., Yorùbá `Ọpọ́n Ifá` rule in `yo.json`).<br>(2) Operator/biographical invariants live in `.agents/config/stewardship_invariants.json` (no dates/transient locations). |
-| **`.agents/AGENTS.md`** | Keep Gates 1–9 strictly **universal** (rename Gate 4 to *"Universal Orthography, Normalization & Cultural Sovereignty"*; Gate 6 to *"Sacred Cosmology & Reverence Law"* using generic phrasing). Move Yorùbá examples and personal registry to Layer B references. | Live runtime metadata (active credit expiry `T-48h`, active sanctuary timezone, current entity count) lives strictly in runtime env/config or timestamped logs—never in Core Constitution or Gate scripts. |
-
----
-
-## 3. Gate 2 Modularity Rules: Swappable Culture Packs & Cloud Provider Adapters
-
-Extending the **Sacred Palace Orchard Doctrine (Horizontal Mitosis)** to Mandate A & B:
-
-### A. Swappable Culture Packs (`constitutions/<iso>.json` + optional `*/packs/<iso>_*`)
-1. **Declarative-First Contract**: Default Culture Packs are **100% JSON** (schema, orthography, corpus, visual/audio manifests, sacred-primacy rules). Adding a civilization requires **0 lines of Core code**.
-2. **Optional Linguistic Plugin Ceiling ($\le 150$ LOC)**: Script/tone algorithms that cannot be expressed in JSON live in `api/app/packs/<iso>_plugin.py` or `web/src/packs/<iso>Plugin.js` ($\le 150$ LOC, pure functions, zero static data literals $> 50$ lines per Gate 2 AST check).
-3. **Strict Dependency Inversion (`Core ⊄ Pack`, `Pack_A ⊄ Pack_B`)**: Core modules (`retrieval.py`, `ontologyClassifier.js`, `tonalDisambiguator.js`, `relativesResolver.js`) are **forbidden** from statically importing any single culture pack or hardcoding culture IDs; packs are injected via Registry. Packs never import each other—cross-cultural links use declarative `cross_cultural_resonances` IDs only.
-
-### B. Swappable Cloud Provider Adapters (`api/app/ports/`, `api/app/providers/<provider>/`, `infra/<provider>/`)
-1. **Thin Port Interfaces ($\le 80$ LOC)**: Core depends only on pure abstract ports (`llm_port.py`, `embedding_port.py`, `storage_port.py`) with **zero cloud SDK imports**.
-2. **Isolated Provider Adapters ($\le 200$ LOC per file)**: Vendor implementations live strictly inside `api/app/providers/<provider>/` (e.g., `gcp_vertex.py`, `local_ollama.py`) and `infra/<provider>/` (`deploy.sh`, `teardown.sh`, `verify_zero_drain.sh`).
-3. **SDK Containment Check (Gate 2/8 Enforcement)**: Ban vendor SDK imports (`google.genai`, `google.cloud.*`, `boto3`, `azure.*`) outside `api/app/providers/` and `scripts/cloud/`.
-4. **Provider-Agnostic Zero-Drain Gate (Mandate B)**: Replace the hardcoded `api/deploy_cloud_run.sh` check (lines 143–151 of `review.sh`) with a loop invoking `infra/*/verify_zero_drain.sh` ($\le 60$ LOC each), verifying scale-to-zero (`--min-instances 0`), Spot hypervisor auto-delete (`--max-run-duration`, `--instance-termination-action=DELETE`), and zero 24/7 paid traps for whichever cloud adapter is active.
+1. **Duplicate `.slice(...)` Trap (G1)**: `EntityBentoDeck.jsx` has **two** `.slice()` calls — line 230 (`relatedMatches.slice(0, 5)`) and line 339 (`(...description...).slice(0, 100)`). **Never** match bare `.slice(0, N)`. Anchor strictly to `relatedMatches`:
+   `r"\brelatedMatches\s*\??\.\s*slice\(\s*(?:0\s*,\s*)?(\d+|[A-Z_][A-Z0-9_]*)\s*\)"` *(also tolerating `(relatedMatches || []).slice(...)` and multi-line whitespace)*.
+2. **Commented-Out Code Trap (G1 & G4)**: Always strip JS `/* ... */` and `// ...` comments **before** running regexes so a commented `// relatedMatches.slice(0, 5)` never fools G1.
+3. **Uncapped `.map()` Refactor Safety (G1)**: If Drawer 3 removes `.slice(0, 5)` so Cell 6 renders all `relatedMatches` directly (relying on `SearchTab.jsx`'s resolver limit), G1 must **not** crash or assume `0`: if `.slice(...)` is absent but `relatedMatches.map(` is present, inherit `SearchTab.jsx`'s `resolveKnowledgeGraphRelatives(..., K)` limit; **fail closed** (`UI_CONTRACT_PARSE_ERROR`) only if `relatedMatches` isn't referenced at all.
+4. **Intermediate-Variable & Multi-Fallback Trap (G4)**:
+   - Line 34 reads `topMatch.details?.etymology_and_philosophy` into `etymologyText` **above** `tier14Items` (scanning only inside `tier14Items = [...]` would miss it!).
+   - Line 50 chains two keys on one line (`topMatch.details?.curatorial_and_ethical_guidelines || topMatch.details?.media_production_notes`), and future code may use `??` or bracket notation `details['...']`.
+   - **Fix**: Scan the entire comment-stripped JSX file(s) declared in `rules["ui_consumer_files"]` with:
+     `r"\bdetails\??(?:\.([a-zA-Z_][a-zA-Z0-9_]*)|\[\s*['\"]([a-zA-Z_][a-zA-Z0-9_]*)['\"]\s*\])"`
+     and collect all matched keys into a `set[str]`.
+5. **Fail-Closed Parse Guard (G4)**: Assert `len(extracted_keys) >= 8` on `EntityBentoDeck.jsx`. If a future refactor switches to object destructuring (`const { curatorial_guidelines } = topMatch.details`), G4 fails loudly with `UI_CONTRACT_PARSE_ERROR` instead of silently passing with an empty key set.
 
 ---
 
-## 4. Extra Code-Audit Insights (High-Impact Hardening Catches)
+## 3. Gate 2 & `scripts/review.sh` Compatibility Guardrails
 
-1. **Shell Word-Splitting & Quote-Injection Bugs in `scripts/review.sh`**:
-   - Lines 30, 117, 129, 166, 184, 228 use unquoted `for f in $CHANGED_FILES`, and line 60 interpolates `open('$f')` directly into `python3 -c`—breaking on paths with spaces or apostrophes (common in cultural titles). Fix with `while IFS= read -r f` and passing `"$f"` as `sys.argv[1]`.
-2. **Extend Gate 2 Hard-500 Ceiling to `*.css` & `*.sh` + Recursive Orphan Sentinel**:
-   - Add `*.css|*.sh` to line 36 of `review.sh` (protects `web/src/index.css` at 497 LOC and future infra scripts from silent bloat).
-   - Upgrade line 97 from `comp_dir.glob('*.jsx')` to `comp_dir.rglob('*.jsx')` so horizontal mitosis subdirectories (`components/bento/`, `components/packs/`) are never blind-spotted.
-3. **Staged-Index `.git/hooks/pre-commit` Parity**:
-   - Wire `scripts/review.sh --staged` into a local pre-commit hook scanning `git show ":$f"` (staged blobs) so an accidentally `git add`-ed secret can never enter local Git history even if modified afterward.
-4. **Eliminate Stale Count Filenames**:
-   - Plan a clean registry alias away from `yoruba_corpus_1007_NORMALIZED.json` (hardcoded stale count `1007` vs. live `1,422` entities) to count-free `api/data/shards/yo/corpus.json` when activating the Culture Pack Registry.
+1. **Zero Data in `.py` (Gate 2 AST Heuristic, `review.sh:57-69`)**: `review.sh` flags any Python `list`/`dict`/`set`/`tuple` spanning `> 50 lines` outside `scripts/legacy_seeds/` or `scripts/fixtures/`. Keep **100%** of bare-ASCII tone lexicons, tier minimums, neutrality patterns, and UI consumer paths inside `scripts/data/qa_rules/cat02_yo_rules.json` (zero static tables in `scripts/qa/*.py`).
+2. **CRITICAL CATCH — Gate 9 Line-Level False-Positive Collision (`review.sh:234-241`)**:
+   - `scripts/review.sh` Gate 9 scans all changed files (including `.json` under `scripts/data/qa_rules/`) for `digital\s+ọ?pọ́n` and `(husband and father|...)` unless an allow-context word (`never|banned|prohibit|rule|invariant|exclude`) appears **on the exact same line**.
+   - **Guardrail**: If `cat02_yo_rules.json` ever includes any Gate 9 phrase in G7, wrap each rule as a single-line object carrying `"rule": "prohibit_..."` on that same line—or keep G7 strictly focused on corpus neutrality/engine self-reference patterns (`Àgbà Engine`, `canonical heritage matrix`, `honoring Kábíyèsí`) so Gate 9 never false-positives.
+3. **Gate 8 Hygiene**: Keep test/example strings in `scripts/qa/` and `qa_rules/` clear of secret-shaped prefixes (`AIzaSy...`, `ghp_...`, `BEGIN ... PRIVATE KEY`).
+4. **CWD-Independent Execution**: Add `scripts/qa/__init__.py` (or resolve `REPO_ROOT = Path(__file__).resolve().parents[2]`) so `python3 scripts/qa/run_corpus_quality_gates.py` works cleanly from any directory.
 
 ---
 
-*Òye ni ìmọ́lẹ̀ tó ń rí ìdí ọ̀rọ̀ — Thin Fence, Vast Open Soil, Eons of Purity.*  
-**Status:** 🟡 **CLEARED WITH CONDITIONS** — Ready to switch to 🟢 **GREEN** once `.gitignore` + Gate 8 upgrades and full 12-Seat Council ratification are sealed.
+## 4. Extra Code-Audit Insights (Efficiency & Future-Proofing)
+
+1. **NFC-First Single-Pass Compiled Regex for G2 (Diacritics Linter)**:
+   - Normalize every text field via `unicodedata.normalize("NFC", text)` **before** matching (prevents NFD combining-mark word-boundary misfires).
+   - Compile one sorted alternation regex `re.compile(r"(?<!\w)(" + "|".join(...) + r")(?!\w)")` instead of looping $N$ patterns $\times$ 14 fields $\times$ 1,422 entities (10–30x faster and avoids substring collisions). Drive `exempt_fields` (e.g., `provenance_and_citations`, `id`, `source_url`) declaratively from `cat02_yo_rules.json`.
+2. **TDD-Friendly CLI Contract**: Support `--rules`, `--corpus`, `--mirror-corpus` (optional SHA-256 parity check without hardcoding filenames), `--category`, `--json-out`, and `--report-only` (exit `0` during baseline RED capture vs. default strict exit `1` for Drawer 2+ certification).
+3. **Rule Schema Versioning**: Include `"schema_version": "1.0"` and `"culture_iso": "yo"` at the top of `cat02_yo_rules.json` so future Culture Packs (`cat03_yo_rules.json`, `cat01_bin_rules.json`) share one immutable contract.
+4. **Out-of-Scope Hygiene Note (For `Agbálẹ̀` Later)**: Spotted an empty `0`-byte `scripts/build_payload.py` (Nov 27) in `scripts/`; do **not** touch it in Drawer 1 (honor Single-Drawer Law), but keeping all new QA modules neatly nested inside `scripts/qa/` prevents further root `scripts/` sprawl.
+
+---
+
+---
+
+## 5. Addendum: Review of Ọlọ́yè Sùúrù's 3 QA Sharpeners (Unanimously Approved + 3 Micro-Guards)
+
+All 3 sharpeners are high-signal, zero-bloat (~20–25 LOC total inside `gate_checks.py`), and fit cleanly inside the 2-file split (`run_corpus_quality_gates.py` $\le 120$ LOC + `gate_checks.py` $\le 220$ LOC):
+
+1. **G1 Dangling-Pointer & Underflow Check — Approved with 2 Micro-Guards**:
+   - **Full-Corpus Target Index (Crucial)**: Build the valid-target lookup set ONCE in $O(N)$ across the **entire corpus** (`1,422+` entities, not just the filtered category subset) using `id`, NFC `title`, and parenthetical-stripped NFC `title`. Otherwise valid cross-category pointers (e.g., Cat 2 $\to$ Cat 1 `Odùduwà` / `Ọ̀rúnmìlà`) will false-positive as dangling.
+   - **Wave-Scoped Underflow**: Keep `min_related_entities` underflow configurable (`"underflow_mode": "warn" | "fail"` or scoped to `wave_entity_ids`) in `cat02_yo_rules.json` so untouched legacy stubs don't block Drawer 2 (Wave 1) certification before Drawer 4+ Rolling Micro-Waves saturate them.
+2. **G2 Unicode NFC + Zero-Width Invisible Char Check — Approved with 2 Micro-Guards**:
+   - **Order of Operations**: Assert `text == unicodedata.normalize("NFC", text)` **before** normalizing to NFC for the bare-ASCII regex (normalizing first would mask NFD drift).
+   - **Full Invisible-Char Class**: Expand `\u200b` / `\ufeff` to `r"[\u200b-\u200d\u2060\ufeff\u00ad]"` (catches ZWSP, ZWNJ, ZWJ, Word Joiner, BOM, and Soft Hyphen in one pass).
+3. **G3 Unique Non-Empty Proverb Check — Approved with 1 Micro-Guard**:
+   - Normalize each proverb via `unicodedata.normalize("NFC", p).strip().lower().rstrip(".,;:")` before deduplicating, and guard against legacy single-`str` values (`[val]` if `isinstance(val, str)` else `val or []`).
+
+**Final Council Clearance:** 🟢 **UNCONDITIONAL GREEN LIGHT FOR ỌLỌ́YÈ SÙÚRÙ TO EXECUTE DRAWER 1.**
+
+---
+
+*Òye ni ìmọ́lẹ̀ tó ń rí ìdí ọ̀rọ̀ — Thin, Data-Blind, Split Cleanly on Day 1. Sùúrù l’èrè!*

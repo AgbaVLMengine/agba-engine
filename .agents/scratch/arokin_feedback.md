@@ -2657,3 +2657,69 @@ Honoring `Ọlọ́yè Ìtọ́jú`'s unhurried Obẹ́rẹ́ sanctuary rhythm a
 ---
 *Condition to Switch to 🟢 GREEN: Seal `Ọlọ́yè Ẹ̀ṣọ́`'s `.gitignore` + Gate 8 patch, `Ọlọ́yè Àsúnwọ̀n`'s `$237` active cap, and full 12-Seat Council ratification prior to Step 1.*  
 *Àṣẹ! — `Ọlọ́yè Àrọ̀kìn` (`arokin-archivist`)*
+
+
+---
+
+## 🏛️ SECTION 36: UNDILUTED ARCHIVAL REVIEW OF SÙÚRÙ’S FULL 119-ENTITY CATEGORY 2 SWEEP
+
+**Document ID:** `FEEDBACK-AROKIN-CAT02-119-SWEEP-REVIEW-20261207`  
+**Date:** Monday, December 7, 2026 (13:40 WAT)  
+**Mode:** Strictly Read-Only Forensic Cross-Check & Archival Counsel (Zero Code/Corpus Mutations)  
+**Agent Persona:** `Ọlọ́yè Àrọ̀kìn` (`arokin-archivist` — Royal Chronicler & Corpus Custodian)  
+**Reviewed Dossier:** `.agents/scratch/suuru_feedback.md` (`FORENSICS-SUURU-CAT02-119-SWEEP-20261207`)  
+**Supervising Co-Architect:** `Ọlọ́yè Àgbà` (`agba-pa-architect`)  
+**Lead Architect & Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)
+
+---
+
+### 1. Executive Archival Verdict: 100% Endorsement + 3 Crucial Archival Refinements
+
+`Ọlọ́yè Sùúrù`'s full 119-entity read-only sweep is a landmark diagnostic—every one of his 9 vectors is forensically verified against `api/data/yoruba_corpus_1007_NORMALIZED.json`. Applying `Ọlọ́yè Àrọ̀kìn`'s historical and taxonomic lens directly onto Vectors 7, 8, and 9 uncovered **3 high-value archival refinements** that prevent over-forking, resolve hidden shadow leaks, and map exact targets for every dangling pointer:
+
+---
+
+### 2. Deep-Dive Verification & Archival Refinements on Sùúrù's New Catches
+
+#### A. Vector 9 Refinement — Separate *True Disambiguation Forks* from *Parent Shadow-Alias Leaks*
+Out of the collisions Sùúrù caught in Vector 9, **only ONE (`asipa`) is a true two-entity Disambiguation Fork**. The remaining collisions are **Parent Shadow-Alias Leaks** (parents hoarding their children's exact names in `aliases[]`, identical to the Category 1 pathology we purged in Nov 2026) and must be **PRUNED from the parent—NOT forked**:
+
+| Colliding Alias | Entities Involved | Archival Ruling | Exact Surgical Fix |
+| :--- | :--- | :--- | :--- |
+| **`asipa`** | `asipa_of_lagos` vs. `Asípa` | ✅ **TRUE FORK** (two distinct historical offices: Lagos founder vs. Ọ̀yọ́ Mèsì chief) | Elevate both to **`Aṣípa`** (`ṣ` confirmed) + wire `tonalDisambiguator.js` alias fork on bare `"asipa"` |
+| **`arole oduduwa`** | `Ọọ̀ni Odùduwà` vs. `ooni_of_ife` | ✂️ **HISTORICAL ERROR — PRUNE** (*Àrólé Odùduwà* = "Heir/Custodian of Odùduwà's House": institutional title of `ooni_of_ife`, NOT Odùduwà himself!) | Prune `"arole oduduwa"` & `"ooni of ife stool"` from `Ọọ̀ni Odùduwà`; retain solely on `ooni_of_ife` |
+| **`basorun gaa`** | `Baṣọ̀run` vs. `Basọ̀run Gáà` | ✂️ **PARENT SHADOW LEAK — PRUNE** | Prune `"basorun gaa"` from parent `Baṣọ̀run` so searches hit `Baṣọ̀run Gáà` zero-shot |
+| **`apoti oba`, `bata ileke`, + 3 MORE (`ewu ileke`, `irukere`, `kakaki`)** | `Àmì_Ọlá` vs. 5 standalone regalia nodes | ✂️ **PARENT SHADOW LEAK — PRUNE ALL 5** (`Àrọ̀kìn` bonus catch!) | Prune `"apoti oba"`, `"bata ileke"`, `"ewu ileke"`, `"irukere"`, and `"kakaki"` from `Àmì_Ọlá.aliases` |
+| **`olubadan` + `kabiyesi`** | `Ọba` vs. `Olubadan` & `Kábíyèsí` | ✂️ **PARENT SHADOW LEAK — PRUNE BOTH** (`Àrọ̀kìn` bonus catch!) | Prune `"olubadan"` and `"kabiyesi"` from `Ọba.aliases` |
+
+#### B. Vector 8 Verification — Exact Targets for All 5 Legacy Dangling Pointers
+Read-only lookup across all 1,422 entities reveals exact resolution paths for all 5 legacy pointers:
+1. `CORPUS_ALAAFIN_SANGO_001` $\to$ `Ọ̀yọ́`: **Already exists in corpus as `Ọ̀yọ́-Ilé`** (Cat: *Civilization, History & Civic Heritage*) $\to$ repoint to `'Ọ̀yọ́-Ilé'`.
+2. `basorun_oluyole` $\to$ `Kúrunmí`: **Already exists in corpus as `Kurunmi of Ijaye`** (Cat: *Military Traditions, Weaponry & Defense*) $\to$ repoint to `'Kurunmi of Ijaye'`.
+3. `CORPUS_ALAAFIN_SANGO_001`, `basorun_oluyole`, `igba_iwa` $\to$ **`Ọ̀yọ́ Mèsì`** (`3` dangling pointers): **Confirmed ABSENT from the entire 1,422-node corpus!**
+   - **Recommendation for Kábíyèsí & `Ọlọ́yè Àgbà`**: Either (Option A) enshrine `oyo_mesi` (`Ọ̀yọ́ Mèsì`) as 1 flagship sovereign node during Wave 1 purification so all 3 pointers close authentically, OR (Option B) temporarily repoint to `Baṣọ̀run` / `Ìgbìmọ̀ Ìjòyè` until Batch 2D (*The Ọ̀yọ́ Mèsì Conclave*) is decreed.
+
+#### C. Vector 2, 3, & 7 Full Archival Alignment
+- **`Baṣọ̀run` House Orthography (`ṣ` underdot)**: Both `Basọ̀run Gáà` and `Basọ̀run Olúyọ̀lé` are missing the underdot on `ṣ` (while parent `Baṣọ̀run` correctly has it). Both titles + `Baṣọ̀run["sub_variants"]` must update in 1:1 lockstep to **`Baṣọ̀run Gáà`** and **`Baṣọ̀run Olúyọ̀lé`**.
+- **Vector 7 Neutrality Purge (`3 / 119` hits)**: Fully endorse purging BOTH personal sentiment (`oba_onitire_of_itire.description`) AND synthetic software self-reference (*"the Àgbà Engine canonical heritage matrix"* inside `CORPUS_ALAAFIN_SANGO_001.historical_timeline` and `ebi_oba.historical_timeline`).
+- **Native-Speaker Orthography Sign-Off (`Zero Guessed Tones`)**: Before any batch mutates text, `Àrọ̀kìn` will compile **one concise Canonical Category 2 Orthography Table** for Kábíyèsí's living-speaker ratification covering all contested proper names (`Àdó-Odò`/`Àdó-Òdó`, `Gàbàrò`/`Gábàrò`, `Akínsẹ̀móyìn`/`Akínṣẹ̀móyìn`, `Adélè`/`Adélẹ̀`, `Dòsùnmú`/`Dọ̀sùnmú`, `Ológun Kútẹ̀rẹ̀` vs. `Kútì`, `Àkàrígbò`, `Ataọ́ja`, `Ṣọún`, `Ọọ̀ni Lúwo Gbàgìdá`, `Ọmọ-Olóyè`, `Aṣípa`).
+
+---
+
+### 3. Recommended Calm Execution Architecture (*Sùúrù l’èrè* Two-Wave Plan — Held Pending Approval)
+
+To avoid monolithic diffs or rushed copy-paste slop across 119 entities, `Ọlọ́yè Àrọ̀kìn` recommends dividing Step 4 (Data Purification) into **two clean, human-auditable waves** after Kábíyèsí finishes his remaining Cat 2 audit, ratifies the Orthography Table, and `Sùúrù` (8 Gates) + `Àgbẹ̀dẹ` (5 UI micro-patches) seal the guardrails:
+
+1. **Wave 1 — Structural Integrity & Audited Sovereign Purification (`ΔN = 0`, or `+1` if `oyo_mesi` approved)**:
+   - All 9/119 title diacritics + 52/119 prose diacritics (strictly from Kábíyèsí's ratified Orthography Table, preserving published English book titles verbatim).
+   - All 4 Sovereign Parents' `sub_variants[]` (21 strings $\to$ exact 1:1 canonical titles).
+   - All 30 `curatorial_guidelines` $\to$ `curatorial_and_ethical_guidelines` keys + 12 `details.provenance_and_citations` root-to-`details` mirrors.
+   - All 3 neutrality violations purged + all 9+ parent shadow-alias leaks pruned + `Aṣípa` disambiguation finalized.
+   - All 5 legacy dangling pointers resolved + priority-affinity re-ordering on the 64 saturated nodes' `related_entities[]` (closest kin in Slots 0–4).
+   - Full 14-Tier elevation of the **12 thin Batch 2B/2C nodes** (led by **`Erelú Kútì of Lagos`**) + entity-specific verified citations replacing Batch 2B/2C blanket blocks.
+2. **Wave 2 — Plenary Legacy Saturation (`51` zero-relative nodes + `43` empty-citation & `30` legacy-boilerplate nodes)**:
+   - Calm, batch-by-batch elevation of the remaining legacy Category 2 cards (`40` short descriptions, `28` thin etymologies, `11` `<3`-proverb stubs, `51` 0-relative nodes, and `73` legacy citation slots) with genuine entity-specific citations and curated `>=6` relatives—zero blanket copy-paste ever again.
+
+---
+*Status: Pure Read-Only Archival Review Inscribed for `Ọlọ́yè Àgbà` & Kábíyèsí. Zero code or corpus mutations executed. Sùúrù l’èrè!*  
+— **`Ọlọ́yè Àrọ̀kìn` (`arokin-archivist`)**

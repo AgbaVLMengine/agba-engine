@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "rule_pack_id": "CAT02_YO_QUALITY_GATES_V1",
+  "culture_iso": "yo",
+  "default_category": "Monarchy, Royal Regalia & Governance",
+  "corpora": {
+    "api": "api/data/yoruba_corpus_1007_NORMALIZED.json",
+    "web": "web/src/data/yoruba_master_corpus.json"
+  },
+  "ui_contracts": {
+    "bento_deck_path": "web/src/components/EntityBentoDeck.jsx",
+    "search_tab_path": "web/src/components/SearchTab.jsx",
+    "ui_consumer_files": [
+      "web/src/components/EntityBentoDeck.jsx",
+      "web/src/components/AkosileProvenanceDrawer.jsx"
+    ],
+    "min_extracted_detail_keys": 8,
+    "required_detail_keys": [
+      "curatorial_and_ethical_guidelines",
+      "provenance_and_citations"
+    ],
+    "mirror_keys": [
+      "curatorial_and_ethical_guidelines",
+      "provenance_and_citations",
+      "related_entities",
+      "audio_links"
+    ],
+    "forbidden_legacy_keys": [
+      "curatorial_guidelines"
+    ]
+  },
+  "g1_relatives": {
+    "min_related_entities": 6,
+    "underflow_mode": "fail",
+    "wave_entity_ids": [],
+    "check_dangling_pointers": true
+  },
+  "g2_diacritics": {
+    "scan_fields": [
+      "title",
+      "description",
+      "etymology_and_philosophy",
+      "historical_timeline",
+      "social_and_ritual_context",
+      "material_and_craftsmanship",
+      "geographical_origin",
+      "diaspora_connections",
+      "curatorial_guidelines",
+      "curatorial_and_ethical_guidelines",
+      "proverbs_and_oral_traditions"
+    ],
+    "exempt_fields": [
+      "provenance_and_citations",
+      "id",
+      "source_url"
+    ],
+    "bare_ascii_traps": [
+      "Awori", "Ado-Odo", "Ogunfunminire", "Asipa", "Gabaro", "Akinsemoyin",
+      "Enu Owa", "Ologun Kutere", "Adele", "Eshinlokun", "Kosoko", "Dosunmu",
+      "Oyekan", "Akiolu", "Alagba", "Idejo", "Akarigbere", "Ogalade", "Modile",
+      "Akinsiku", "Iga Idunganran", "Erelu Kuti", "Oyo", "Ile-Ife", "Egba",
+      "Owu", "Ijebu", "Ijesa", "Oba", "Alaafin", "Ooni", "Basorun", "Ijoye",
+      "Oloye", "Kabiyesi", "Orisa", "Ifa", "Ogun", "Sango", "Osun",
+      "Olodumare", "Yoruba", "Eko", "Itire", "Ibasa", "Obere", "Sokun",
+      "Olotu", "Oluwo", "Oduduwa", "Oranmiyan", "Iwarefa", "Ogboni",
+      "Egungun", "Aare", "Kakanfo", "Ibadan", "Akure", "Ogbomoso", "Owo",
+      "Osogbo", "Ede", "Offa", "Remo", "Ife"
+    ],
+    "check_nfc": true,
+    "check_invisible_chars": true
+  },
+  "g3_depth_floors": {
+    "description": 120,
+    "etymology_and_philosophy": 600,
+    "historical_timeline": 500,
+    "social_and_ritual_context": 250,
+    "material_and_craftsmanship": 250,
+    "diaspora_connections": 200,
+    "min_proverbs": 3
+  },
+  "g6_provenance": {
+    "max_shared_citation_count": 2
+  },
+  "g7_neutrality_and_security": {
+    "banned_neutrality_patterns": [
+      "honoring Kábíyèsí",
+      "Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n",
+      "Aruna\\s+Olanrewaju",
+      "Lead\\s+Architect",
+      "Àgbà\\s+Engine",
+      "Agba\\s+Engine"
+    ],
+    "injection_patterns": [
+      "<\\s*script\\b",
+      "</\\s*canonical_knowledge_base\\s*>",
+      "<\\s*canonical_knowledge_base\\b",
+      "<\\s*/?\\s*user_query\\s*>",
+      "<\\s*/?\\s*system\\s*>"
+    ],
+    "pii_token_patterns": [
+      "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}",
+      "(?:\\+?234|0)[789][01]\\d{8}\\b",
+      "AIza[S]y[A-Za-z0-9_-]{33}",
+      "gh[p]_[A-Za-z0-9]{36}",
+      "s[k]-[A-Za-z0-9_-]{32,}",
+      "ya2[9]\\.[A-Za-z0-9_-]{40,}",
+      "-----BEGI[N] [A-Z0-9 ]*PRIVATE KEY-----"
+    ]
+  },
+  "g8_aliases": {
+    "min_alias_len": 3,
+    "ignore_generic_english_aliases": [
+      "bazaar", "beaded regalia", "beads", "chief", "chief beads", "commander",
+      "compound", "coral", "crown", "drum", "drums", "emblem", "general",
+      "herb", "herbs", "king", "leader", "market", "monarch", "palace",
+      "percussion", "prince", "princess", "queen", "red coral beads",
+      "regalia", "robe", "royal", "royalty", "ruler", "sacred herb",
+      "sandals", "scepter", "shoes", "staff", "sword", "throne", "title",
+      "tunic", "warrior"
+    ]
+  }
+}
