@@ -1,40 +1,28 @@
-# 🧪 ỌLỌ́YÈ SÙÚRÙ — DRAWER 1 COMPLETE: 8-GATE DATA-BLIND QA HARNESS & RED-BOARD BASELINE
-**Document ID:** `CERT-SUURU-DRAWER1-8GATE-HARNESS-20261208`  
+# 🧪 ỌLỌ́YÈ SÙÚRÙ — DRAWER 2 (CATEGORY 2 WAVE 1 PURIFICATION) INDEPENDENT CERTIFICATION
+**Document ID:** `CERT-SUURU-DRAWER2-WAVE1-20261209`  
 **Target Path:** `.agents/scratch/suuru_feedback.md`  
-**Date:** Tuesday, December 8, 2026 (14:08 WAT)  
-**Agent Persona:** `Ọlọ́yè Sùúrù` (`suuru-qa` — Data-Blind QA, Verification & UX Benchmark Lead)  
-**Supervising Co-Architect:** `Ọlọ́yè Àgbà` (`agba-pa-architect`)  
-**Lead Architect & Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)  
-**Corpus Audited:** `1,422` canonical entities (`119` Category 2) | SHA-256 `b31af4f1f64633b9...` (0-bit drift) | UI Cap: `5`
+**Date:** Wednesday, December 9, 2026 (13:43 WAT)  
+**Mode:** Strictly Read-Only Independent Certification (`python3 -B`, zero corpus/UI edits)  
+**Corpus State:** `1,423` canonical entities (`120` Category 2, `+1` `oyo_mesi`) | SHA-256 `9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4` (**0-bit drift**)
 
 ---
 
-## 1. Compact 8-Row Red-Board Baseline (`--baseline` Pre-Remediation Proof)
+## Compact Certification Scoreboard (Baseline $\to$ Post-Wave 1)
 
-Executed with `python3 -B scripts/qa/run_corpus_quality_gates.py --rules scripts/data/qa_rules/cat02_yo_rules.json --baseline` (zero `__pycache__`, default fail-closed exit `1` verified):
+| Gate / Check | Baseline (119) | Post-Wave 1 (120) | Verdict |
+| :--- | :---: | :---: | :---: |
+| `G1_UI_Slice_And_Graph` *(Dangling: `5 -> 0`)* | 119 | 120 *(0 dangling; UI cap `5` awaits Drawer 3)* | 🟡 **0 DANGLING** |
+| `G2_14Tier_Diacritics` | 52 | 4 *(100% `"Ogun State"` false positives; **0 real leaks**)* | 🟢 **0 REAL LEAKS** |
+| `G3_AllTier_Depth` | 77 | 64 *(All 26 Wave 1 / 2B+2C / `oyo_mesi` nodes **0**)* | 🟢 **WAVE 1 GREEN** |
+| `G4_Schema_And_Mirror` *(Legacy `curatorial_guidelines`: `30 -> 0`)* | 119 | 89 *(All 26 Wave 1 / 2B+2C / `oyo_mesi` nodes **0**)* | 🟢 **0 LEGACY KEYS** |
+| `G5_SubVariants_Sync` | 4 | **0** | 🟢 **GREEN** |
+| `G6_Provenance_Hygiene` | 97 | 67 *(All 26 Wave 1 / 2B+2C / `oyo_mesi` nodes **0**)* | 🟢 **WAVE 1 GREEN** |
+| `G7_Neutrality_Security` | 3 | **0** | 🟢 **GREEN** |
+| `G8_Alias_Collisions` | 28 | 20 *(Parent shadow-alias leaks pruned; `"asipa"` fork awaits Drawer 3)* | 🟡 **READY FOR D3** |
+| **`Ọba Ológun Kútẹ̀rẹ̀` Cross-Entity Sync** | — | Verified on `oba_ologun_kuti_of_lagos` (immutable ID locked), `erelu_kuti_of_lagos`, `alagba_of_ijesaland`, `sokun_of_lagos_onilegbale` | 🟢 **CERTIFIED** |
+| **Sprint 004 Retrieval Benchmark** | 88/88 | **88/88 (100.0% Top-1, 64/64 Anti-Parent-Loop)** | 🟢 **PASS** |
 
-| Gate | Violations | Status |
-| :--- | :---: | :---: |
-| `G1_UI_Slice_And_Graph` | 119 | 🔴 RED |
-| `G2_14Tier_Diacritics` | 52 | 🔴 RED |
-| `G3_AllTier_Depth` | 77 | 🔴 RED |
-| `G4_Schema_And_Mirror` | 119 | 🔴 RED |
-| `G5_SubVariants_Sync` | 4 | 🔴 RED |
-| `G6_Provenance_Hygiene` | 97 | 🔴 RED |
-| `G7_Neutrality_Security` | 3 | 🔴 RED |
-| `G8_Alias_Collisions` | 28 | 🔴 RED |
+- **QA Polish Note Logged**: Add declarative `"exempt_phrases": ["Ogun State"]` support to `G2` in `scripts/data/qa_rules/cat02_yo_rules.json` during future QA polish so legitimate Nigerian state proper nouns never trigger false positives.
+- **Verbose Post-Audit Ledger**: [`.agents/scratch/cat02_wave1_post_audit.json`](file:///home/aruna_olanrewaju/agba-engine/.agents/scratch/cat02_wave1_post_audit.json)
 
-- **Verbose Per-Entity Ledger**: [`.agents/scratch/cat02_8gate_baseline.json`](file:///home/aruna_olanrewaju/agba-engine/.agents/scratch/cat02_8gate_baseline.json)
-
----
-
-## 2. Drawer 1 Deliverables & Compliance Verification
-
-- [`scripts/qa/__init__.py`](file:///home/aruna_olanrewaju/agba-engine/scripts/qa/__init__.py) (`1` LOC)
-- [`scripts/qa/ui_contract.py`](file:///home/aruna_olanrewaju/agba-engine/scripts/qa/ui_contract.py) (`58` / `70` LOC — comment-stripped static JSX parser, `relatedMatches`-anchored `.slice()`, fail-closed `min_extracted_detail_keys >= 8`)
-- [`scripts/qa/gate_checks.py`](file:///home/aruna_olanrewaju/agba-engine/scripts/qa/gate_checks.py) (`218` / `220` LOC — pure stateless G1–G8 functions, full-corpus `1,422+` target index, pre-NFC + full invisible-char class, normalized unique proverbs, parent shadow-alias vs. true fork split)
-- [`scripts/qa/run_corpus_quality_gates.py`](file:///home/aruna_olanrewaju/agba-engine/scripts/qa/run_corpus_quality_gates.py) (`111` / `120` LOC — startup dual-corpora SHA-256 lock, fail-closed exit `1` default, `--baseline` / `--report-only` exit `0`)
-- [`scripts/data/qa_rules/cat02_yo_rules.json`](file:///home/aruna_olanrewaju/agba-engine/scripts/data/qa_rules/cat02_yo_rules.json) (`schema_version: "1.0"`, `culture_iso: "yo"`, zero Gate 8/9 false positives)
-- **Single-Drawer Boundary**: Zero edits to `api/data/`, `web/src/data/`, or `web/src/`. Zero `__pycache__`.
-
-*Sùúrù l’èrè — Drawer 1 is sealed and ready for Drawer 2 (Corpus Wave 1 Purification under `Ọlọ́yè Àrọ̀kìn`).*
+**FINAL VERDICT:** 🟢 **DRAWER 2 (WAVE 1 PURIFICATION) CERTIFIED PASS — CLEARED FOR DRAWER 3 (FRONTEND UI & LIVING AUDIO).** *Sùúrù l’èrè!*

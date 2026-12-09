@@ -3,9 +3,9 @@
   "rule_pack_id": "CAT02_YO_QUALITY_GATES_V1",
   "culture_iso": "yo",
   "category": "Monarchy, Royal Regalia & Governance",
-  "corpus_sha256": "b31af4f1f64633b9f6d88c2d984454f0b83ee20025ca0310820be44598205c6d",
-  "corpus_total": 1422,
-  "category_total": 119,
+  "corpus_sha256": "9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4",
+  "corpus_total": 1423,
+  "category_total": 120,
   "ui_contract": {
     "rendered_relatives_cap": 5,
     "extracted_detail_keys": [
@@ -32,14 +32,14 @@
     ]
   },
   "summary": {
-    "G1_UI_Slice_And_Graph": 119,
-    "G2_14Tier_Diacritics": 52,
-    "G3_AllTier_Depth": 77,
-    "G4_Schema_And_Mirror": 119,
-    "G5_SubVariants_Sync": 4,
-    "G6_Provenance_Hygiene": 97,
-    "G7_Neutrality_Security": 3,
-    "G8_Alias_Collisions": 28
+    "G1_UI_Slice_And_Graph": 120,
+    "G2_14Tier_Diacritics": 4,
+    "G3_AllTier_Depth": 64,
+    "G4_Schema_And_Mirror": 89,
+    "G5_SubVariants_Sync": 0,
+    "G6_Provenance_Hygiene": 67,
+    "G7_Neutrality_Security": 0,
+    "G8_Alias_Collisions": 20
   },
   "details": {
     "G1_UI_Slice_And_Graph": [
@@ -172,7 +172,7 @@
       {
         "id": "Asípa",
         "issues": [
-          "UNDERFLOW(0<6)"
+          "UI_CLIPPED(6>5):['Ọ̀yọ́-Ilé']"
         ]
       },
       {
@@ -208,7 +208,7 @@
       {
         "id": "Ìjòyè",
         "issues": [
-          "UI_CLIPPED(6>5):['idejo_white_cap_chiefs']"
+          "UI_CLIPPED(6>5):['Kábíyèsí']"
         ]
       },
       {
@@ -232,7 +232,7 @@
       {
         "id": "oba_onitire_of_itire",
         "issues": [
-          "UI_CLIPPED(7>5):['idejo_white_cap_chiefs', 'olofin_ogunfunminire']"
+          "UI_CLIPPED(7>5):['Ìrukẹ̀rẹ̀', 'Kábíyèsí']"
         ]
       },
       {
@@ -562,8 +562,7 @@
       {
         "id": "CORPUS_ALAAFIN_SANGO_001",
         "issues": [
-          "UNDERFLOW(4<6)",
-          "DANGLING:['Ọ̀yọ́', 'Ọ̀yọ́ Mèsì']"
+          "UI_CLIPPED(6>5):['Ọ̀rànmíyàn']"
         ]
       },
       {
@@ -575,21 +574,19 @@
       {
         "id": "ebi_oba",
         "issues": [
-          "UNDERFLOW(4<6)"
+          "UI_CLIPPED(6>5):['Adé']"
         ]
       },
       {
         "id": "basorun_oluyole",
         "issues": [
-          "UI_CLIPPED(7>5):['Kúrunmí', 'Balogun Ibikunle']",
-          "DANGLING:['Ọ̀yọ́ Mèsì', 'Kúrunmí']"
+          "UI_CLIPPED(7>5):['Kurunmi of Ijaye', 'Balogun Ibikunle']"
         ]
       },
       {
         "id": "igba_iwa",
         "issues": [
-          "UI_CLIPPED(6>5):['Ògbóni']",
-          "DANGLING:['Ọ̀yọ́ Mèsì']"
+          "UI_CLIPPED(6>5):['Ìwà Lẹ̀ṣọ́']"
         ]
       },
       {
@@ -619,7 +616,7 @@
       {
         "id": "oba_of_lagos_eleko",
         "issues": [
-          "UI_CLIPPED(11>5):['oba_onitire_of_itire', 'ogalade_chiefs', 'modile_chiefs', 'Ọba', 'olofin_ogunfunminire', 'asipa_of_lagos']"
+          "UI_CLIPPED(9>5):['akarigbere_chiefs', 'ogalade_chiefs', 'modile_chiefs', 'Ọba']"
         ]
       },
       {
@@ -643,7 +640,7 @@
       {
         "id": "idejo_white_cap_chiefs",
         "issues": [
-          "UI_CLIPPED(8>5):['oba_onitire_of_itire', 'Ìjòyè', 'olofin_ogunfunminire']"
+          "UI_CLIPPED(7>5):['Ìjòyè', 'asipa_of_lagos']"
         ]
       },
       {
@@ -673,13 +670,13 @@
       {
         "id": "erelu_kuti_of_lagos",
         "issues": [
-          "UI_CLIPPED(8>5):['Ọba', 'alagba_of_ijesaland', 'oba_ologun_kuti_of_lagos']"
+          "UI_CLIPPED(8>5):['oba_of_lagos_eleko', 'iga_idunganran', 'idejo_white_cap_chiefs']"
         ]
       },
       {
         "id": "iga_idunganran",
         "issues": [
-          "UI_CLIPPED(9>5):['erelu_kuti_of_lagos', 'akinsiku_eko_alagbaa', 'oba_gabaro_of_lagos', 'oba_akinsemoyin_of_lagos']"
+          "UI_CLIPPED(7>5):['akinsiku_eko_alagbaa', 'modile_chiefs']"
         ]
       },
       {
@@ -759,269 +756,19 @@
         "issues": [
           "UI_CLIPPED(6>5):['akinsiku_eko_alagbaa']"
         ]
+      },
+      {
+        "id": "oyo_mesi",
+        "issues": [
+          "UI_CLIPPED(6>5):['igba_iwa']"
+        ]
       }
     ],
     "G2_14Tier_Diacritics": [
       {
-        "id": "Àmì_Ọlá",
-        "traps": [
-          "Alaafin"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ọba",
-        "traps": [
-          "Alaafin",
-          "Ooni"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Kábíyèsí",
-        "traps": [
-          "Kabiyesi"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ìrukẹ̀rẹ̀",
-        "traps": [
-          "Oyo",
-          "Yoruba"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Bàtà Ìlèkè",
-        "traps": [
-          "Alaafin"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Èjìgbà Ìlèkè",
-        "traps": [
-          "Alaafin",
-          "Egba",
-          "Olodumare",
-          "Yoruba"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Odùduwà",
-        "traps": [
-          "Alaafin",
-          "Yoruba"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ọ̀rànmíyàn",
-        "traps": [
-          "Alaafin"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ọọ̀ni Odùduwà",
-        "traps": [
-          "Oba"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Kọ̀ba",
-        "traps": [
-          "Alaafin"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ẹlẹ́ṣị̀n",
-        "traps": [
-          "Alaafin"
-        ],
-        "meta": []
-      },
-      {
-        "id": "oba_onitire_of_itire",
-        "traps": [
-          "Awori",
-          "Itire"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ooni Lúwo Gbàgìdá",
-        "traps": [
-          "Ooni",
-          "Orisa"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ààrẹ-Àgò",
-        "traps": [
-          "Ogboni"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ìgbìmọ̀ Ìjòyè",
-        "traps": [
-          "Alaafin"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ìfàṣẹṣí",
-        "traps": [
-          "Oba"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Olubadan",
-        "traps": [
-          "Oyo"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Aseyin",
-        "traps": [
-          "Ogun",
-          "Oyo"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ataoja",
-        "traps": [
-          "Osun"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Soun",
-        "traps": [
-          "Oyo"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Timi",
-        "traps": [
-          "Osun"
-        ],
-        "meta": []
-      },
-      {
         "id": "Akarigbo",
         "traps": [
           "Ogun"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Olofa",
-        "traps": [
-          "Offa"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Elemure",
-        "traps": [
-          "Ogun"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ajero",
-        "traps": [
-          "Ibadan"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Aresa",
-        "traps": [
-          "Oyo"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Agbájọ-Ìlú",
-        "traps": [
-          "Egba"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Ọmọ-Oloye",
-        "traps": [
-          "Oloye"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Aya-Ọba",
-        "traps": [
-          "Orisa"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Agbájó-Ewe",
-        "traps": [
-          "Kakanfo"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Iku-Ogun",
-        "traps": [
-          "Ogun"
-        ],
-        "meta": []
-      },
-      {
-        "id": "Baṣọ̀run",
-        "traps": [
-          "Alaafin",
-          "Ogboni",
-          "Oyo"
-        ],
-        "meta": []
-      },
-      {
-        "id": "basorun_oluyole",
-        "traps": [
-          "Ibadan",
-          "Yoruba"
-        ],
-        "meta": []
-      },
-      {
-        "id": "ooni_of_ife",
-        "traps": [
-          "Ooni",
-          "Osun",
-          "Yoruba"
-        ],
-        "meta": []
-      },
-      {
-        "id": "oba_of_lagos_eleko",
-        "traps": [
-          "Akinsemoyin",
-          "Asipa",
-          "Awori",
-          "Dosunmu",
-          "Gabaro"
         ],
         "meta": []
       },
@@ -1035,145 +782,14 @@
       {
         "id": "olowu_of_owu",
         "traps": [
-          "Ogun",
-          "Osun"
-        ],
-        "meta": []
-      },
-      {
-        "id": "idejo_white_cap_chiefs",
-        "traps": [
-          "Asipa",
-          "Awori",
-          "Enu Owa"
-        ],
-        "meta": []
-      },
-      {
-        "id": "akarigbere_chiefs",
-        "traps": [
-          "Akinsemoyin",
-          "Awori",
-          "Gabaro",
-          "Ologun Kutere"
-        ],
-        "meta": []
-      },
-      {
-        "id": "erelu_kuti_of_lagos",
-        "traps": [
-          "Akinsemoyin",
-          "Gabaro"
-        ],
-        "meta": []
-      },
-      {
-        "id": "iga_idunganran",
-        "traps": [
-          "Akinsemoyin",
-          "Enu Owa",
-          "Gabaro"
+          "Ogun"
         ],
         "meta": []
       },
       {
         "id": "olofin_ogunfunminire",
         "traps": [
-          "Ado-Odo",
-          "Awori",
-          "Egungun",
-          "Ogun",
-          "Ogunfunminire"
-        ],
-        "meta": []
-      },
-      {
-        "id": "asipa_of_lagos",
-        "traps": [
-          "Asipa",
-          "Awori"
-        ],
-        "meta": []
-      },
-      {
-        "id": "oba_orhogbua_of_benin",
-        "traps": [
-          "Asipa"
-        ],
-        "meta": []
-      },
-      {
-        "id": "oba_ado_of_lagos",
-        "traps": [
-          "Akinsemoyin",
-          "Asipa",
-          "Awori",
-          "Enu Owa",
-          "Gabaro"
-        ],
-        "meta": []
-      },
-      {
-        "id": "oba_gabaro_of_lagos",
-        "traps": [
-          "Awori",
-          "Enu Owa",
-          "Gabaro"
-        ],
-        "meta": []
-      },
-      {
-        "id": "oba_akinsemoyin_of_lagos",
-        "traps": [
-          "Akinsemoyin",
-          "Gabaro",
-          "Owo"
-        ],
-        "meta": []
-      },
-      {
-        "id": "alagba_of_ijesaland",
-        "traps": [
-          "Akinsemoyin",
-          "Osun"
-        ],
-        "meta": []
-      },
-      {
-        "id": "oba_ologun_kuti_of_lagos",
-        "traps": [
-          "Adele",
-          "Akinsemoyin",
-          "Akiolu",
-          "Dosunmu",
-          "Eshinlokun",
-          "Kosoko",
-          "Ologun Kutere",
-          "Oyekan"
-        ],
-        "meta": []
-      },
-      {
-        "id": "oba_dosunmu_of_lagos",
-        "traps": [
-          "Dosunmu"
-        ],
-        "meta": []
-      },
-      {
-        "id": "oba_oyekan_of_lagos",
-        "traps": [
-          "Adele",
-          "Dosunmu",
-          "Oyekan"
-        ],
-        "meta": []
-      },
-      {
-        "id": "oba_akiolu_of_lagos",
-        "traps": [
-          "Akiolu",
-          "Awori"
+          "Ogun"
         ],
         "meta": []
       }
@@ -1250,12 +866,6 @@
         "weak": [
           "description:90<120",
           "etymology_and_philosophy:591<600"
-        ]
-      },
-      {
-        "id": "Asípa",
-        "weak": [
-          "description:99<120"
         ]
       },
       {
@@ -1536,7 +1146,7 @@
         "id": "Baṣọ̀run",
         "weak": [
           "description:92<120",
-          "social_and_ritual_context:137<250"
+          "social_and_ritual_context:139<250"
         ]
       },
       {
@@ -1605,7 +1215,7 @@
         "id": "ooni_of_ife",
         "weak": [
           "etymology_and_philosophy:418<600",
-          "social_and_ritual_context:211<250",
+          "social_and_ritual_context:212<250",
           "diaspora_connections:0<200"
         ]
       },
@@ -1625,85 +1235,6 @@
           "social_and_ritual_context:161<250",
           "material_and_craftsmanship:190<250",
           "diaspora_connections:0<200"
-        ]
-      },
-      {
-        "id": "modile_chiefs",
-        "weak": [
-          "social_and_ritual_context:215<250",
-          "material_and_craftsmanship:218<250"
-        ]
-      },
-      {
-        "id": "akinsiku_eko_alagbaa",
-        "weak": [
-          "historical_timeline:423<500"
-        ]
-      },
-      {
-        "id": "erelu_kuti_of_lagos",
-        "weak": [
-          "historical_timeline:489<500",
-          "social_and_ritual_context:242<250",
-          "material_and_craftsmanship:211<250",
-          "diaspora_connections:197<200"
-        ]
-      },
-      {
-        "id": "iga_idunganran",
-        "weak": [
-          "social_and_ritual_context:229<250"
-        ]
-      },
-      {
-        "id": "asipa_of_lagos",
-        "weak": [
-          "social_and_ritual_context:248<250"
-        ]
-      },
-      {
-        "id": "oba_orhogbua_of_benin",
-        "weak": [
-          "social_and_ritual_context:216<250"
-        ]
-      },
-      {
-        "id": "oba_ado_of_lagos",
-        "weak": [
-          "social_and_ritual_context:228<250",
-          "material_and_craftsmanship:249<250"
-        ]
-      },
-      {
-        "id": "oba_akinsemoyin_of_lagos",
-        "weak": [
-          "social_and_ritual_context:238<250"
-        ]
-      },
-      {
-        "id": "alagba_of_ijesaland",
-        "weak": [
-          "material_and_craftsmanship:246<250"
-        ]
-      },
-      {
-        "id": "sokun_of_lagos_onilegbale",
-        "weak": [
-          "material_and_craftsmanship:189<250"
-        ]
-      },
-      {
-        "id": "oba_kosoko_of_lagos",
-        "weak": [
-          "social_and_ritual_context:223<250",
-          "material_and_craftsmanship:233<250"
-        ]
-      },
-      {
-        "id": "oba_dosunmu_of_lagos",
-        "weak": [
-          "social_and_ritual_context:239<250",
-          "material_and_craftsmanship:247<250"
         ]
       }
     ],
@@ -1816,17 +1347,13 @@
       {
         "id": "Àfin Ọọ̀ni",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
       {
         "id": "Àfin Aláàfin",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
       {
@@ -1846,8 +1373,7 @@
       {
         "id": "Asípa",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations"
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
       {
@@ -1907,13 +1433,6 @@
       {
         "id": "Aremo",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "oba_onitire_of_itire",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
           "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
@@ -2019,9 +1538,7 @@
       {
         "id": "Orangun",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
       {
@@ -2039,9 +1556,7 @@
       {
         "id": "Owa Obokun",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
       {
@@ -2107,9 +1622,7 @@
       {
         "id": "Adé Òrìṣà",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
       {
@@ -2178,17 +1691,13 @@
       {
         "id": "Ilé-Ọlọ́jà",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
       {
         "id": "Bààfin",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
       {
@@ -2235,9 +1744,7 @@
       {
         "id": "Igbá-Kejì",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
       {
@@ -2287,282 +1794,25 @@
         ]
       },
       {
-        "id": "ida_oba",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations"
-        ]
-      },
-      {
-        "id": "ebi_oba",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations"
-        ]
-      },
-      {
-        "id": "basorun_oluyole",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
-        ]
-      },
-      {
-        "id": "igba_iwa",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations"
-        ]
-      },
-      {
-        "id": "ade_okin",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations"
-        ]
-      },
-      {
         "id": "ooni_of_ife",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
       {
         "id": "alaafin_of_oyo",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       },
       {
         "id": "awujale_of_ijebu",
         "issues": [
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
-          "MISSING_UI_KEY:provenance_and_citations",
-          "MIRROR_DRIFT:provenance_and_citations"
-        ]
-      },
-      {
-        "id": "oba_of_lagos_eleko",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "akran_of_badagry",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "alake_of_egbaland",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "olowu_of_owu",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "idejo_white_cap_chiefs",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "akarigbere_chiefs",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "ogalade_chiefs",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "modile_chiefs",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "akinsiku_eko_alagbaa",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "erelu_kuti_of_lagos",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "iga_idunganran",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "olofin_ogunfunminire",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "asipa_of_lagos",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "oba_orhogbua_of_benin",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "oba_ado_of_lagos",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "oba_gabaro_of_lagos",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "oba_akinsemoyin_of_lagos",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "alagba_of_ijesaland",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "oba_ologun_kuti_of_lagos",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "sokun_of_lagos_onilegbale",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "oba_kosoko_of_lagos",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "oba_dosunmu_of_lagos",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "oba_oyekan_of_lagos",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
-          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
-        ]
-      },
-      {
-        "id": "oba_akiolu_of_lagos",
-        "issues": [
-          "UNREAD_LEGACY_KEY:curatorial_guidelines",
           "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
         ]
       }
     ],
-    "G5_SubVariants_Sync": [
-      {
-        "id": "Ọba",
-        "issues": [
-          "RAW_SLUG:ooni_of_ife",
-          "RAW_SLUG:alaafin_of_oyo",
-          "RAW_SLUG:awujale_of_ijebu",
-          "RAW_SLUG:oba_onitire_of_itire",
-          "RAW_SLUG:oba_of_lagos_eleko",
-          "RAW_SLUG:akran_of_badagry",
-          "RAW_SLUG:alake_of_egbaland",
-          "RAW_SLUG:olowu_of_owu",
-          "ID_NOT_TITLE:Olubadan->Olúbàdàn of Ìbàdàn",
-          "ID_NOT_TITLE:Akarigbo->Àkàrígbò of Rẹ́mọ",
-          "ID_NOT_TITLE:Olowo->Ọlọ́wọ̀ of Ọ̀wọ̀",
-          "ID_NOT_TITLE:Ataoja->Ataọ́ja of Òṣogbo",
-          "ID_NOT_TITLE:Soun->Ṣọún of Ògbómọ̀ṣọ́",
-          "ID_NOT_TITLE:Timi->Tìmi of Ẹdẹ",
-          "ID_NOT_TITLE:Deji->Déjì of Àkúrẹ́",
-          "ID_NOT_TITLE:Olofa->Ọlọ́fà of Ọ̀fà"
-        ]
-      },
-      {
-        "id": "Adé",
-        "issues": [
-          "RAW_SLUG:ade_okin"
-        ]
-      },
-      {
-        "id": "Ìjòyè",
-        "issues": [
-          "ID_NOT_TITLE:Oloyye->Olóyè",
-          "ID_NOT_TITLE:Iwarefa->Ìwàrẹ̀fà"
-        ]
-      },
-      {
-        "id": "Baṣọ̀run",
-        "issues": [
-          "ID_NOT_TITLE:Basọ̀run Gáà->Baṣọ̀run Gáà",
-          "RAW_SLUG:basorun_oluyole"
-        ]
-      }
-    ],
+    "G5_SubVariants_Sync": [],
     "G6_Provenance_Hygiene": [
       {
         "id": "Èjìgbà Ìlèkè",
@@ -2574,19 +1824,19 @@
       },
       {
         "id": "Odùduwà",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Ọ̀rànmíyàn",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Aláàfin Ọ̀rànmíyàn",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Ọọ̀ni Odùduwà",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Basọ̀run Gáà",
@@ -2601,20 +1851,16 @@
         "issue": "EMPTY_PROVENANCE"
       },
       {
-        "id": "Asípa",
-        "issue": "EMPTY_PROVENANCE"
-      },
-      {
         "id": "Iyùn Aláró",
         "issue": "EMPTY_PROVENANCE"
       },
       {
         "id": "Oloyye",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Iwarefa",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Àkúko Ọ̀rànmíyàn",
@@ -2638,11 +1884,7 @@
       },
       {
         "id": "Aremo",
-        "issue": "BLANKET_CITATION(shared=30)"
-      },
-      {
-        "id": "oba_onitire_of_itire",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Ọbálúfọ̀n",
@@ -2658,7 +1900,7 @@
       },
       {
         "id": "Ologbo",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Ajẹ́lẹ̀",
@@ -2686,71 +1928,71 @@
       },
       {
         "id": "Olubadan",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Aseyin",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Olowo",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Deji",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Ataoja",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Soun",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Timi",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Akarigbo",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Olofa",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Olugbo",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Elemure",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Ajero",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Alara",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Olojudo",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Owa Ale",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Olugbon",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Aresa",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Ìtẹ́-Ọba",
@@ -2810,7 +2052,7 @@
       },
       {
         "id": "Olori-Oluwa",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Èjì-Ọ̀rọ̀",
@@ -2818,15 +2060,15 @@
       },
       {
         "id": "Abobaku",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Osi-Ike",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Iku-Ogun",
-        "issue": "BLANKET_CITATION(shared=30)"
+        "issue": "BLANKET_CITATION(shared=29)"
       },
       {
         "id": "Ọ̀gbọ́n-Igbá",
@@ -2839,156 +2081,16 @@
       {
         "id": "CORPUS_ALAAFIN_SANGO_001",
         "issue": "EMPTY_PROVENANCE"
-      },
-      {
-        "id": "ida_oba",
-        "issue": "EMPTY_PROVENANCE"
-      },
-      {
-        "id": "ebi_oba",
-        "issue": "EMPTY_PROVENANCE"
-      },
-      {
-        "id": "igba_iwa",
-        "issue": "EMPTY_PROVENANCE"
-      },
-      {
-        "id": "ade_okin",
-        "issue": "EMPTY_PROVENANCE"
-      },
-      {
-        "id": "oba_of_lagos_eleko",
-        "issue": "BLANKET_CITATION(shared=11)"
-      },
-      {
-        "id": "akran_of_badagry",
-        "issue": "BLANKET_CITATION(shared=11)"
-      },
-      {
-        "id": "alake_of_egbaland",
-        "issue": "BLANKET_CITATION(shared=11)"
-      },
-      {
-        "id": "olowu_of_owu",
-        "issue": "BLANKET_CITATION(shared=11)"
-      },
-      {
-        "id": "idejo_white_cap_chiefs",
-        "issue": "BLANKET_CITATION(shared=11)"
-      },
-      {
-        "id": "akarigbere_chiefs",
-        "issue": "BLANKET_CITATION(shared=11)"
-      },
-      {
-        "id": "ogalade_chiefs",
-        "issue": "BLANKET_CITATION(shared=11)"
-      },
-      {
-        "id": "modile_chiefs",
-        "issue": "BLANKET_CITATION(shared=11)"
-      },
-      {
-        "id": "akinsiku_eko_alagbaa",
-        "issue": "BLANKET_CITATION(shared=11)"
-      },
-      {
-        "id": "erelu_kuti_of_lagos",
-        "issue": "BLANKET_CITATION(shared=11)"
-      },
-      {
-        "id": "iga_idunganran",
-        "issue": "BLANKET_CITATION(shared=11)"
-      },
-      {
-        "id": "olofin_ogunfunminire",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "asipa_of_lagos",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "oba_orhogbua_of_benin",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "oba_ado_of_lagos",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "oba_gabaro_of_lagos",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "oba_akinsemoyin_of_lagos",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "alagba_of_ijesaland",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "oba_ologun_kuti_of_lagos",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "sokun_of_lagos_onilegbale",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "oba_kosoko_of_lagos",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "oba_dosunmu_of_lagos",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "oba_oyekan_of_lagos",
-        "issue": "BLANKET_CITATION(shared=13)"
-      },
-      {
-        "id": "oba_akiolu_of_lagos",
-        "issue": "BLANKET_CITATION(shared=13)"
       }
     ],
-    "G7_Neutrality_Security": [
-      {
-        "id": "oba_onitire_of_itire",
-        "issues": [
-          "NEUTRALITY:honoring Kábíyèsí",
-          "NEUTRALITY:Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n"
-        ]
-      },
-      {
-        "id": "CORPUS_ALAAFIN_SANGO_001",
-        "issues": [
-          "NEUTRALITY:Àgbà\\s+Engine"
-        ]
-      },
-      {
-        "id": "ebi_oba",
-        "issues": [
-          "NEUTRALITY:Àgbà\\s+Engine"
-        ]
-      }
-    ],
+    "G7_Neutrality_Security": [],
     "G8_Alias_Collisions": [
       {
-        "alias": "apoti oba",
-        "type": "PARENT_SHADOW_ALIAS",
-        "entities": [
-          "Àmì_Ọlá",
-          "Àpótí Ọba"
-        ]
-      },
-      {
-        "alias": "arole oduduwa",
+        "alias": "ashipa",
         "type": "TRUE_DISAMBIGUATION_FORK",
         "entities": [
-          "ooni_of_ife",
-          "Ọọ̀ni Odùduwà"
+          "Asípa",
+          "asipa_of_lagos"
         ]
       },
       {
@@ -2997,22 +2099,6 @@
         "entities": [
           "Asípa",
           "asipa_of_lagos"
-        ]
-      },
-      {
-        "alias": "basorun gaa",
-        "type": "PARENT_SHADOW_ALIAS",
-        "entities": [
-          "Basọ̀run Gáà",
-          "Baṣọ̀run"
-        ]
-      },
-      {
-        "alias": "bata ileke",
-        "type": "PARENT_SHADOW_ALIAS",
-        "entities": [
-          "Bàtà Ìlèkè",
-          "Àmì_Ọlá"
         ]
       },
       {
@@ -3076,14 +2162,6 @@
           "Ọkọ́-Ilẹ̀",
           "Ọ̀yọ́-Ilé",
           "Ọ̀ṣọ́-Ilé"
-        ]
-      },
-      {
-        "alias": "ewu ileke",
-        "type": "PARENT_SHADOW_ALIAS",
-        "entities": [
-          "Àmì_Ọlá",
-          "Èwù Ìlèkè"
         ]
       },
       {
@@ -3158,30 +2236,6 @@
         "entities": [
           "Balógun Olúyòlé",
           "basorun_oluyole"
-        ]
-      },
-      {
-        "alias": "irukere",
-        "type": "PARENT_SHADOW_ALIAS",
-        "entities": [
-          "Àmì_Ọlá",
-          "Ìrukẹ̀rẹ̀"
-        ]
-      },
-      {
-        "alias": "kabiyesi",
-        "type": "TRUE_DISAMBIGUATION_FORK",
-        "entities": [
-          "Kábíyèsí",
-          "Ọba"
-        ]
-      },
-      {
-        "alias": "kakaki",
-        "type": "PARENT_SHADOW_ALIAS",
-        "entities": [
-          "Kàkàkí",
-          "Àmì_Ọlá"
         ]
       },
       {
@@ -3262,14 +2316,6 @@
         "entities": [
           "Odùduwà",
           "olofin_ogunfunminire"
-        ]
-      },
-      {
-        "alias": "olubadan",
-        "type": "PARENT_SHADOW_ALIAS",
-        "entities": [
-          "Olubadan",
-          "Ọba"
         ]
       },
       {

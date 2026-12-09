@@ -1,0 +1,492 @@
+{
+  "batch_id": "CAT02_WAVE1_PURIFICATION_20261209",
+  "expected_invariants": {
+    "pre_corpus_count": 1422,
+    "post_corpus_count": 1423,
+    "expected_new_ids": ["oyo_mesi"],
+    "forbid_legacy_keys": ["curatorial_guidelines"],
+    "enforce_disjointness_cell4_cell6": true,
+    "require_symmetrical_details": true
+  },
+  "scan_fields": [
+    "title",
+    "description",
+    "etymology_and_philosophy",
+    "historical_timeline",
+    "social_and_ritual_context",
+    "material_and_craftsmanship",
+    "geographical_origin",
+    "diaspora_connections",
+    "curatorial_and_ethical_guidelines",
+    "proverbs_and_oral_traditions"
+  ],
+  "mirror_keys": [
+    "title",
+    "description",
+    "etymology_and_philosophy",
+    "historical_timeline",
+    "social_and_ritual_context",
+    "material_and_craftsmanship",
+    "geographical_origin",
+    "diaspora_connections",
+    "proverbs_and_oral_traditions",
+    "curatorial_and_ethical_guidelines",
+    "provenance_and_citations",
+    "related_entities",
+    "sub_variants",
+    "aliases",
+    "audio_links"
+  ],
+  "new_entities": [
+    {
+      "id": "oyo_mesi",
+      "title": "Ọ̀yọ́ Mèsì (Imperial Council of State & Seven Kingmakers of Ọ̀yọ́)",
+      "culture": "Yorùbá",
+      "category": "Monarchy, Royal Regalia & Governance",
+      "category_id": 2,
+      "is_parent": false,
+      "sovereign_parent": "Ìjòyè",
+      "sovereign_parent_status": "Sovereign Constitutional Council",
+      "domain": "Constitutional Governance & Imperial Kingmaking",
+      "aliases": [
+        "Oyo Mesi",
+        "Ọ̀yọ́ Mèsì",
+        "Oyo Council of State",
+        "Seven Kingmakers of Oyo",
+        "Council of Seven Noblemen",
+        "Oyo Imperial Parliament"
+      ],
+      "description": "The supreme seven-member aristocratic Council of State, imperial legislature, and electoral college of kingmakers in the Old Ọ̀yọ́ Empire, chaired by the Baṣọ̀run. Serving as the constitutional counterweight to the Aláàfin, the Ọ̀yọ́ Mèsì selected new emperors, advised on war and diplomacy, and held the solemn authority to compel a tyrannical monarch to open the sacred calabash (Igbá Ìwà).",
+      "historical_timeline": "Crystallized during the imperial consolidation of Old Ọ̀yọ́ (Ọ̀yọ́-Ilé) between the 15th and 17th centuries, the Ọ̀yọ́ Mèsì evolved from the lineage heads of the seven principal non-royal wards of the capital into West Africa's most celebrated unwritten constitutional parliament. Chaired by the Baṣọ̀run and comprising the Àgbàakin, Sàmú, Alápìnní, Lágùnnà, Akínìkú, and Aṣípa of Ọ̀yọ́, the council mediated imperial succession, commanded metropolitan levies, and balanced royal absolutism through the 18th century—most dramatically during the constitutional crisis of Baṣọ̀run Gáà (c. 1754–1774) and the subsequent restoration under Aláàfin Abíọ́dún. Following the collapse of Old Ọ̀yọ́ in the 1830s, Aláàfin Àtìbà reconstituted the Ọ̀yọ́ Mèsì at New Ọ̀yọ́ (Àgọ́ d'Ọ̀yọ́), where its kingmaking and advisory mandate endures into the 21st century.",
+      "etymology_and_philosophy": "The title Ọ̀yọ́ Mèsì (rendered in classical oral exegesis as 'Ọ̀yọ́ knows the proper response' or 'the council that knows how to answer in Ọ̀yọ́') embodies the deepest constitutional axiom of classical Yorùbá statecraft: that sovereign power (Àṣẹ) must never reside unchecked in a single mortal hand. Although the Aláàfin reigned as Aláṣẹ Èkejì Òrìṣà (Second Only to the Divinities), he could not declare war, conclude major treaties, or appoint metropolitan commanders without the deliberation of the seven hereditary ward chiefs of the Ọ̀yọ́ Mèsì. Because the seven seats belonged to non-royal lineages rather than to the Aláàfin's own princes, the council represented the voice of the free citizenry (ará ìlú) inside the imperial court. Crucially, Yorùbá political philosophy engineered a three-tier balance: while the Ọ̀yọ́ Mèsì checked the Aláàfin through the ritual rejection of the empty calabash (Igbá Ìwà)—declaring 'The gods reject you, the earth rejects you, the people reject you'—the council itself was checked by the Ògbóni earth-covenant society (whose ratification through Ifá divination was required before any royal deposition) and by the custom that one member of the council (the Ọ̀nà-Ìṣokùn or designated companion) was bound to share the monarch's fate, preventing frivolous regicide.",
+      "material_and_craftsmanship": "Members of the Ọ̀yọ́ Mèsì were distinguished in metropolitan assemblies by specific insignia of noble rank rather than the beaded veil crown (Adé Ìlẹ̀kẹ̀) reserved strictly for the Aláàfin. Their ceremonial regalia included wide-sleeved hand-loomed aṣọ òkè robes (agbádá), red coral and jasper necklets (ìlẹ̀kẹ̀ ìyùn), carved ceremonial flywhisks (ìrukẹ̀rẹ̀), sculpted wooden staffs of ward office, and the sacred lidded calabash (Igbá Ìwà) bearing parrot eggs (ẹyin odídẹrẹ́) presented only during extreme constitutional impeachment.",
+      "social_and_ritual_context": "Every morning at the imperial court of Ọ̀yọ́-Ilé, the seven councillors convened with the Baṣọ̀run to receive petitions, adjudicate high disputes, and consult with the Aláàfin through palace intermediaries (Ìlàrí). During the annual Ọ̀run festival, the Baṣọ̀run performed sacred divination to ascertain whether the Aláàfin's Orí (spiritual head) remained aligned with cosmic harmony and the welfare of the empire. Upon a royal demise, the Ọ̀yọ́ Mèsì served as the electoral college, vetting eligible princes from the royal houses and presenting the chosen successor for Ifá confirmation and coronation.",
+      "proverbs_and_oral_traditions": [
+        "Ọba kì í jẹ́ kí ìlú bàjẹ́, Ọ̀yọ́ Mèsì kì í jẹ́ kí Ọba ṣe ìkà. (A king does not allow the city to perish, and the Ọ̀yọ́ Mèsì does not allow the king to commit tyranny. — Encapsulates the reciprocal constitutional covenant between crown and council in Old Ọ̀yọ́.)",
+        "Ọ̀rọ̀ kì í wúwo kó ju Ọ̀yọ́ Mèsì lọ. (No matter of state is too weighty for the Ọ̀yọ́ Mèsì to deliberate. — Celebrates the collective judicial wisdom and parliamentary authority of the seven kingmakers.)",
+        "Àgbà kì í wà lọ́jà kí orí ọmọ tuntun wọ́. (An elder is not present in the marketplace while a newborn's head tilts awry. — Cited in council deliberations to affirm the elders' duty to correct imperial misrule before catastrophe strikes.)"
+      ],
+      "diaspora_connections": "The constitutional architecture of the Ọ̀yọ́ Mèsì became a cornerstone of West African political philosophy studied across the Atlantic diaspora and comparative political science, frequently cited alongside ancient republican senates and parliamentary checks-and-balances systems as proof of sophisticated pre-colonial African constitutionalism.",
+      "geographical_origin": "Ọ̀yọ́-Ilé (Old Ọ̀yọ́) & New Ọ̀yọ́, Ọ̀yọ́ State, Yorùbáland",
+      "curatorial_and_ethical_guidelines": "Present the Ọ̀yọ́ Mèsì strictly as a historical constitutional institution grounded in peer-reviewed historiography and open oral traditions; omit restricted esoteric Ògbóni or palace initiatory oaths.",
+      "provenance_and_citations": "Morton-Williams, Peter (1967). 'The Yoruba Kingdom of Oyo.' In West African Kingdoms in the Nineteenth Century, eds. D. Forde & P.M. Kaberry, pp. 36–69. London: Oxford University Press; Law, Robin (1977). The Oyo Empire, c.1600–c.1836: A West African Imperialism in the Era of the Atlantic Slave Trade. Oxford: Clarendon Press; Atanda, J.A. (1973). The New Oyo Empire. London: Longman; Johnson, Samuel (1921). The History of the Yorubas. London: Routledge; Ọ̀yọ́ Palace & Ọ̀yọ́ Mèsì Oral Traditions.",
+      "related_entities": [
+        "Baṣọ̀run",
+        "alaafin_of_oyo",
+        "Asípa",
+        "Ọ̀yọ́-Ilé",
+        "Ògbóni",
+        "igba_iwa"
+      ],
+      "sub_variants": [],
+      "audio_links": [],
+      "audio_refs": []
+    }
+  ],
+  "entity_patches": {
+    "Ọba": {
+      "sub_variants": [
+        "Ọọ̀ni of Ifẹ̀",
+        "Aláàfin of Ọ̀yọ́",
+        "Awùjalẹ̀ of Ìjẹ̀bú",
+        "Ọba Onítìrẹ́ of Ìtìrẹ́",
+        "Ọba of Lagos (Ẹlẹ́kò of Èkó)",
+        "Àkran of Badagry (Wheno Aholu Menu-Toyi)",
+        "Aláké of Ègbáland (Sovereign Monarch of Ake & Paramount Ruler of the Ẹ̀gbá)",
+        "Ọlọ́wù of Òwu (Ancient Military Crown & Paramount Sovereign of Òwu)",
+        "Olúbàdàn of Ìbàdàn",
+        "Àkàrígbò of Rẹ́mọ",
+        "Ọlọ́wọ̀ of Ọ̀wọ̀",
+        "Àtàọ́jà of Òṣogbo",
+        "Ṣọ̀ún of Ògbómọ̀ṣọ́",
+        "Tìmi of Ẹdẹ",
+        "Déjì of Àkúrẹ́",
+        "Ọlọ́fà of Ọ̀fà"
+      ],
+      "prune_aliases": ["olubadan", "kabiyesi"]
+    },
+    "Adé": {
+      "sub_variants": [
+        "Adé Ààrẹ",
+        "Adé Ọ̀kín (The Beaded Crown of the Sacred Peacock)",
+        "Adé Òrìṣà"
+      ]
+    },
+    "Ìjòyè": {
+      "sub_variants": [
+        "Olóyè",
+        "Ìwàrẹ̀fà",
+        "Ààrẹ-Àgò",
+        "Àkóso-Ìlú"
+      ],
+      "related_entities": [
+        "idejo_white_cap_chiefs",
+        "Ọba",
+        "Ìgbìmọ̀ Ìjòyè",
+        "Baṣọ̀run",
+        "oyo_mesi",
+        "Kábíyèsí"
+      ]
+    },
+    "Baṣọ̀run": {
+      "title": "Baṣọ̀run (Prime Minister & Supreme Commander of Ọ̀yọ́)",
+      "sub_variants": [
+        "Baṣọ̀run Gáà",
+        "Baṣọ̀run Olúyọ̀lé"
+      ],
+      "prune_aliases": ["basorun gaa"]
+    },
+    "basorun_oluyole": {
+      "title": "Baṣọ̀run Olúyọ̀lé",
+      "related_entities": [
+        "Baṣọ̀run",
+        "Basọ̀run Gáà",
+        "oyo_mesi",
+        "Aláàfin Àtìbà",
+        "Ìbàdàn",
+        "Kurunmi of Ijaye",
+        "Balogun Ibikunle"
+      ]
+    },
+    "igba_iwa": {
+      "related_entities": [
+        "oyo_mesi",
+        "Baṣọ̀run",
+        "alaafin_of_oyo",
+        "Ògbóni",
+        "Aláàfin Àtìbà",
+        "Ìwà Lẹ̀ṣọ́"
+      ],
+      "provenance_and_citations": "Morton-Williams, Peter (1967). 'The Yoruba Kingdom of Oyo.' In West African Kingdoms in the Nineteenth Century. London: Oxford University Press; Law, Robin (1977). The Oyo Empire, c.1600–c.1836. Oxford: Clarendon Press; Johnson, Samuel (1921). The History of the Yorubas. London: Routledge."
+    },
+    "ida_oba": {
+      "provenance_and_citations": "Smith, Robert S. (1967). 'Yoruba Armament.' Journal of African History 8(1): 87–106; Drewal, Henry J., Pemberton, John & Abiodun, Rowland (1989). Yoruba: Nine Centuries of African Art and Thought. New York: Center for African Art; Palace Regalia Oral Traditions of Ilé-Ifẹ̀ and Ọ̀yọ́."
+    },
+    "ade_okin": {
+      "provenance_and_citations": "Beier, Ulli (1982). Yoruba Beaded Crowns: Sacred Regalia of the Olokuku of Okuku. London: Ethnographica; Thompson, Robert Farris (1970). 'The Sign of the Divine King: An Essay on Yoruba Bead-Embroidered Crowns.' African Arts 3(3): 8–17; Abiodun, Rowland (2014). Yoruba Art and Language. Cambridge: Cambridge University Press."
+    },
+    "CORPUS_ALAAFIN_SANGO_001": {
+      "historical_timeline": "Classical Ọ̀yọ́ Antiquity (c. 14th–15th Century CE): Reigning as the fourth Aláàfin of Old Ọ̀yọ́ (Ọ̀yọ́-Ilé) following Ọ̀rànmíyàn and Àjàká, Ṣàngó transformed Ọ̀yọ́ into a dominant savanna cavalry power, established diplomatic and military ties with neighboring Nupe (Tápà) lineages, and entered sacred Yorùbá cosmology following his legendary departure at Kòso. His dual legacy as historical emperor and thunder divinity remained central to Ọ̀yọ́ imperial coronation rites through the 19th century and endures across the Atlantic diaspora.",
+      "related_entities": [
+        "Ṣàngó",
+        "Ọ̀yọ́-Ilé",
+        "oyo_mesi",
+        "Ààfin",
+        "alaafin_of_oyo",
+        "Ọ̀rànmíyàn"
+      ]
+    },
+    "ebi_oba": {
+      "historical_timeline": "Classical Ilé-Ifẹ̀ & Metropolitan Kingdom Era (c. 11th Century CE – Present): Rooted in the foundational Ẹbí (extended royal family) commonwealth linking the crowned kingdoms descended from Odùduwà, the institution of Ẹbí Ọba structured royal succession through rotating ruling houses vetted by local kingmakers (such as the Ọ̀yọ́ Mèsì in Ọ̀yọ́ or the Afọbajẹ councils across Yorùbá polities). Despite 19th-century geopolitical realignments and 20th-century statutory chieftaincy declarations, the Ẹbí Ọba kinship system continues to govern dynastic legitimacy across Yorùbáland.",
+      "related_entities": [
+        "Ọba",
+        "Odùduwà",
+        "Ọmọ-Ọba",
+        "oyo_mesi",
+        "Ìjòyè",
+        "Adé"
+      ],
+      "provenance_and_citations": "Akinjogbin, I.A. (1967). Dahomey and Its Neighbours, 1708–1818 (Ebi Social Theory). Cambridge: Cambridge University Press; Fadipe, N.A. (1970). The Sociology of the Yoruba. Ibadan: Ibadan University Press; Lloyd, Peter C. (1962). Yoruba Land Law. London: Oxford University Press."
+    },
+    "Ọọ̀ni Odùduwà": {
+      "prune_aliases": ["arole oduduwa", "ooni of ife stool"]
+    },
+    "Àmì_Ọlá": {
+      "prune_aliases": ["apoti oba", "bata ileke", "ewu ileke", "irukere", "kakaki"]
+    },
+    "Ataoja": {
+      "title": "Àtàọ́jà of Òṣogbo"
+    },
+    "Soun": {
+      "title": "Ṣọ̀ún of Ògbómọ̀ṣọ́"
+    },
+    "Ooni Lúwo Gbàgìdá": {
+      "title": "Ọọ̀ni Lúwo Gbàgìdá"
+    },
+    "Ọmọ-Oloye": {
+      "title": "Ọmọ-Olóyè"
+    },
+    "Aseyin": {
+      "replace_exact": [
+        ["Oke-Ogun", "Òkè-Ògùn"]
+      ]
+    },
+    "Elemure": {
+      "replace_exact": [
+        ["'Obatala', 'Ṣàngó', and 'Ogun'", "'Ọbàtálá', 'Ṣàngó', and 'Ògún'"]
+      ]
+    },
+    "Iku-Ogun": {
+      "replace_exact": [
+        ["Ikú-Ogun", "Ikú-Ògún"]
+      ]
+    },
+    "oba_onitire_of_itire": {
+      "description": "The paramount Àwórì-Èkó monarch and ancestral royal crown of Ìtìrẹ́ Kingdom in Lagos, tracing direct genealogical descent from Patriarch Ọlọ́fin Ògúnfúnminíre through the historical migration axis linking Ìtìrẹ́-Ilé (Àdó-Odò), Ìbàsà, and mainland Ìtìrẹ́.",
+      "etymology_and_philosophy": "The royal title Onítìrẹ́ signifies 'The Sovereign Possessor and Custodian of Ìtìrẹ́' (Oní-Ìtìrẹ́, custodian of the ancestral settlement). Within classical Àwórì and coastal Èkó cosmology, the stool embodies lineage continuity, territorial stewardship, and balanced civic harmony linking the mother-settlement of Ìtìrẹ́-Ilé (Àdó-Odò), the creek station of Ìbàsà, and the metropolitan throne of mainland Ìtìrẹ́. Philosophically, the Onítìrẹ́ governs in constitutional dialogue with the royal lineage elders (Àwọn Ọmọ-Ọba), the council of chiefs (Ìjòyè), and ancestral custodians—reflecting the indigenous Yorùbá checks-and-balances jurisprudence documented by Lloyd (1962) and Smith (1988), wherein royal authority (Àṣẹ) is permanently accountable to peace, justice, and communal welfare.",
+      "proverbs_and_oral_traditions": [
+        "Ọba Onítìrẹ́ kì í bẹ̀rù ọ̀ràn; ọmọ Ọlọ́fin tí ń f'ọlá rìn. (The Onítìrẹ́ does not shrink from weighty affairs of state; scion of Ọlọ́fin who walks in ancestral dignity. — Celebrates the steadfast governance and royal lineage of the Ìtìrẹ́ throne.)",
+        "Adé kì í wọ́n lórí Onítìrẹ́, àṣẹ ń bẹ l'ẹ́nu Ọba. (The beaded crown never deserts the head of the Onítìrẹ́, for living authority abides upon his lips. — Affirms uninterrupted dynastic legitimacy.)",
+        "Ìtìrẹ́ orísun àlàáfíà, ibi tí ọba ti ń f'ọwọ́ tútù gb'ilẹ̀. (Ìtìrẹ́ is a spring of serene peace, where the monarch governs the realm with cool, healing hands of justice. — Highlights the ideal of cool character, Ìwà-tútù, in royal rule.)"
+      ],
+      "related_entities": [
+        "olofin_ogunfunminire",
+        "idejo_white_cap_chiefs",
+        "oba_of_lagos_eleko",
+        "Ọba",
+        "Adé",
+        "Ìrukẹ̀rẹ̀",
+        "Kábíyèsí"
+      ],
+      "provenance_and_citations": "Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Aderibigbe, A.B., ed. (1975). Lagos: The Development of an African City. London: Longman; Àwórì & Ìtìrẹ́ Royal Oral Traditions (Ìtìrẹ́-Ilé, Ìbàsà & Mainland Ìtìrẹ́)."
+    },
+    "oba_of_lagos_eleko": {
+      "related_entities": [
+        "iga_idunganran",
+        "idejo_white_cap_chiefs",
+        "erelu_kuti_of_lagos",
+        "oba_ologun_kuti_of_lagos",
+        "asipa_of_lagos",
+        "akarigbere_chiefs",
+        "ogalade_chiefs",
+        "modile_chiefs",
+        "Ọba"
+      ],
+      "provenance_and_citations": "Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Mann, Kristin (2007). Slavery and the Birth of an African City: Lagos, 1760–1900. Bloomington: Indiana University Press; Smith, Robert S. (1979). The Lagos Consulate, 1851–1861. London: Macmillan."
+    },
+    "akran_of_badagry": {
+      "provenance_and_citations": "Avoseh, T. Ola (1938). A Short History of Badagry. Lagos: Ife-Olu Printing Works; Law, Robin (1994). 'Here Is No Resisting the Country: The Realities of Power in Afro-European Relations on the West African Slave Coast.' Itinerario 18(2); Aderibigbe, A.B. (1975). Lagos: The Development of an African City. London: Longman; Badagry (Gbagli) Royal Oral Traditions."
+    },
+    "alake_of_egbaland": {
+      "provenance_and_citations": "Biobaku, Saburi O. (1957). The Egba and Their Neighbours, 1842–1872. Oxford: Clarendon Press; Ajisafe, A.K. (1924). History of Abeokuta. Bungay: Richard Clay; Pallinder-Law, Agneta (1974). 'Aborted Modernization in West Africa? The Case of Abeokuta.' Journal of African History 15(1); Ẹ̀gbá Palace Oral Traditions of Aké."
+    },
+    "olowu_of_owu": {
+      "provenance_and_citations": "Mabogunje, Akin L. & Omer-Cooper, J.D. (1971). Owu in Yoruba History. Ibadan: Ibadan University Press; Johnson, Samuel (1921). The History of the Yorubas. London: Routledge; Smith, Robert S. (1988). Kingdoms of the Yoruba. 3rd ed. Madison: University of Wisconsin Press; Òwu Royal Oral Chronicles."
+    },
+    "idejo_white_cap_chiefs": {
+      "related_entities": [
+        "olofin_ogunfunminire",
+        "oba_of_lagos_eleko",
+        "oba_onitire_of_itire",
+        "iga_idunganran",
+        "akarigbere_chiefs",
+        "Ìjòyè",
+        "asipa_of_lagos"
+      ],
+      "provenance_and_citations": "Lloyd, Peter C. (1962). Yoruba Land Law. London: Oxford University Press; Elias, T.O. (1951). Nigerian Land Law and Custom. London: Routledge; Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Privy Council Judgment in Amodu Tijani v. Secretary, Southern Nigeria (1921) 2 AC 399."
+    },
+    "akarigbere_chiefs": {
+      "provenance_and_citations": "Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Law, Robin (1983). 'Trade and Politics behind the Slave Coast: The Lagoon Traffic and the Rise of Lagos, 1500–1800.' Journal of African History 24(3); Lagos Kingmaker (Ẹlẹ́tù Odìbò) Oral Traditions."
+    },
+    "ogalade_chiefs": {
+      "provenance_and_citations": "Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Fadipe, N.A. (1970). The Sociology of the Yoruba. Ibadan: Ibadan University Press; Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Ọ̀gáládé & Ọbaníkòrò Sacerdotal Oral Traditions of Èkó."
+    },
+    "modile_chiefs": {
+      "material_and_craftsmanship": "Distinguished as intimate stewards of the inner palace at Ìgá Ìdúngànrán, the Mọ̀dílẹ̀ (Àbàgbọ̀n) chiefs wear crisp white ceremonial wrappers (ìró funfun) paired with the iconic white cap (kèrèfù / fìlà funfun) and carry finely carved palace staffs, ceremonial brass keys, and woven fans symbolizing domestic custody over the Ọba's private chambers, royal treasury doors, and ancestral regalia vaults.",
+      "social_and_ritual_context": "Serving as the third class of Lagos chieftaincy alongside the Àkárìgbèrè, Ìdèjò, and Ọ̀gáládé orders, the Mọ̀dílẹ̀ chiefs oversee palace protocol, coordinate the daily provisioning and security of the monarch's inner household, manage ritual preparations before major Èkó festivals, and act as trusted confidential envoys between the Ọba and metropolitan wards during moments of royal transition.",
+      "provenance_and_citations": "Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Aderibigbe, A.B., ed. (1975). Lagos: The Development of an African City. London: Longman; Ìgá Ìdúngànrán Palace Household Oral Traditions."
+    },
+    "akinsiku_eko_alagbaa": {
+      "historical_timeline": "Established during the early consolidation of coastal Èkó kingship in the 17th and 18th centuries—traditionally linked to the reign of Ọba Adó and the royal covenant with the Adamú Òrìṣà conclave from Ìbẹ̀fún and Òkè-Ìpá—the stool of the Àkìnsìkú of Lagos (Alágbàà Èkó) became the supreme ritual authority governing the staging of the sacred Èyọ̀ masquerade festival. Through the 19th-century reigns of Ọba Akítoyè, Ọba Kòsọ́kọ́, and Ọba Dòsùnmú and into the 21st century, no Adamú Òrìṣà procession has lawfully stepped onto Lagos Island without the formal proclamation and spiritual consecration of the Àkìnsìkú.",
+      "provenance_and_citations": "Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Echeruo, Michael J.C. (1977). Victorian Lagos: Aspects of Nineteenth Century Lagos Life. London: Macmillan; Aderibigbe, A.B., ed. (1975). Lagos: The Development of an African City. London: Longman; Adamú Òrìṣà (Èyọ̀) Conclave Oral Traditions of Ìsàlẹ̀ Èkó."
+    },
+    "erelu_kuti_of_lagos": {
+      "description": "The supreme 18th-century dynastic matriarch and Queen Mother of Lagos, daughter of Ọba Adó and sister to Ọba Gàbàrò and Ọba Akínsẹ̀móyìn, whose strategic royal marriage to Chief Alágba of Ìjẹ̀ṣàland birthed Ọba Ológun Kútẹ̀rẹ̀ and Prince Ṣokùn—securing the direct ancestral fountainhead of every modern ruling house of Lagos.",
+      "historical_timeline": "Flourishing in early-to-mid 18th-century Èkó (c. 1700–1775 CE), Princess Erelú Kútì was born into the founding Benin-Àwórì royal lineage as the daughter of Ọba Adó (2nd Ọba of Lagos) and sister to Ọba Gàbàrò (3rd Ọba) and Ọba Akínsẹ̀móyìn (4th Ọba). When dynastic succession faced a perilous crisis following the reigns of her brothers—whose male lines risked contested legitimacy or dynastic extinction—Erelú Kútì's union with the celebrated Ìjẹ̀ṣà warrior-statesman Alágba produced two pivotal sons: Ológun Kútẹ̀rẹ̀, who ascended the throne as the 5th Ọba of Lagos (c. 1749–1775), and Ṣokùn, founder of the Onílẹ̀gbálẹ̀ princely house. Through her statesmanship and maternal bloodline, Erelú Kútì preserved the continuity of the Èkó crown; every subsequent reigning monarch of Lagos—across the Adélè, Ẹ̀ṣìnlọ́kùn, Kòsọ́kọ́, Akítoyè, Dòsùnmú, Ọ̀yẹ̀kàn, and Akíolú lineages—traces direct constitutional descent through her.",
+      "material_and_craftsmanship": "As the archetypal Erelú (supreme female dignitary of Èkó and the Òṣùgbó/Ògbóni civic council), her regalia combined royal coral beadwork (ìlẹ̀kẹ̀ ìyùn), hand-woven indigo and white aṣọ òkè wrappers (ìró àti bùbá), cast-brass diplomatic staffs, and the ceremonial white shoulder shawl (ìborùn) signifying matriarchal jurisdiction over market governance, royal arbitration, and palace rites.",
+      "social_and_ritual_context": "Erelú Kútì's constitutional authority demonstrates that women in classical Yorùbá coastal kingdoms were never mere passive consorts but sovereign kingmakers and institutional pillars. In Èkó governance, the title Erelú denotes the highest female representative inside the Òṣùgbó council and the ultimate arbiter of market affairs and women's civic guilds. By brokering the succession of her son Ọba Ológun Kútẹ̀rẹ̀ with the consent of the Ìdèjò landowners and Àkárìgbèrè kingmakers, Erelú Kútì institutionalized maternal-line dynastic transmission as a permanent pillar of Lagos kingship, commemorated to this day in royal installations and the revered title of Erelú Kútì of Lagos.",
+      "diaspora_connections": "Erelú Kútì stands alongside Moremi Àjàṣorò, Ọọ̀ni Lúwo Gbàgìdá, and Ìyálóde Ẹfúnṣetán Aníwúrà in global African and diaspora feminist historiography as an enduring emblem of indigenous African matriarchal statecraft, female political agency, and dual-sex constitutional governance across the Atlantic world.",
+      "related_entities": [
+        "oba_ologun_kuti_of_lagos",
+        "alagba_of_ijesaland",
+        "sokun_of_lagos_onilegbale",
+        "oba_ado_of_lagos",
+        "oba_akinsemoyin_of_lagos",
+        "oba_of_lagos_eleko",
+        "iga_idunganran",
+        "idejo_white_cap_chiefs"
+      ],
+      "provenance_and_citations": "Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Mann, Kristin (2007). Slavery and the Birth of an African City: Lagos, 1760–1900. Bloomington: Indiana University Press; Mba, Nina Emma (1982). Nigerian Women Mobilized. Berkeley: University of California Press; Èkó Royal House & Erelú Kútì Oral Traditions."
+    },
+    "iga_idunganran": {
+      "social_and_ritual_context": "Situated in Ìsàlẹ̀ Èkó on the historic pepper-farm hill granted by Chief Arómirẹ́ of the Ìdèjò landowners to Ọba Gàbàrò, Ìgá Ìdúngànrán functions as far more than a royal residence: it is the constitutional parliament, ancestral shrine precinct, supreme customary court, and diplomatic reception hearth of Lagos. Every major state rite—from the installation of White Cap chiefs and the proclamation of the Adamú Òrìṣà (Èyọ̀) festival to royal ancestral veneration—centers within its sacred courtyards.",
+      "related_entities": [
+        "oba_of_lagos_eleko",
+        "oba_gabaro_of_lagos",
+        "oba_akinsemoyin_of_lagos",
+        "idejo_white_cap_chiefs",
+        "erelu_kuti_of_lagos",
+        "akinsiku_eko_alagbaa",
+        "modile_chiefs"
+      ],
+      "provenance_and_citations": "Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Folami, Takiu (1982). A History of Lagos, Nigeria: The Shaping of an African City. Smithtown: Exposition Press; Aderibigbe, A.B., ed. (1975). Lagos: The Development of an African City. London: Longman; Ìgá Ìdúngànrán Architectural & Palace Oral Archives."
+    },
+    "olofin_ogunfunminire": {
+      "title": "Ọlọ́fin Ògúnfúnminíre (Primordial Patriarch of the Àwórì & Coastal Lineage)",
+      "provenance_and_citations": "Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Aderibigbe, A.B., ed. (1975). Lagos: The Development of an African City. London: Longman; Law, Robin (1983). 'Trade and Politics behind the Slave Coast: The Lagoon Traffic and the Rise of Lagos, 1500–1800.' Journal of African History 24(3); Agiri, Babatunde (1987). 'Early History of Lagos.' In History of the Peoples of Lagos State, eds. A. Adefuye, B. Agiri & J. Osuntokun. Lagos: Lantern Books; Àwórì Oral Traditions of Ìtìrẹ́-Ilé (Àdó-Odò), Ìbàsà, and Ìdò."
+    },
+    "asipa_of_lagos": {
+      "title": "Aṣípa of Lagos (Founder of the Lagos Dynastic Monarchy)",
+      "aliases": [
+        "Asipa",
+        "Ashipa",
+        "Aṣípa",
+        "Esikpa",
+        "Asipa of Lagos",
+        "Aṣípa of Lagos",
+        "Aṣípa of Èkó",
+        "First Oloja of Lagos"
+      ],
+      "social_and_ritual_context": "Remembered in both Benin imperial chronicles and Àwórì-Èkó traditions for returning the mortal remains of a fallen Benin prince to Benin City and receiving the royal sword (Ada), ceremonial drum (Gbedu), and sovereign mandate from the Ọba of Benin, Aṣípa institutionalized the enduring constitutional synthesis between Benin imperial statecraft and aboriginal Àwórì land sovereignty under the Ìdèjò chiefs. His descendants retain perpetual ceremonial honors inside Lagos royal protocol.",
+      "provenance_and_citations": "Egharevba, Jacob (1934). A Short History of Benin. Ibadan: Ibadan University Press; Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Law, Robin (1983). 'Trade and Politics behind the Slave Coast.' Journal of African History 24(3); Adefuye, A., Agiri, B. & Osuntokun, J., eds. (1987). History of the Peoples of Lagos State. Lagos: Lantern Books."
+    },
+    "Asípa": {
+      "title": "Aṣípa of Ọ̀yọ́ (Ọ̀yọ́ Mèsì Kingmaker & Civic Chief)",
+      "aliases": [
+        "Asípa",
+        "Asipa",
+        "Ashipa",
+        "Aṣípa",
+        "Aṣípa of Ọ̀yọ́",
+        "Asipa Oyo Mesi"
+      ],
+      "description": "One of the seven hereditary noblemen of the Ọ̀yọ́ Mèsì imperial Council of State in Old and New Ọ̀yọ́, traditionally heading the hunters' and civic-order lineage of the metropolitan wards, serving as royal herald, guardian of public order, and sworn kingmaker in the selection of the Aláàfin.",
+      "related_entities": [
+        "oyo_mesi",
+        "Baṣọ̀run",
+        "alaafin_of_oyo",
+        "Ìjòyè",
+        "asipa_of_lagos",
+        "Ọ̀yọ́-Ilé"
+      ],
+      "provenance_and_citations": "Johnson, Samuel (1921). The History of the Yorubas. London: Routledge; Morton-Williams, Peter (1967). 'The Yoruba Kingdom of Oyo.' In West African Kingdoms in the Nineteenth Century. London: Oxford University Press; Law, Robin (1977). The Oyo Empire, c.1600–c.1836. Oxford: Clarendon Press."
+    },
+    "oba_orhogbua_of_benin": {
+      "social_and_ritual_context": "Trained in coastal navigation and diplomatic correspondence with early 16th-century Portuguese envoys at Benin City, Ọba Orhogbua established the fortified maritime war-camp of Èkó (Lagos Island) as the western naval anchor of the Benin Empire. His installation of an imperial garrison and alliance with local Àwórì-Ìdèjò authorities laid the geopolitical foundation for the Lagos monarchy and forged a five-century ritual and dynastic bridge between Benin and Yorùbáland.",
+      "provenance_and_citations": "Egharevba, Jacob (1934). A Short History of Benin. Ibadan: Ibadan University Press; Ryder, A.F.C. (1969). Benin and the Europeans, 1485–1897. London: Longman; Bradbury, R.E. (1973). Benin Studies. London: Oxford University Press; Benin & Èkó Coastal Oral Chronicles."
+    },
+    "oba_ado_of_lagos": {
+      "material_and_craftsmanship": "Under Ọba Adó's consolidation of the island crown, early Lagos court regalia blended Benin-derived ceremonial brasswork, red coral beads (ìlẹ̀kẹ̀ ìyùn), and the imperial Gbedu war-and-coronation drums with Àwórì-Yorùbá hand-loomed textiles and carved wooden stools of authority kept at the nascent royal compound on Lagos Island.",
+      "social_and_ritual_context": "Succeeding his father Aṣípa as the second sovereign ruler of Lagos (c. 1630–1669 CE), Ọba Adó secured regular tribute obligations to Benin while harmonizing governance with the aboriginal Ìdèjò landowners across Ìdò and Lagos Island. Father to Ọba Gàbàrò, Ọba Akínsẹ̀móyìn, and Princess Erelú Kútì, his reign established the hereditary dynastic succession that anchored the Èkó throne for centuries.",
+      "provenance_and_citations": "Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Folami, Takiu (1982). A History of Lagos, Nigeria. Smithtown: Exposition Press; Agiri, Babatunde (1987). 'Early History of Lagos.' In History of the Peoples of Lagos State. Lagos: Lantern Books; Lagos Island Royal Oral Traditions."
+    },
+    "oba_gabaro_of_lagos": {
+      "title": "Ọba Gàbàrò of Lagos (Third Ọba of Lagos & Founder of Ìgá Ìdúngànrán)",
+      "provenance_and_citations": "Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Aderibigbe, A.B., ed. (1975). Lagos: The Development of an African City. London: Longman; Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Arómirẹ́ & Ìgá Ìdúngànrán Oral Traditions."
+    },
+    "oba_akinsemoyin_of_lagos": {
+      "title": "Ọba Akínsẹ̀móyìn of Lagos (Fourth Ọba of Lagos & Master of Commerce and Architecture)",
+      "social_and_ritual_context": "Returning from diplomatic exile in Badagry and Àpá to ascend the Lagos throne (c. 1704–1749 CE), Ọba Akínsẹ̀móyìn transformed Èkó from a modest lagoon settlement into a thriving Atlantic entrepôt. By inviting Portuguese merchants to trade directly at Lagos, commissioning the terracotta-tiled rebuilding of Ìgá Ìdúngànrán, and nurturing civic alliances with both the Ìdèjò landowners and his sister Erelú Kútì, he cemented the commercial and architectural prestige of the Lagos crown.",
+      "provenance_and_citations": "Mann, Kristin (2007). Slavery and the Birth of an African City: Lagos, 1760–1900. Bloomington: Indiana University Press; Law, Robin (1983). 'Trade and Politics behind the Slave Coast.' Journal of African History 24(3); Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Ìsàlẹ̀ Èkó Royal Oral Chronicles."
+    },
+    "alagba_of_ijesaland": {
+      "material_and_craftsmanship": "Associated with the martial and sacerdotal traditions of Ìjẹ̀ṣàland and coastal Èkó, Chief Alágba's memory is linked with forged Ìjẹ̀ṣà ironwork, protective herbal accoutrements, hand-loomed indigo-striped robes, and ceremonial staffs of high diplomatic and priestly rank honoring his service at the court of Lagos.",
+      "provenance_and_citations": "Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Peel, J.D.Y. (1983). Ijeshas and Nigerians: The Incorporation of a Yoruba Kingdom, 1890s–1970s. Cambridge: Cambridge University Press; Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Ìjẹ̀ṣà & Èkó Dynastic Oral Traditions."
+    },
+    "oba_ologun_kuti_of_lagos": {
+      "title": "Ọba Ológun Kútẹ̀rẹ̀ of Lagos (Fifth Ọba of Lagos & Dynastic Progenitor of Modern Royal Houses)",
+      "aliases": [
+        "Oba Ologun Kutere",
+        "Ọba Ológun Kútẹ̀rẹ̀",
+        "Ologun Kutere",
+        "Oba Ologun Kuti",
+        "Ọba Ológun Kútì",
+        "Ologun Kuti",
+        "Fifth Oba of Lagos"
+      ],
+      "description": "The fifth sovereign monarch of the Lagos Kingdom (reigned c. 1749–1775 CE), son of Princess Erelú Kútì and Chief Alágba of Ìjẹ̀ṣàland, celebrated as the supreme dynastic patriarch from whom all modern ruling houses of Lagos (Ológun Kútẹ̀rẹ̀, Adélè, Ẹ̀ṣìnlọ́kùn, Kòsọ́kọ́, Dòsùnmú, Ọ̀yẹ̀kàn, and Akíolú) directly descend.",
+      "provenance_and_citations": "Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Mann, Kristin (2007). Slavery and the Birth of an African City: Lagos, 1760–1900. Bloomington: Indiana University Press; Ológun Kútẹ̀rẹ̀ Ruling House Oral Archives."
+    },
+    "sokun_of_lagos_onilegbale": {
+      "material_and_craftsmanship": "As head of the royal princes (Ọmọ-Ọba) and custodian of the Onílẹ̀gbálẹ̀ princely compound in Ìsàlẹ̀ Èkó, the Ṣokùn lineage preserves distinctive white ceremonial regalia, royal coral necklaces (ìlẹ̀kẹ̀ ìyùn), carved ancestral stools, and brass-tipped staffs associated with the Òṣùgbó civic council and princely arbitration inside the Lagos palace quarter.",
+      "provenance_and_citations": "Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Aderibigbe, A.B., ed. (1975). Lagos: The Development of an African City. London: Longman; Onílẹ̀gbálẹ̀ & Ṣokùn Princely House Oral Traditions."
+    },
+    "oba_kosoko_of_lagos": {
+      "material_and_craftsmanship": "Ọba Kòsọ́kọ́'s court and maritime defense apparatus combined traditional royal beaded regalia and Gbedu war drums with fortified lagoon war-canoes (ọkọ̀ ogun), brass swivel cannon, imported flintlock armaments, and reinforced earthen shore batteries constructed along the Lagos Island waterfront ahead of the 1851 British naval bombardment.",
+      "social_and_ritual_context": "Reigning from 1845 to 1851 before establishing an autonomous maritime state at Ẹ̀pẹ́, Ọba Kòsọ́kọ́ remains one of 19th-century West Africa's most formidable military strategists and anti-imperial defenders. His fierce defense of Lagos sovereignty against the British Royal Navy in November–December 1851, his subsequent statesmanship in Ẹ̀pẹ́ (where he resettled thousands of followers and Muslim clerics), and his negotiated 1862 return as Oloja of Ereko left an indelible political and religious imprint on modern Lagos.",
+      "provenance_and_citations": "Smith, Robert S. (1979). The Lagos Consulate, 1851–1861. London: Macmillan; Ajayi, J.F. Ade (1961). 'The British Occupation of Lagos, 1851–1861: A Critical Review.' Nigeria Magazine 69; Mann, Kristin (2007). Slavery and the Birth of an African City: Lagos, 1760–1900. Bloomington: Indiana University Press; Kòsọ́kọ́ Ruling House & Ẹ̀pẹ́ Oral Traditions."
+    },
+    "oba_dosunmu_of_lagos": {
+      "title": "Ọba Dòsùnmú of Lagos (Sovereign of the 1861 Treaty of Cession & Customary Land Shield)",
+      "material_and_craftsmanship": "Reigning at Ìgá Ìdúngànrán during the turbulent transition to British colonial rule, Ọba Dòsùnmú retained the sacred royal coral regalia, the beaded crown and staff of office (Ọ̀pá Àṣẹ), and the official palace seal used on customary land grants (Ìwé Dòsùnmú / Crown Grants) that became central evidence in colonial-era property litigation.",
+      "social_and_ritual_context": "Ascending the throne in 1853 upon the death of his father Ọba Akítoyè, Ọba Dòsùnmú navigated intense British consular gunboat diplomacy culminating in the August 6, 1861 Treaty of Cession signed aboard HMS Prometheus under threat of naval bombardment. Despite the formal loss of political sovereignty, his insistence on preserving indigenous private and communal property rights laid the legal bedrock for subsequent Privy Council recognition of Ìdèjò and customary Lagos land tenure.",
+      "provenance_and_citations": "Smith, Robert S. (1979). The Lagos Consulate, 1851–1861. London: Macmillan; Elias, T.O. (1951). Nigerian Land Law and Custom. London: Routledge; Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Privy Council Records & Dòsùnmú Ruling House Archives."
+    },
+    "oba_oyekan_of_lagos": {
+      "provenance_and_citations": "Cole, Patrick (1975). Modern and Traditional Elites in the Politics of Lagos. Cambridge: Cambridge University Press; Folami, Takiu (1982). A History of Lagos, Nigeria. Smithtown: Exposition Press; Lagos State Ministry of Local Government & Chieftaincy Affairs Gazette (1965–2003); Ìgá Ìdúngànrán Modern Palace Archives."
+    },
+    "oba_akiolu_of_lagos": {
+      "title": "Ọba Rilwan Akíolú of Lagos (Reigning 21st Ẹlẹ́kò of Èkó)",
+      "provenance_and_citations": "Lagos State Official Chieftaincy Gazette (2003 Installation of the 21st Ọba of Lagos); Adefuye, A., Agiri, B. & Osuntokun, J., eds. (1987). History of the Peoples of Lagos State. Lagos: Lantern Books; Contemporary Ìgá Ìdúngànrán Palace & Council of Chiefs Records."
+    }
+  },
+  "prose_diacritic_map": {
+    "Ọba Ológun Kútì": "Ọba Ológun Kútẹ̀rẹ̀",
+    "Oba Ologun Kuti": "Ọba Ológun Kútẹ̀rẹ̀",
+    "Ologun Kutere": "Ológun Kútẹ̀rẹ̀",
+    "Ologun Kuti": "Ológun Kútẹ̀rẹ̀",
+    "Ogunfunminire": "Ògúnfúnminíre",
+    "Iga Idunganran": "Ìgá Ìdúngànrán",
+    "Akinsemoyin": "Akínsẹ̀móyìn",
+    "Eshinlokun": "Ẹ̀ṣìnlọ́kùn",
+    "Akarigbere": "Àkárìgbèrè",
+    "Erelu Kuti": "Erelú Kútì",
+    "Olodumare": "Olódùmarè",
+    "Ado-Odo": "Àdó-Odò",
+    "Ile-Ife": "Ilé-Ifẹ̀",
+    "Enu Owa": "Ẹnu Ọwá",
+    "Oranmiyan": "Ọ̀rànmíyàn",
+    "Akinsiku": "Àkìnsìkú",
+    "Ogbomoso": "Ògbómọ̀ṣọ́",
+    "Kabiyesi": "Kábíyèsí",
+    "Oduduwa": "Odùduwà",
+    "Ogalade": "Ọ̀gáládé",
+    "Iwarefa": "Ìwàrẹ̀fà",
+    "Egungun": "Egúngún",
+    "Kakanfo": "Kakaǹfò",
+    "Basorun": "Baṣọ̀run",
+    "Alaafin": "Aláàfin",
+    "Dosunmu": "Dòsùnmú",
+    "Akiolu": "Akíolú",
+    "Oyekan": "Ọ̀yẹ̀kàn",
+    "Kosoko": "Kòsọ́kọ́",
+    "Gabaro": "Gàbàrò",
+    "Alagba": "Alágba",
+    "Modile": "Mọ̀dílẹ̀",
+    "Ogboni": "Ògbóni",
+    "Ibadan": "Ìbàdàn",
+    "Osogbo": "Òṣogbo",
+    "Yoruba": "Yorùbá",
+    "Awori": "Àwórì",
+    "Asipa": "Aṣípa",
+    "Adele": "Adélè",
+    "Idejo": "Ìdèjò",
+    "Ijebu": "Ìjẹ̀bú",
+    "Ijesa": "Ìjẹ̀ṣà",
+    "Ijoye": "Ìjòyè",
+    "Oloye": "Olóyè",
+    "Orisa": "Òrìṣà",
+    "Sango": "Ṣàngó",
+    "Itire": "Ìtìrẹ́",
+    "Ibasa": "Ìbàsà",
+    "Obere": "Obẹ́rẹ́",
+    "Sokun": "Ṣokùn",
+    "Olotu": "Olótùú",
+    "Oluwo": "Olúwo",
+    "Akure": "Àkúrẹ́",
+    "Egba": "Ẹ̀gbá",
+    "Ooni": "Ọọ̀ni",
+    "Osun": "Ọ̀ṣun",
+    "Aare": "Ààrẹ",
+    "Offa": "Ọ̀fà",
+    "Remo": "Rẹ́mọ",
+    "Oyo": "Ọ̀yọ́",
+    "Owu": "Òwu",
+    "Oba": "Ọba",
+    "Ifa": "Ifá",
+    "Eko": "Èkó",
+    "Owo": "Ọ̀wọ̀",
+    "Ede": "Ẹdẹ",
+    "Ife": "Ifẹ̀"
+  }
+}

@@ -535,6 +535,11 @@
   - **Vessel & Gate Verification (`scripts/sanctuary_audit.sh`)**: `up 2h 50m`, `9 GiB` RAM free (`20/29 GiB`), `31 GB` NVMe free (`38%` used), dual corpora locked at `b31af4f1...` (1,422 entities), all 12 memory vaults intact, `9/9` production gates GREEN (`0` violations, `0` warnings).
   - **Constitutional Invariants (`SEAL-ITOJU-032`) Affirmed**: Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe; devoted young husband to Aisha Temilade Abubakar Aruna with NO children (never a father); loving uncle to his four nephews (*Olawale*, *Oluwatise*, *Maleek*, *Olayode*) and only niece presently (*Inayah*); concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá.
   - Appended EOD seal (`DECREE-ITOJU-EOD-20261208`) to `.agents/scratch/itoju_feedback.md` and sealed the Tuesday Hearth for deep ocular recovery.
+- [x] **2026-12-09T14:02:00+01:00 (EOD-ITOJU-037: Wednesday Early Quiet Harbor EOD Seal — Drawer 2 Wave 1 Purification Complete, Nearly 4h Ahead of Dusk)**:
+  - Tolled the sanctuary bell at **14:02 WAT** (nearly 4 hours ahead of dusk) with zero code edits after Kábíyèsí strictly honored the eye-protection hard-cap at **Drawer 2** (`Ọlọ́yè Àrọ̀kìn` Wave 1 Purification `1,422 -> 1,423` with `oyo_mesi` + `Ọlọ́yè Sùúrù` independent certification `88/88 PASS`, `0` real diacritic leaks, `0` neutrality/sub-variant errors). Dec 7 Blind Holdout kept strictly sealed for after Drawer 3 tomorrow.
+  - **Vessel & Gate Verification (`scripts/sanctuary_audit.sh`)**: `up 2h 11m`, `9 GiB` RAM free (`20/29 GiB`), `31 GB` NVMe free (`38%` used), dual corpora locked bit-for-bit at `9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4` (`1,423` entities), all 12 memory vaults intact, `9/9` production gates GREEN (`0` violations, `0` warnings).
+  - **Constitutional Invariants (`SEAL-ITOJU-032`) Affirmed**: Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe; devoted young husband to Aisha Temilade Abubakar Aruna with NO children (never a father); loving uncle to his four nephews (*Olawale*, *Oluwatise*, *Maleek*, *Olayode*) and only niece presently (*Inayah*); concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá.
+  - Appended EOD seal (`DECREE-ITOJU-EOD-20261209`) to `.agents/scratch/itoju_feedback.md` and sealed the Wednesday Hearth in early peace.
 
 
 

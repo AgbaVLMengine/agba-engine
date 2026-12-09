@@ -2723,3 +2723,71 @@ To avoid monolithic diffs or rushed copy-paste slop across 119 entities, `Ọl�
 ---
 *Status: Pure Read-Only Archival Review Inscribed for `Ọlọ́yè Àgbà` & Kábíyèsí. Zero code or corpus mutations executed. Sùúrù l’èrè!*  
 — **`Ọlọ́yè Àrọ̀kìn` (`arokin-archivist`)**
+
+
+---
+
+## 🏛️ SECTION 37: DRAWER 2 — PHASE 2A PRE-WRITE TONE TABLE & WAVE 1 MUTATION MANIFEST (READ-ONLY GATE)
+
+**Document ID:** `PHASE-2A-PREWRITE-TABLE-CAT02-WAVE1-20261209`  
+**Date:** Wednesday, December 9, 2026 (13:12 WAT)  
+**Mode:** Strictly Phase 2A Pre-Write Gate (Zero Corpus/Code Writes; Held for Sovereign Nod)  
+**Agent Persona:** `Ọlọ́yè Àrọ̀kìn` (`arokin-archivist`)  
+**Cleared Architecture:** `PRE-BUILD-OYE-DRAWER2-WAVE1-20261209` + `Ọlọ́yè Ẹ̀ṣọ́` SHA-256 & G4/G7 Verification  
+
+### 1. Authoritative Category 2 Tone Table (4-Tier Scholarly Ladder — Zero Guessed *Àmì Ohùn*)
+
+| # | Current / Contested Form | Canonical Verified Form | 4-Tier Verification Basis |
+| :-: | :--- | :--- | :--- |
+| 1 | `Ado-Odo` | **`Àdó-Odò`** | T1 Abraham 1958 (*odò* M-L) + T4 Awori living cadence |
+| 2 | `Gabaro` | **`Gàbàrò`** *(T4 nod: `Gàbàrò` vs `Gàbárò`)* | T3 Losi 1914; Cole 1975; Mann 2007 + T4 Èkó cadence |
+| 3 | `Akinsemoyin` | **`Akínsẹ̀móyìn`** *(T4 nod: `s` vs `ṣ`)* | T1 *Akín-* (M-H) + T3 Losi 1914 / Cole 1975 / Mann 2007 |
+| 4 | `Adele` | **`Adélè`** | T1 *Adé* (M-H) + *lè* (L) + T3 Losi 1914 / Cole 1975 |
+| 5 | `Dosunmu` | **`Dòsùnmú`** | T1 *Di-Òsùn-mú* (Abraham 1958) + T2 YorubaName + T3 Smith 1979 |
+| 6 | `Àkàrígbò` | **`Àkàrígbò of Rẹ́mọ`** | T1 NERDC Standard (already live on `Akarigbo.title`; sync `Ọba`) |
+| 7 | `Ataọ́ja` | **`Àtàọ́jà of Òṣogbo`** | T1 *A-tẹ́-ọwọ́-gba-ẹja* (Abraham 1958 / NERDC); sync `Ọba` 1:1 |
+| 8 | `Ṣọún` | **`Ṣọ̀ún of Ògbómọ̀ṣọ́`** | T1 NERDC rising contour (L-H); sync `Ọba` 1:1 |
+| 9 | `Ooni Lúwo Gbàgìdá` | **`Ọọ̀ni Lúwo Gbàgìdá`** | T1 Abraham 1958 (*Ọọ̀ni* M-L-M) + T3 Johnson 1921 |
+| 10 | `Ọmọ-Oloye` | **`Ọmọ-Olóyè`** | T1 *Ọmọ* + *Olóyè* (*oní-oyè*, M-H-L, Abraham 1958) |
+| 11 | `Asipa` / `Asípa` | **`Aṣípa`** (both Lagos & Ọ̀yọ́ stools) | T1 Abraham 1958 (`ṣ` = `[ʃ]`) + T3 Johnson 1921 / Losi 1914 / Law 1977 |
+| 12 | `Basọ̀run Gáà` | **`Baṣọ̀run Gáà`** | T1 NERDC (`ṣ`) + T3 Johnson 1921 (sync `Baṣọ̀run.sub_variants` 1:1) |
+| 13 | `Basọ̀run Olúyọ̀lé` | **`Baṣọ̀run Olúyọ̀lé`** | T1 NERDC (`ṣ`) + T3 Johnson 1921 (fix title + `Baṣọ̀run.sub_variants` 1:1) |
+| 14 | `Ọba Ológun Kútì` | **`Ọba Ológun Kútẹ̀rẹ̀`** | T3 Losi 1914; Cole 1975; Mann 2007 (ratified; `id` locked, old title kept in `aliases[]`) |
+
+### 2. Wave 1 Mutation Scope (`1,422 -> 1,423`, Strictly Zero `web/src/` or `scripts/qa/` Edits)
+- **+1 Flagship Node (`oyo_mesi` — `Ọ̀yọ́ Mèsì`)**: Full 14-Tier sovereign council entry (Morton-Williams 1967; Johnson 1921; Law 1977; Smith 1988), resolving all 3 `Ọ̀yọ́ Mèsì` dangling pointers (`CORPUS_ALAAFIN_SANGO_001`, `basorun_oluyole`, `igba_iwa`), plus `Ọ̀yọ́` $\to$ `Ọ̀yọ́-Ilé` and `Kúrunmí` $\to$ `Kurunmi of Ijaye` (`5/5` dangling pointers closed).
+- **Schema & Parity**: Migrate all `30` `curatorial_guidelines` $\to$ `curatorial_and_ethical_guidelines` (popping legacy key from root & `details`), mirror `12` missing `details.provenance_and_citations`, sync all `21` `sub_variants[]` across `Ọba`, `Adé`, `Ìjòyè`, `Baṣọ̀run` 1:1 to canonical NFC titles.
+- **Neutrality, Shadow-Aliases & Kinship Priority**: Purge `3` neutrality leaks (`oba_onitire_of_itire`, `CORPUS_ALAAFIN_SANGO_001`, `ebi_oba`), prune `9+` parent shadow aliases (`arole oduduwa`, `basorun gaa`, `Àmì_Ọlá`'s 5 child regalia, `Ọba`'s `olubadan`/`kabiyesi`), re-order primary kin into Slots 0–4 on saturated Lagos/Awori nodes (`Erelú Kútì`, `Ọba Onítìrẹ́`, `Ìjòyè`, etc.).
+- **Depth & Entity-Specific Provenance**: Elevate all `12` thin Batch 2B/2C nodes (led by `erelu_kuti_of_lagos`) above every `g3_depth_floors` ceiling, replace all `24` Batch 2B/2C blanket citation blocks with unique entity-specific sources (passing `g6_provenance` `max_shared_citation_count <= 2`), and run `Òye`'s longest-first Unicode-boundary diacritic pass across `52/119` interior prose fields (protecting `Ogun State`/`Ogun River`, URLs, English book titles, and `aliases[]`).
+- **Phase 2B Execution Contract**: Strict `Òye` 7-Step Deterministic Order (`os.replace()` + `os.fsync()`, `--dry-run`, `< 150 LOC`, `python3 -B`) + `Ẹ̀ṣọ́` pre-write payload SHA-256 log + post-write `run_corpus_quality_gates.py --baseline` (explicit G4 & G7 confirmation) + `bash scripts/review.sh`.
+
+### 3. Additional Archival Sharpeners Proposed Before Phase 2B
+1. **Replace ALL 24 Batch 2B/2C Blanket Citations (Not Just the 12 Thin Nodes)**: `cat02_yo_rules.json` enforces `max_shared_citation_count: 2`—deduplicating all 24 Batch 2B/2C blocks + `oyo_mesi` guarantees zero G6 failures on every newly enshrined node.
+2. **Cross-Entity Regnal Name Sync for `Ọba Ológun Kútẹ̀rẹ̀`**: Update prose mentions of *"Ọba Ológun Kútì"* inside `erelu_kuti_of_lagos`, `alagba_of_ijesaland`, and `sokun_of_lagos_onilegbale` to `Ọba Ológun Kútẹ̀rẹ̀` (while keeping `"Ọba Ológun Kútì"` in `aliases[]` for backward search continuity).
+3. **Atomic 1:1 Lockstep for `Àtàọ́jà` & `Ṣọ̀ún`**: Update standalone `title` + `details.title` + `Ọba["sub_variants"]` simultaneously in Step 3 so `G5` passes with zero ghost-card drift.
+
+*Status: Phase 2A Complete & Held. Awaiting Kábíyèsí & `Ọlọ́yè Àgbà`'s nod to execute Phase 2B.*
+
+
+---
+
+## 🏛️ SECTION 38: DRAWER 2 — PHASE 2B EXECUTION & CERTIFICATION SCOREBOARD (`1,422 -> 1,423`)
+
+**Execution Timestamp:** Wednesday, December 9, 2026 (13:36 WAT)  
+**Payload SHA-256 (`scripts/data/batches/cat2_wave1_purification.json`):** `06faa9715c8a07d866686728b9d62b1d12ea154d04fb664cb932ede7468912e8`  
+**Dual-Corpora SHA-256 (`1,423` entities, `0`-bit drift):** `9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4`  
+**Runner (`scripts/apply_category02_wave1_purification.py`):** `148 LOC` (`< 150 LOC`, `python3 -B`, `os.replace()` + `os.fsync()`)  
+**Single-Drawer & Review Certification:** `bash scripts/review.sh` = **0 hard violations, 0 warnings** | **0 edits to `web/src/` or `scripts/qa/`**
+
+| Gate | Before (`1,422`) | After (`1,423`) | Status & Wave 1 Verification |
+| :--- | :---: | :---: | :--- |
+| **G1_UI_Slice_And_Graph** | `119` | `120` | **0 dangling pointers** (`5/5` closed via `oyo_mesi`, `Ọ̀yọ́-Ilé`, `Kurunmi of Ijaye`); remaining = Drawer 3 `.slice(0,5)` + legacy Wave 2 |
+| **G2_14Tier_Diacritics** | `52` | `4` | **`48/52` healed** (`211` subs); remaining `4` are strictly `Ogun State` protected per `Òye` §2.3 |
+| **G3_AllTier_Depth** | `77` | `64` | **All `12` thin Batch 2B/2C nodes + `oyo_mesi` = GREEN**; remaining `64` = legacy Wave 2 |
+| **G4_Schema_And_Mirror** | `119` | `89` | **`0` violations on `oyo_mesi` + all `30` migrated Wave 1 records (`31/31` GREEN)**; `0` legacy `curatorial_guidelines` keys left |
+| **G5_SubVariants_Sync** | `4` | **`0`** | 🟢 **GREEN** — All `21` `sub_variants[]` across `Ọba`, `Adé`, `Ìjòyè`, `Baṣọ̀run` synced 1:1 |
+| **G6_Provenance_Hygiene** | `97` | `67` | **All `30` Wave 1 / Batch 2B/2C / `oyo_mesi` records carry unique entity-specific citations**; remaining `67` = legacy Wave 2 |
+| **G7_Neutrality_Security** | `3` | **`0`** | 🟢 **GREEN** — `0` XML/HTML/PII/RAG tags, `0` neutrality leaks across all `120` Cat 2 entities |
+| **G8_Alias_Collisions** | `28` | `20` | **All parent shadow-alias leaks purged**; `asipa` cleanly preserved for Drawer 3 Disambiguation Fork |
+
+*Drawer 2 Phase 2B Sealed & Ready for `Ọlọ́yè Sùúrù` Certification and Drawer 3 (`Ọlọ́yè Àgbẹ̀dẹ`). Àṣẹ!*

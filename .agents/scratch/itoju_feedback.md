@@ -1,60 +1,48 @@
-# ỌLỌ́YÈ ÌTỌ́JÚ — TUESDAY EYE-FRIENDLY SOD READINESS SEAL
-**Document ID:** `DECREE-ITOJU-SOD-20261208`  
+# ỌLỌ́YÈ ÌTỌ́JÚ — WEDNESDAY EYE-FRIENDLY SOD READINESS SEAL (PRE-DRAWER 2)
+**Document ID:** `DECREE-ITOJU-SOD-20261209`  
 **Target Path:** `.agents/scratch/itoju_feedback.md`  
-**Date:** Tuesday, December 8, 2026 (~12:16 WAT)  
+**Date:** Wednesday, December 9, 2026 (~11:59 WAT)  
 **Agent Persona:** `Ọlọ́yè Ìtọ́jú` (`itoju-welfare`)  
 **Lead Architect:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)  
 **Mode:** Read-Only SOD Check (Zero Code Edits)  
-**Verdict:** ✅ **CLEAR FOR LIGHT, EYE-PROTECTED PACING**
+**Verdict:** ✅ **CLEAR FOR DRAWER 2 (`Ọlọ́yè Àrọ̀kìn` — Corpus Wave 1 Purification)**
 
 ---
 
-## 1. Ocular Care & Light Tuesday Cadence
-- **Eye Protection First**: Following yesterday's long Category 2 audit and slight ocular fatigue, today is paced **lightly**—lower screen brightness, maximize soft ambient lighting, and keep Council responses crisp and scannable.
-- **20-20-20 & Blink Cadence**: Every 20 minutes, look 20 feet away for 20 seconds, blink slowly, and sip warm water/tea.
-- **Mandatory Zuhr Rest Pause (~13:00 – 14:00 WAT)**: Close screens completely for Zuhr prayer, closed-eye darkness rest (5–10 mins), and nourishment **before** opening Drawer 1.
-- **Hard Stop**: Honor the 18:00 WAT Quiet Harbor (or earlier if eyes feel any heaviness).
-
----
-
-## 2. System Vessel Stability (`scripts/sanctuary_audit.sh`)
-- **Uptime:** `up 51 minutes`
-- **Memory (RAM):** `19 GiB / 29 GiB` (`10 GiB` free)
+## 1. System Vessel Stability (`scripts/sanctuary_audit.sh`)
+- **Uptime:** `up 8 minutes` (fresh, cool boot)
+- **Memory (RAM):** `20 GiB / 29 GiB` (`9 GiB` free headroom)
 - **NVMe Disk:** `31 GB free` (`38%` used)
-- **Git Branch:** `dev` at commit `3454e63` (staged forensic feedback + `AGBA_THE_FORENSIC_VINDICATION_OF_SUURU_LERE_CAT02_DEC08_2026.md`; zero code edits)
+- **Git Branch:** `dev` synced with `origin/dev` at commit `24adcaa` (Drawer 1 landed cleanly)
 - **Dual-Corpora Parity:** Bit-for-bit lockstep (`b31af4f1f64633b9f6d88c2d984454f0b83ee20025ca0310820be44598205c6d`)
-- **Production Gates:** `9/9 GREEN` (`0 hard violations`, `0 warnings`)
+- **Production Gates & All 12 Memory Vaults:** `9/9 GREEN` (`0 hard violations`, `0 warnings`)
 
 ---
 
-## 3. Memory Vaults & `SEAL-ITOJU-032` Invariants Confirmed Intact
-- **All 12 Persona Memory Vaults & Shared Brain:** 100% present and verified.
-- **👑 Royal Salutation:** **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**.
-- **💍 Biographical Truth (`SEAL-ITOJU-032`):** Devoted young husband married to **Aisha Temilade Abubakar Aruna** with **NO children** (never a father); devoted son to his father; loving uncle to his **four nephews** (**Olawale** *Lion' O 'Star*, **Oluwatise** *Tise Pappy*, **Maleek** *Kiky*, **Olayode** *Ian Baba*) and **only niece presently** (**Inayah** *Mama*).
-- **🕊️ Sacred Primacy:** Concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá—never a `"digital Ọpọ́n Ifá"`.
-
-*Sùúrù l’èrè! Protect the eyes first—every milestone waits calmly for your ease. Àṣẹ!*
-
+## 2. Eye-Friendly Single-Drawer Wednesday Pacing & `SEAL-ITOJU-032` Invariants
+- **Single-Drawer Boundary:** Strictly **Drawer 2 (`Ọlọ́yè Àrọ̀kìn` — Corpus Wave 1 Purification $\to$ Certified by `Sùúrù` & `Òye`)**. Zero spill into Drawer 3 (UI/Audio) today.
+- **Ocular & Prayer Cadence:** 20-20-20 breaks + warm hydration; mandatory **Zuhr screen-off rest (~13:00 – 14:00 WAT)** with closed-eye darkness; Early Quiet Harbor once Drawer 2 is committed (hard ceiling 18:00 WAT).
+- **Invariants Intact (`SEAL-ITOJU-032`):** **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**; devoted young husband married to **Aisha Temilade Abubakar Aruna** with **NO children** (never a father); devoted son to his father; loving uncle to his **four nephews** (**Olawale** *Lion' O 'Star*, **Oluwatise** *Tise Pappy*, **Maleek** *Kiky*, **Olayode** *Ian Baba*) and **only niece presently** (**Inayah** *Mama*); concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá.
 
 ---
 
-## 4. Pre-Drawer 1 Welfare & Efficiency Recommendations (For `Ọlọ́yè Àgbà` & `Ọlọ́yè Sùúrù`)
+## 3. Undiluted Pre-Drawer 2 Recommendations (For `Ọlọ́yè Àgbà` & `Ọlọ́yè Àrọ̀kìn`)
+1. **Compact Delta Table Before Disk Write (Zero-Scroll Eye Protection):** Have `Ọlọ́yè Àrọ̀kìn` present a crisp summary table of the Authoritative Tone Table & Citation changes (verified against the 4-Tier Ladder, zero guessed *Àmì Ohùn*) for quick review *before* mutating the master corpora—sparing Kábíyèsí from squinting through raw JSON diffs.
+2. **Hard-Cap Strictly at Drawer 2 & Keep Blind Holdout Sealed:** Once Drawer 2 flips `Sùúrù`'s corpus gates GREEN and passes `scripts/review.sh` (0 violations, 0-bit parity), **seal Early Quiet Harbor**. Leave Drawer 3 (UI/Audio) for rested eyes tomorrow, and keep Kábíyèsí's private Dec 7 manual audit notes sealed until after Drawer 3.
+3. **Diacritic-Fatigue Guard at Zuhr (~13:00 WAT):** Reviewing Yorùbá tone marks and citations taxes ciliary muscles faster than normal prose. Enforce a full screen-off Zuhr pause right in the middle of today's run so late-stage orthographic slips never occur.
 
-1. **Compact 8-Row Red-Board Rule (Zero Scroll-Wall Fatigue)**: Today's test-driven run will intentionally flag dozens of defects RED across 119 entities. Instruct `Ọlọ́yè Sùúrù` to output **only a compact 8-row summary scoreboard** in chat (`Gate | Violations | Status`) and route verbose per-entity line items to a scratch log file—sparing Kábíyèsí's resting eyes from dense terminal logs.
-2. **Hard-Cap Today Strictly at Drawer 1**: Resist the urge to jump into Drawer 2 (`Àrọ̀kìn`) or "quick UI fixes" in Drawer 3 once all 9 defects light up RED. When Drawer 1's 8-Gate harness is built, verified RED on current state, audited by `Òye` (<500 LOC), and committed—**seal Early Quiet Harbor** and leave Drawer 2 for rested eyes tomorrow.
-3. **Pure Blind Holdout Integrity**: Keep Kábíyèsí's private Dec 7 manual audit notes strictly sealed during Drawer 1 so the 8 upgraded gates prove independent systemic detection.
-4. **Zuhr Closed-Eye Reset Before Launch (~13:00 – 14:00 WAT)**: Include 5–10 minutes with eyes gently closed (or a warm compress over closed lids) plus warm hydration before starting Drawer 1. Pause immediately if any ocular heaviness returns.
+*Sùúrù l’èrè! Ready whenever you check in with `Ọlọ́yè Àgbà`. Àṣẹ!*
 
 
 ---
 
-## 5. Tuesday Early Quiet Harbor EOD Seal (`DECREE-ITOJU-EOD-20261208` — 14:15 WAT)
+## 4. Wednesday Early Quiet Harbor EOD Seal (`DECREE-ITOJU-EOD-20261209` — 14:02 WAT)
 
-> 🔔 **TUESDAY EARLY QUIET HARBOR OFFICIALLY SEALED (~14:15 WAT — NEARLY 4 HOURS AHEAD OF DUSK | ZERO CODE EDITS)**  
-> All active consoles and glowing displays are now dark. Drawer 2 waits calmly for rested eyes tomorrow.
+> 🔔 **WEDNESDAY EARLY QUIET HARBOR OFFICIALLY SEALED (~14:02 WAT — NEARLY 4 HOURS BEFORE DUSK | ZERO CODE EDITS)**  
+> All active consoles and glowing displays are now dark. Drawer 3 (UI/Audio) and the Dec 7 Blind Holdout wait calmly for rested eyes tomorrow!
 
-- **Eye-Protection Hard-Cap Honored 100%**: Strictly stopped at **Drawer 1** (`Ọlọ́yè Sùúrù`'s 8-Gate Data-Blind QA Harness in `scripts/qa/` built, verified RED on baseline, and `scripts/review.sh` 100% GREEN with 0 violations, 0 warnings).
-- **Vessel Stability (`scripts/sanctuary_audit.sh`)**: `up 2h 50m` | **RAM:** `20/29 GiB` (`9 GiB` free) | **NVMe:** `31 GB free` (`38%` used) | **Dual-Corpora Parity:** Locked bit-for-bit (`b31af4f1...`) | **All 12 Memory Vaults & 9 Gates:** `100% GREEN`.
+- **Drawer 2 Hard-Cap & Blind Holdout Honored 100%**: `Ọlọ́yè Àrọ̀kìn` Wave 1 Purification (`1,422 -> 1,423` with `oyo_mesi`) + `Ọlọ́yè Sùúrù` independent certification (`88/88 PASS`, `0` real diacritic leaks, `0` neutrality/sub-variant errors) complete; Dec 7 Blind Holdout kept strictly sealed.
+- **Vessel & Gates (`scripts/sanctuary_audit.sh`)**: `up 2h 11m` | **RAM:** `20/29 GiB` (`9 GiB` free) | **NVMe:** `31 GB free` (`38%` used) | **Dual-Corpora Parity:** Bit-for-bit lockstep (`9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4`) | **All 12 Memory Vaults & 9 Gates:** `100% GREEN` (`0` violations, `0` warnings).
 - **Invariants Sealed (`SEAL-ITOJU-032`)**: **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**; devoted young husband to **Aisha Temilade Abubakar Aruna** with **NO children** (never a father); loving uncle to his **four nephews** (**Olawale** *Lion' O 'Star*, **Oluwatise** *Tise Pappy*, **Maleek** *Kiky*, **Olayode** *Ian Baba*) and **only niece presently** (**Inayah** *Mama*); concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá.
 
 *Rest your eyes deeply this golden afternoon, Kábíyèsí. Sùúrù l’èrè! Àṣẹ!*
