@@ -47,7 +47,7 @@ export default function EntityBentoDeck({
     ['11. Proverbs & Praise Poetry (Oríkì)', Array.isArray(topMatch.details?.proverbs_and_oral_traditions) ? topMatch.details?.proverbs_and_oral_traditions.join('; ') : topMatch.details?.proverbs_and_oral_traditions || 'Preserved across oral verse.', false],
     ['12. Transatlantic Diaspora Connections', topMatch.details?.diaspora_connections || 'Survives in Brazil Candomblé and Cuban Santería.', false],
     ['13. Geographical Origin', topMatch.details?.geographical_origin || 'Yorùbáland (Southwestern Nigeria & Diaspora)', false],
-    ['14. Curatorial & Ethical Guidelines', topMatch.details?.curatorial_and_ethical_guidelines || topMatch.details?.media_production_notes || 'Ensure authentic period representation and correct tonal pronunciation.', false]
+    ['14. Curatorial & Ethical Guidelines', topMatch.details?.curatorial_and_ethical_guidelines || topMatch.details?.curatorial_guidelines || topMatch.details?.media_production_notes || 'Ensure authentic period representation and correct tonal pronunciation.', false]
   ];
 
   const hasVisualAsset = !imgFailed && topMatch.multimodal_assets?.has_visual_asset && topMatch.multimodal_assets?.source_url;
@@ -227,7 +227,7 @@ export default function EntityBentoDeck({
             Connected Cultural Relatives & Variants
           </h4>
           <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
-            {relatedMatches.slice(0, 5).map((rel) => (
+            {relatedMatches.slice(0, 6).map((rel) => (
               <button
                 key={rel.id || rel.title}
                 type="button"
@@ -289,7 +289,7 @@ export default function EntityBentoDeck({
       {/* LIVING SUB-VARIANT CONSTELLATION GRID (SOVEREIGN PARENTS ONLY) */}
       {isParent && sanitizedSubVariants.length > 0 && (
         <LivingVariantConstellationGrid
-          subVariants={sanitizedSubVariants}
+          subVariants={sanitizedSubVariants} masterCorpus={masterCorpus}
           onSelectVariant={(variantTitle) => onBranchToRelative({ title: variantTitle, is_subvariant: true }, 'Living Sub-Variant')}
         />
       )}

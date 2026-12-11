@@ -14,18 +14,12 @@ export default function AkosileProvenanceDrawer({ isOpen, onClose, entity }) {
 
   const title = entity.title || entity.id || 'Canonical Entity';
   const category = entity.category || entity.details?.category || 'Yorùbá Classical';
-  const provenanceText =
+  const rawProvenance =
     entity.details?.provenance_and_citations ||
     entity.provenance_and_citations ||
-    entity.details?.academic_citations;
-
-  const defaultScholarlyCitations = [
-    { author: 'Rev. Samuel Johnson', year: '1921', work: 'The History of the Yorubas: From the Earliest Times to the Beginning of the British Protectorate' },
-    { author: 'Prof. Wándé Abímbọ́lá', year: '1975/1976', work: 'Sixteen Great Poems of Ifá / Ifá Divination Poetry' },
-    { author: 'Prof. Rowland Abiodun', year: '2014', work: 'Yoruba Art and Language: Seeking the African in African Art' },
-    { author: 'Prof. Babatunde Lawal', year: '1996', work: 'The Gẹ̀lẹ̀dẹ́ Spectacle: Art, Gender, and Social Harmony in an African Culture' },
-    { author: 'Pierre Fatumbi Verger', year: '1995', work: 'Ewé: The Use of Plants in Yoruba Society' }
-  ];
+    entity.details?.academic_citations ||
+    '';
+  const provenanceText = typeof rawProvenance === 'string' ? rawProvenance.trim() : '';
 
   const accessionNumber = entity.multimodal_assets?.accession_number;
   const custodialVault = entity.multimodal_assets?.current_custodial_repository;
@@ -79,13 +73,11 @@ export default function AkosileProvenanceDrawer({ isOpen, onClose, entity }) {
               {provenanceText}
             </p>
           ) : (
-            <ul style={{ paddingLeft: '18px', margin: 0, fontSize: '0.82rem', color: '#cbd5e1', lineHeight: 1.55 }}>
-              {defaultScholarlyCitations.map((c, i) => (
-                <li key={i} style={{ marginBottom: '6px' }}>
-                  <strong style={{ color: '#fbbf24' }}>{c.author}</strong> ({c.year}). <em>{c.work}</em>.
-                </li>
-              ))}
-            </ul>
+            <p style={{ fontSize: '0.84rem', color: '#cbd5e1', lineHeight: 1.6, margin: 0 }}>
+              Dedicated scholarly citations for <strong style={{ color: '#fbbf24' }}>{title}</strong> within{' '}
+              <em>{category}</em> are actively undergoing archival verification under the Sovereign Corpus Audit.
+              Only verified, entity-specific oral and historical sources are inscribed here.
+            </p>
           )}
         </div>
 

@@ -58,9 +58,12 @@ export function hydrateEntityForBento(m, score = 0.992) {
     m.multimodal_assets?.source_url ||
     null;
 
+  const resolvedAudioLinks = m.audio_links || m.audio_refs || m.details?.audio_links || m.details?.audio_refs || [];
+
   if (m.details && m.multimodal_assets) {
     return {
       ...m,
+      audio_links: resolvedAudioLinks,
       multimodal_assets: {
         ...m.multimodal_assets,
         has_visual_asset: !!(hasVisual && resolvedSourceUrl),
@@ -78,6 +81,7 @@ export function hydrateEntityForBento(m, score = 0.992) {
     title: m.title,
     category: m.category || 'Cultural Heritage',
     fusion_score: score,
+    audio_links: resolvedAudioLinks,
     multimodal_assets: {
       has_visual_asset: !!(hasVisual && resolvedSourceUrl),
       source_url: resolvedSourceUrl,

@@ -1,0 +1,2002 @@
+{
+  "schema_version": "1.0",
+  "rule_pack_id": "CAT02_YO_QUALITY_GATES_V1",
+  "culture_iso": "yo",
+  "category": "Monarchy, Royal Regalia & Governance",
+  "corpus_sha256": "9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4",
+  "corpus_total": 1423,
+  "category_total": 120,
+  "ui_contract": {
+    "rendered_relatives_cap": 6,
+    "extracted_detail_keys": [
+      "academic_citations",
+      "aliases",
+      "category",
+      "culture",
+      "curatorial_and_ethical_guidelines",
+      "curatorial_guidelines",
+      "description",
+      "diaspora_connections",
+      "etymology_and_philosophy",
+      "geographical_origin",
+      "historical_timeline",
+      "id",
+      "material_and_craftsmanship",
+      "media_production_notes",
+      "onomastic_card",
+      "provenance_and_citations",
+      "proverbs_and_oral_traditions",
+      "social_and_ritual_context",
+      "sovereign_parent",
+      "sovereign_parent_status",
+      "title"
+    ]
+  },
+  "summary": {
+    "G1_UI_Slice_And_Graph": 61,
+    "G2_14Tier_Diacritics": 4,
+    "G3_AllTier_Depth": 64,
+    "G4_Schema_And_Mirror": 89,
+    "G5_SubVariants_Sync": 0,
+    "G6_Provenance_Hygiene": 67,
+    "G7_Neutrality_Security": 0,
+    "G8_Alias_Collisions": 20
+  },
+  "details": {
+    "G1_UI_Slice_And_Graph": [
+      {
+        "id": "Àmì_Ọlá",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ọ̀pá Ọ̀rànmíyàn",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Bàtà Ìlèkè",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ìlèkè Ọ̀pẹ̀tẹ̀",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Èjìgbà Ìlèkè",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Otún Ọba",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Basọ̀run Gáà",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Àfin Ọọ̀ni",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Àfin Aláàfin",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Kọ̀ba",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ẹlẹ́ṣị̀n",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Iyùn Aláró",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Àkúko Ọ̀rànmíyàn",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ọjà Ọba",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ọmọ-Owa",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ọmọ-Ọba",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "oba_onitire_of_itire",
+        "issues": [
+          "UI_CLIPPED(7>6):['Kábíyèsí']"
+        ]
+      },
+      {
+        "id": "Ọbálúfọ̀n",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ooni Lúwo Gbàgìdá",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Bíi-Ọba-Tí-Ń-Jẹ",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ajẹ́lẹ̀",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ààrẹ-Àgò",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ọ̀tún-Ààrẹ-Àgò",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ìgbìmọ̀ Ìjòyè",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ìfàṣẹṣí",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Aláàfin Àtìbà",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Orangun",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Owa Obokun",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Adé Òrìṣà",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ìtẹ́-Ọba",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Agbájọ-Ìlú",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Àkóso-Ìlú",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ọ̀tún",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Oṣì",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ìyá-Ọba",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ọmọ-Oloye",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Akọ̀we-Ọba",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Aya-Ọba",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ilé-Ọlọ́jà",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Bààfin",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Agbájó-Ewe",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Bẹ̀mbẹ́-Adé",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ibi-Ọ̀ṣọ́",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Àro-Ọwọ́",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ìbọ̀-Ẹ̀sẹ̀",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Igbá-Kejì",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Èjì-Ọ̀rọ̀",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "Ọ̀gbọ́n-Igbá",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "ida_oba",
+        "issues": [
+          "UNDERFLOW(4<6)"
+        ]
+      },
+      {
+        "id": "basorun_oluyole",
+        "issues": [
+          "UI_CLIPPED(7>6):['Balogun Ibikunle']"
+        ]
+      },
+      {
+        "id": "ade_okin",
+        "issues": [
+          "UNDERFLOW(5<6)"
+        ]
+      },
+      {
+        "id": "ooni_of_ife",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "alaafin_of_oyo",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "awujale_of_ijebu",
+        "issues": [
+          "UNDERFLOW(0<6)"
+        ]
+      },
+      {
+        "id": "oba_of_lagos_eleko",
+        "issues": [
+          "UI_CLIPPED(9>6):['ogalade_chiefs', 'modile_chiefs', 'Ọba']"
+        ]
+      },
+      {
+        "id": "idejo_white_cap_chiefs",
+        "issues": [
+          "UI_CLIPPED(7>6):['asipa_of_lagos']"
+        ]
+      },
+      {
+        "id": "akarigbere_chiefs",
+        "issues": [
+          "UI_CLIPPED(7>6):['Ìjòyè']"
+        ]
+      },
+      {
+        "id": "ogalade_chiefs",
+        "issues": [
+          "UI_CLIPPED(7>6):['Ìjòyè']"
+        ]
+      },
+      {
+        "id": "modile_chiefs",
+        "issues": [
+          "UI_CLIPPED(7>6):['Ìjòyè']"
+        ]
+      },
+      {
+        "id": "erelu_kuti_of_lagos",
+        "issues": [
+          "UI_CLIPPED(8>6):['iga_idunganran', 'idejo_white_cap_chiefs']"
+        ]
+      },
+      {
+        "id": "iga_idunganran",
+        "issues": [
+          "UI_CLIPPED(7>6):['modile_chiefs']"
+        ]
+      }
+    ],
+    "G2_14Tier_Diacritics": [
+      {
+        "id": "Akarigbo",
+        "traps": [
+          "Ogun"
+        ],
+        "meta": []
+      },
+      {
+        "id": "alake_of_egbaland",
+        "traps": [
+          "Ogun"
+        ],
+        "meta": []
+      },
+      {
+        "id": "olowu_of_owu",
+        "traps": [
+          "Ogun"
+        ],
+        "meta": []
+      },
+      {
+        "id": "olofin_ogunfunminire",
+        "traps": [
+          "Ogun"
+        ],
+        "meta": []
+      }
+    ],
+    "G3_AllTier_Depth": [
+      {
+        "id": "Ìrukẹ̀rẹ̀",
+        "weak": [
+          "historical_timeline:392<500"
+        ]
+      },
+      {
+        "id": "Ìlèkè Ọ̀pẹ̀tẹ̀",
+        "weak": [
+          "description:109<120"
+        ]
+      },
+      {
+        "id": "Èjìgbà Ìlèkè",
+        "weak": [
+          "proverbs:1<3"
+        ]
+      },
+      {
+        "id": "Otún Ọba",
+        "weak": [
+          "description:92<120"
+        ]
+      },
+      {
+        "id": "Odùduwà",
+        "weak": [
+          "etymology_and_philosophy:591<600"
+        ]
+      },
+      {
+        "id": "Ọ̀rànmíyàn",
+        "weak": [
+          "etymology_and_philosophy:540<600"
+        ]
+      },
+      {
+        "id": "Aláàfin Ọ̀rànmíyàn",
+        "weak": [
+          "etymology_and_philosophy:542<600"
+        ]
+      },
+      {
+        "id": "Ọọ̀ni Odùduwà",
+        "weak": [
+          "etymology_and_philosophy:584<600"
+        ]
+      },
+      {
+        "id": "Basọ̀run Gáà",
+        "weak": [
+          "description:118<120"
+        ]
+      },
+      {
+        "id": "Àfin Ọọ̀ni",
+        "weak": [
+          "etymology_and_philosophy:494<600"
+        ]
+      },
+      {
+        "id": "Kọ̀ba",
+        "weak": [
+          "description:89<120"
+        ]
+      },
+      {
+        "id": "Ẹlẹ́ṣị̀n",
+        "weak": [
+          "description:90<120",
+          "etymology_and_philosophy:591<600"
+        ]
+      },
+      {
+        "id": "Iyùn Aláró",
+        "weak": [
+          "description:83<120",
+          "etymology_and_philosophy:477<600"
+        ]
+      },
+      {
+        "id": "Àkúko Ọ̀rànmíyàn",
+        "weak": [
+          "description:91<120",
+          "etymology_and_philosophy:447<600",
+          "historical_timeline:403<500",
+          "proverbs:2<3"
+        ]
+      },
+      {
+        "id": "Ọjà Ọba",
+        "weak": [
+          "description:107<120"
+        ]
+      },
+      {
+        "id": "Ìjòyè",
+        "weak": [
+          "description:99<120"
+        ]
+      },
+      {
+        "id": "Ọmọ-Owa",
+        "weak": [
+          "description:91<120"
+        ]
+      },
+      {
+        "id": "Ọmọ-Ọba",
+        "weak": [
+          "description:71<120",
+          "etymology_and_philosophy:430<600"
+        ]
+      },
+      {
+        "id": "Ọbálúfọ̀n",
+        "weak": [
+          "description:111<120"
+        ]
+      },
+      {
+        "id": "Ooni Lúwo Gbàgìdá",
+        "weak": [
+          "description:110<120"
+        ]
+      },
+      {
+        "id": "Bíi-Ọba-Tí-Ń-Jẹ",
+        "weak": [
+          "description:91<120"
+        ]
+      },
+      {
+        "id": "Ajẹ́lẹ̀",
+        "weak": [
+          "description:89<120"
+        ]
+      },
+      {
+        "id": "Ààrẹ-Àgò",
+        "weak": [
+          "description:80<120"
+        ]
+      },
+      {
+        "id": "Ọ̀tún-Ààrẹ-Àgò",
+        "weak": [
+          "description:67<120"
+        ]
+      },
+      {
+        "id": "Ìgbìmọ̀ Ìjòyè",
+        "weak": [
+          "description:108<120"
+        ]
+      },
+      {
+        "id": "Ìfàṣẹṣí",
+        "weak": [
+          "description:93<120"
+        ]
+      },
+      {
+        "id": "Orangun",
+        "weak": [
+          "description:106<120"
+        ]
+      },
+      {
+        "id": "Owa Obokun",
+        "weak": [
+          "description:58<120"
+        ]
+      },
+      {
+        "id": "Akarigbo",
+        "weak": [
+          "material_and_craftsmanship:201<250"
+        ]
+      },
+      {
+        "id": "Olofa",
+        "weak": [
+          "material_and_craftsmanship:181<250"
+        ]
+      },
+      {
+        "id": "Alara",
+        "weak": [
+          "material_and_craftsmanship:156<250"
+        ]
+      },
+      {
+        "id": "Olojudo",
+        "weak": [
+          "etymology_and_philosophy:585<600"
+        ]
+      },
+      {
+        "id": "Owa Ale",
+        "weak": [
+          "etymology_and_philosophy:564<600"
+        ]
+      },
+      {
+        "id": "Aresa",
+        "weak": [
+          "etymology_and_philosophy:551<600",
+          "material_and_craftsmanship:145<250"
+        ]
+      },
+      {
+        "id": "Adé Òrìṣà",
+        "weak": [
+          "description:70<120",
+          "etymology_and_philosophy:315<600",
+          "material_and_craftsmanship:230<250"
+        ]
+      },
+      {
+        "id": "Ìtẹ́-Ọba",
+        "weak": [
+          "description:73<120"
+        ]
+      },
+      {
+        "id": "Agbájọ-Ìlú",
+        "weak": [
+          "description:90<120"
+        ]
+      },
+      {
+        "id": "Àkóso-Ìlú",
+        "weak": [
+          "description:100<120"
+        ]
+      },
+      {
+        "id": "Ọ̀tún",
+        "weak": [
+          "description:104<120"
+        ]
+      },
+      {
+        "id": "Oṣì",
+        "weak": [
+          "description:102<120"
+        ]
+      },
+      {
+        "id": "Ìyá-Ọba",
+        "weak": [
+          "description:116<120"
+        ]
+      },
+      {
+        "id": "Ọmọ-Oloye",
+        "weak": [
+          "description:114<120"
+        ]
+      },
+      {
+        "id": "Akọ̀we-Ọba",
+        "weak": [
+          "description:116<120"
+        ]
+      },
+      {
+        "id": "Ilé-Ọlọ́jà",
+        "weak": [
+          "description:113<120",
+          "etymology_and_philosophy:212<600",
+          "historical_timeline:297<500",
+          "material_and_craftsmanship:136<250",
+          "proverbs:2<3"
+        ]
+      },
+      {
+        "id": "Bààfin",
+        "weak": [
+          "description:115<120",
+          "etymology_and_philosophy:222<600",
+          "historical_timeline:267<500",
+          "material_and_craftsmanship:132<250",
+          "proverbs:2<3"
+        ]
+      },
+      {
+        "id": "Agbájó-Ewe",
+        "weak": [
+          "description:105<120"
+        ]
+      },
+      {
+        "id": "Ibi-Ọ̀ṣọ́",
+        "weak": [
+          "description:114<120"
+        ]
+      },
+      {
+        "id": "Àro-Ọwọ́",
+        "weak": [
+          "description:104<120"
+        ]
+      },
+      {
+        "id": "Ìbọ̀-Ẹ̀sẹ̀",
+        "weak": [
+          "description:105<120"
+        ]
+      },
+      {
+        "id": "Olori-Oluwa",
+        "weak": [
+          "etymology_and_philosophy:546<600",
+          "historical_timeline:207<500",
+          "material_and_craftsmanship:140<250"
+        ]
+      },
+      {
+        "id": "Igbá-Kejì",
+        "weak": [
+          "description:114<120",
+          "etymology_and_philosophy:223<600",
+          "historical_timeline:252<500",
+          "material_and_craftsmanship:161<250",
+          "proverbs:2<3"
+        ]
+      },
+      {
+        "id": "Èjì-Ọ̀rọ̀",
+        "weak": [
+          "description:108<120"
+        ]
+      },
+      {
+        "id": "Osi-Ike",
+        "weak": [
+          "etymology_and_philosophy:588<600"
+        ]
+      },
+      {
+        "id": "Iku-Ogun",
+        "weak": [
+          "etymology_and_philosophy:565<600"
+        ]
+      },
+      {
+        "id": "Baṣọ̀run",
+        "weak": [
+          "description:92<120",
+          "social_and_ritual_context:139<250"
+        ]
+      },
+      {
+        "id": "CORPUS_ALAAFIN_SANGO_001",
+        "weak": [
+          "etymology_and_philosophy:129<600",
+          "social_and_ritual_context:107<250",
+          "material_and_craftsmanship:113<250",
+          "diaspora_connections:73<200",
+          "proverbs:1<3"
+        ]
+      },
+      {
+        "id": "ida_oba",
+        "weak": [
+          "etymology_and_philosophy:174<600",
+          "historical_timeline:149<500",
+          "social_and_ritual_context:154<250",
+          "material_and_craftsmanship:126<250",
+          "diaspora_connections:94<200",
+          "proverbs:1<3"
+        ]
+      },
+      {
+        "id": "ebi_oba",
+        "weak": [
+          "etymology_and_philosophy:127<600",
+          "social_and_ritual_context:102<250",
+          "material_and_craftsmanship:86<250",
+          "diaspora_connections:74<200",
+          "proverbs:1<3"
+        ]
+      },
+      {
+        "id": "basorun_oluyole",
+        "weak": [
+          "etymology_and_philosophy:231<600",
+          "social_and_ritual_context:159<250",
+          "material_and_craftsmanship:211<250",
+          "diaspora_connections:170<200",
+          "proverbs:2<3"
+        ]
+      },
+      {
+        "id": "igba_iwa",
+        "weak": [
+          "etymology_and_philosophy:230<600",
+          "historical_timeline:393<500",
+          "social_and_ritual_context:122<250",
+          "material_and_craftsmanship:198<250",
+          "diaspora_connections:187<200",
+          "proverbs:2<3"
+        ]
+      },
+      {
+        "id": "ade_okin",
+        "weak": [
+          "etymology_and_philosophy:207<600",
+          "historical_timeline:338<500",
+          "social_and_ritual_context:209<250",
+          "diaspora_connections:159<200",
+          "proverbs:2<3"
+        ]
+      },
+      {
+        "id": "ooni_of_ife",
+        "weak": [
+          "etymology_and_philosophy:418<600",
+          "social_and_ritual_context:212<250",
+          "diaspora_connections:0<200"
+        ]
+      },
+      {
+        "id": "alaafin_of_oyo",
+        "weak": [
+          "etymology_and_philosophy:386<600",
+          "social_and_ritual_context:162<250",
+          "material_and_craftsmanship:246<250",
+          "diaspora_connections:0<200"
+        ]
+      },
+      {
+        "id": "awujale_of_ijebu",
+        "weak": [
+          "etymology_and_philosophy:308<600",
+          "social_and_ritual_context:161<250",
+          "material_and_craftsmanship:190<250",
+          "diaspora_connections:0<200"
+        ]
+      }
+    ],
+    "G4_Schema_And_Mirror": [
+      {
+        "id": "Àmì_Ọlá",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ọba",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Kábíyèsí",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Adé",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Adé Ààrẹ",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ìrukẹ̀rẹ̀",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ọ̀pá Ọ̀rànmíyàn",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Èwù Ìlèkè",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Bàtà Ìlèkè",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ìlèkè Ọ̀pẹ̀tẹ̀",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Èjìgbà Ìlèkè",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Otún Ọba",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Odùduwà",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ọ̀rànmíyàn",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Aláàfin Ọ̀rànmíyàn",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ọọ̀ni Odùduwà",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Basọ̀run Gáà",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Àfin Ọọ̀ni",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Àfin Aláàfin",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Kọ̀ba",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ẹlẹ́ṣị̀n",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Asípa",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Iyùn Aláró",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Oloyye",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Iwarefa",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Àkúko Ọ̀rànmíyàn",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ọjà Ọba",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ìjòyè",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ọmọ-Owa",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ọmọ-Ọba",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Aremo",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ọbálúfọ̀n",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ooni Lúwo Gbàgìdá",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Bíi-Ọba-Tí-Ń-Jẹ",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ologbo",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ajẹ́lẹ̀",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ààrẹ-Àgò",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ọ̀tún-Ààrẹ-Àgò",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ìgbìmọ̀ Ìjòyè",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ìfàṣẹṣí",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Aláàfin Àtìbà",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Olubadan",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Aseyin",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Olowo",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Deji",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ataoja",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Orangun",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Soun",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Timi",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Owa Obokun",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Akarigbo",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Olofa",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Olugbo",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Elemure",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ajero",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Alara",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Olojudo",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Owa Ale",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Olugbon",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Aresa",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Adé Òrìṣà",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ìtẹ́-Ọba",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Agbájọ-Ìlú",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Àkóso-Ìlú",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ọ̀tún",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Oṣì",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ìyá-Ọba",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ọmọ-Oloye",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Akọ̀we-Ọba",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Aya-Ọba",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ilé-Ọlọ́jà",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Bààfin",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Agbájó-Ewe",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Bẹ̀mbẹ́-Adé",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ibi-Ọ̀ṣọ́",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Àro-Ọwọ́",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Ìbọ̀-Ẹ̀sẹ̀",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Olori-Oluwa",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Igbá-Kejì",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Èjì-Ọ̀rọ̀",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Abobaku",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Osi-Ike",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Iku-Ogun",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "Ọ̀gbọ́n-Igbá",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "Baṣọ̀run",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "CORPUS_ALAAFIN_SANGO_001",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines",
+          "MISSING_UI_KEY:provenance_and_citations"
+        ]
+      },
+      {
+        "id": "ooni_of_ife",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "alaafin_of_oyo",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      },
+      {
+        "id": "awujale_of_ijebu",
+        "issues": [
+          "MISSING_UI_KEY:curatorial_and_ethical_guidelines"
+        ]
+      }
+    ],
+    "G5_SubVariants_Sync": [],
+    "G6_Provenance_Hygiene": [
+      {
+        "id": "Èjìgbà Ìlèkè",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Otún Ọba",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Odùduwà",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Ọ̀rànmíyàn",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Aláàfin Ọ̀rànmíyàn",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Ọọ̀ni Odùduwà",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Basọ̀run Gáà",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Kọ̀ba",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ẹlẹ́ṣị̀n",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Iyùn Aláró",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Oloyye",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Iwarefa",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Àkúko Ọ̀rànmíyàn",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ọjà Ọba",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ìjòyè",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ọmọ-Owa",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ọmọ-Ọba",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Aremo",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Ọbálúfọ̀n",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ooni Lúwo Gbàgìdá",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Bíi-Ọba-Tí-Ń-Jẹ",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ologbo",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Ajẹ́lẹ̀",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ààrẹ-Àgò",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ọ̀tún-Ààrẹ-Àgò",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ìgbìmọ̀ Ìjòyè",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ìfàṣẹṣí",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Aláàfin Àtìbà",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Olubadan",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Aseyin",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Olowo",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Deji",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Ataoja",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Soun",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Timi",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Akarigbo",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Olofa",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Olugbo",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Elemure",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Ajero",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Alara",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Olojudo",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Owa Ale",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Olugbon",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Aresa",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Ìtẹ́-Ọba",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Agbájọ-Ìlú",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Àkóso-Ìlú",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ọ̀tún",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Oṣì",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ìyá-Ọba",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ọmọ-Oloye",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Akọ̀we-Ọba",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Aya-Ọba",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Agbájó-Ewe",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Bẹ̀mbẹ́-Adé",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ibi-Ọ̀ṣọ́",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Àro-Ọwọ́",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Ìbọ̀-Ẹ̀sẹ̀",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Olori-Oluwa",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Èjì-Ọ̀rọ̀",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Abobaku",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Osi-Ike",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Iku-Ogun",
+        "issue": "BLANKET_CITATION(shared=29)"
+      },
+      {
+        "id": "Ọ̀gbọ́n-Igbá",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "Baṣọ̀run",
+        "issue": "EMPTY_PROVENANCE"
+      },
+      {
+        "id": "CORPUS_ALAAFIN_SANGO_001",
+        "issue": "EMPTY_PROVENANCE"
+      }
+    ],
+    "G7_Neutrality_Security": [],
+    "G8_Alias_Collisions": [
+      {
+        "alias": "ashipa",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Asípa",
+          "asipa_of_lagos"
+        ]
+      },
+      {
+        "alias": "asipa",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Asípa",
+          "asipa_of_lagos"
+        ]
+      },
+      {
+        "alias": "currency",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Abo-Ọwọ́",
+          "Owo Museum of Antiquities",
+          "Owó-Babà",
+          "Owó-Ẹ̀yọ̀",
+          "Àro-Ọwọ́",
+          "Ìlẹ̀kẹ̀-Ọwọ́",
+          "Ọ̀pọ̀lọpọ̀ Ọwọ́ Ní Ń Sọ Ẹ̀rù D'áfefe",
+          "Ọ̀wọ̀"
+        ]
+      },
+      {
+        "alias": "deity",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Abe-Òrìṣà",
+          "Adé Òrìṣà",
+          "Igbo Òrìṣà",
+          "Ilé-Orìṣà",
+          "Oriki-Orisa"
+        ]
+      },
+      {
+        "alias": "divinity",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Abe-Òrìṣà",
+          "Adé Òrìṣà",
+          "Igbo Òrìṣà",
+          "Ilé-Orìṣà",
+          "Oriki-Orisa",
+          "Òrìṣà"
+        ]
+      },
+      {
+        "alias": "dwelling",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Arowo-Ilé",
+          "Ilé",
+          "Ilé La Tí Ń Kọ́ Ìwà Ède",
+          "Ilé Òòṣà",
+          "Ilé Ẹlẹ́ńkẹ́",
+          "Ilé-Akodi",
+          "Ilé-Awo",
+          "Ilé-Ifẹ̀",
+          "Ilé-Orìṣà",
+          "Ilé-Póló",
+          "Ilé-Tuntun",
+          "Ilé-Ìṣọ́-Ọba",
+          "Ilé-Ọlọ́jà",
+          "Kọ̀tọ̀-Ilẹ̀",
+          "Olókùn-Ìlẹ̀",
+          "Ààbò-Ilé",
+          "Ìyá-Ìlé",
+          "Ọkọ́-Ilẹ̀",
+          "Ọ̀yọ́-Ilé",
+          "Ọ̀ṣọ́-Ilé"
+        ]
+      },
+      {
+        "alias": "fly whisk",
+        "type": "PARENT_SHADOW_ALIAS",
+        "entities": [
+          "Ìrukẹ̀rẹ̀",
+          "Ìrukẹ̀rẹ̀ Òrìṣà"
+        ]
+      },
+      {
+        "alias": "footwear",
+        "type": "PARENT_SHADOW_ALIAS",
+        "entities": [
+          "Bàtà Mi Àdùkẹ́",
+          "Bàtà Ìlèkè",
+          "Bàtá",
+          "Bàtá Kókó",
+          "Bàtá Lápá",
+          "Omele Abo Bàtá",
+          "Omele Ako Bàtá"
+        ]
+      },
+      {
+        "alias": "garment",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Aṣọ",
+          "Èwù Àwọ̀tẹ́lẹ̀",
+          "Èwù Ìlèkè",
+          "Ẹ̀wù Àfẹ́",
+          "Ẹ̀wù Àkọ́tó"
+        ]
+      },
+      {
+        "alias": "horsetail whisk",
+        "type": "PARENT_SHADOW_ALIAS",
+        "entities": [
+          "Ìrukẹ̀rẹ̀",
+          "Ìrukẹ̀rẹ̀ Òrìṣà"
+        ]
+      },
+      {
+        "alias": "house",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Arowo-Ilé",
+          "Ilé",
+          "Ilé La Tí Ń Kọ́ Ìwà Ède",
+          "Ilé Òòṣà",
+          "Ilé Ẹlẹ́ńkẹ́",
+          "Ilé-Akodi",
+          "Ilé-Awo",
+          "Ilé-Ifẹ̀",
+          "Ilé-Orìṣà",
+          "Ilé-Póló",
+          "Ilé-Tuntun",
+          "Ilé-Ìṣọ́-Ọba",
+          "Ilé-Ọlọ́jà",
+          "Kọ̀tọ̀-Ilẹ̀",
+          "Olókùn-Ìlẹ̀",
+          "Ààbò-Ilé",
+          "Ìyá-Ìlé",
+          "Ọkọ́-Ilẹ̀",
+          "Ọ̀yọ́-Ilé",
+          "Ọ̀ṣọ́-Ilé"
+        ]
+      },
+      {
+        "alias": "iba oluyole",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Balógun Olúyòlé",
+          "basorun_oluyole"
+        ]
+      },
+      {
+        "alias": "medicinal leaf",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Agbájó-Ewe",
+          "Ewe Abamọ̀da",
+          "Ewe Dogoyaro",
+          "Ewe Efinrin",
+          "Ewe Ewúro",
+          "Ewe Gbúre",
+          "Ewe Lapalapa",
+          "Ewe Oruwo",
+          "Ewe Tẹ̀tẹ̀",
+          "Ewe Àìdan",
+          "Ewe Èran",
+          "Ewe Ìrosùn",
+          "Ewe Ìyalódé",
+          "Ewe Òdúndún",
+          "Ewe Šọkọ",
+          "Ewe Ọ̀dan",
+          "Ewe-Ogun",
+          "Ewe-Ose",
+          "Ewe-Ounjẹ",
+          "Ewe-Taba",
+          "Ewe-Àlá",
+          "Ewe-Ìyọ́",
+          "Omi-Ewe",
+          "ewe_akoko",
+          "Àṣá-Ewe",
+          "Ìfà-Ewe",
+          "Ẹ̀gbẹ́-Èwe",
+          "Ọ̀sọ́-Ewe"
+        ]
+      },
+      {
+        "alias": "monarchy",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Adé Ààrẹ",
+          "Kábíyèsí"
+        ]
+      },
+      {
+        "alias": "money",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Abo-Ọwọ́",
+          "Owo Museum of Antiquities",
+          "Owó-Babà",
+          "Owó-Ẹ̀yọ̀",
+          "Àro-Ọwọ́",
+          "Ìlẹ̀kẹ̀-Ọwọ́",
+          "Ọ̀pọ̀lọpọ̀ Ọwọ́ Ní Ń Sọ Ẹ̀rù D'áfefe",
+          "Ọ̀wọ̀"
+        ]
+      },
+      {
+        "alias": "oba",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Ọba",
+          "Ọbá"
+        ]
+      },
+      {
+        "alias": "oba koso",
+        "type": "PARENT_SHADOW_ALIAS",
+        "entities": [
+          "CORPUS_ALAAFIN_SANGO_001",
+          "CORPUS_SANGO_COSMIC_001"
+        ]
+      },
+      {
+        "alias": "olofin aye",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Odùduwà",
+          "olofin_ogunfunminire"
+        ]
+      },
+      {
+        "alias": "oluyole of ibadan",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Balógun Olúyòlé",
+          "basorun_oluyole"
+        ]
+      },
+      {
+        "alias": "paramount monarch",
+        "type": "TRUE_DISAMBIGUATION_FORK",
+        "entities": [
+          "Agbado-Ọba",
+          "Akọ̀we-Ọba",
+          "Aya-Ọba",
+          "Bíi-Ọba-Tí-Ń-Jẹ",
+          "Ilé-Ìṣọ́-Ọba",
+          "Oba Akinyele",
+          "Oba River",
+          "Orin Ọba",
+          "Oríki Àwọn Ọba Yoruba",
+          "Osi Ọba",
+          "Otún Ọba",
+          "Ìtàn-Ọba",
+          "Ìtẹ́-Ọba",
+          "Ìyá-Ọba",
+          "Ọba",
+          "Ọjà Ọba",
+          "Ọmọ-Ọba",
+          "Ọ̀bẹ-Ẹran-Ọba"
+        ]
+      }
+    ]
+  }
+}

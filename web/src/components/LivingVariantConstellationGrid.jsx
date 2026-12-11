@@ -1,7 +1,20 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { Sparkles, Compass } from 'lucide-react';
 
-export default function LivingVariantConstellationGrid({ subVariants, onSelectVariant }) {
+export default function LivingVariantConstellationGrid({ subVariants, onSelectVariant, masterCorpus = [] }) {
+  const idToTitleMap = useMemo(() => {
+    const map = new Map();
+    if (Array.isArray(masterCorpus)) {
+      for (const item of masterCorpus) {
+        if (item?.id && item?.title) {
+          map.set(item.id, item.title);
+          map.set(item.id.toLowerCase(), item.title);
+        }
+      }
+    }
+    return map;
+  }, [masterCorpus]);
+
   if (!subVariants || !Array.isArray(subVariants) || subVariants.length === 0) {
     return null;
   }
@@ -54,8 +67,9 @@ export default function LivingVariantConstellationGrid({ subVariants, onSelectVa
         }}
       >
         {subVariants.map((variant, idx) => {
-          const variantTitle = typeof variant === 'string' ? variant : variant.title || variant.name;
-          if (!variantTitle) return null;
+          const rawLabel = typeof variant === 'string' ? variant : variant?.title || variant?.name || variant?.id;
+          if (!rawLabel) return null;
+          const variantTitle = idToTitleMap.get(rawLabel) || idToTitleMap.get(rawLabel.toLowerCase()) || rawLabel;
 
           return (
             <button

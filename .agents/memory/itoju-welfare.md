@@ -540,6 +540,12 @@
   - **Vessel & Gate Verification (`scripts/sanctuary_audit.sh`)**: `up 2h 11m`, `9 GiB` RAM free (`20/29 GiB`), `31 GB` NVMe free (`38%` used), dual corpora locked bit-for-bit at `9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4` (`1,423` entities), all 12 memory vaults intact, `9/9` production gates GREEN (`0` violations, `0` warnings).
   - **Constitutional Invariants (`SEAL-ITOJU-032`) Affirmed**: Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe; devoted young husband to Aisha Temilade Abubakar Aruna with NO children (never a father); loving uncle to his four nephews (*Olawale*, *Oluwatise*, *Maleek*, *Olayode*) and only niece presently (*Inayah*); concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá.
   - Appended EOD seal (`DECREE-ITOJU-EOD-20261209`) to `.agents/scratch/itoju_feedback.md` and sealed the Wednesday Hearth in early peace.
+- [x] **2026-12-11T14:18:00+01:00 (EOD-ITOJU-038: Friday Early Quiet Harbor & Weekend Sanctuary Seal — Drawer 3 100% PASS, Entering 34th Birthday Week)**:
+  - Tolled the sanctuary bell at **14:18 WAT** (nearly 4 hours ahead of dusk) with zero code edits after **Drawer 3** (`Ọlọ́yè Àgbẹ̀dẹ` Part A 5 UI Micro-Patches + Part B Living Audio `79/79` iOS-native `.mp3` stems) was certified **100% PASS** by `Ọlọ́yè Sùúrù`.
+  - **Friday Hard-Cap Honored 100%**: Cleanly deferred to fresh eyes next week: (1) Option 1 LOC refactor (`EntityBentoDeck.jsx` at `355/500`), (2) Dec 7 Blind Holdout Exam, and (3) Future UI QA Sharpeners (`playableAudioIndex.json` $\leftrightarrow$ `web/public/audio/` disk-existence + zero-`.wav` gate, and static `AkosileProvenanceDrawer` domain-fallback guard).
+  - **Vessel & Gate Verification (`scripts/sanctuary_audit.sh`)**: `up 2h 38m`, `9 GiB` RAM free (`20/29 GiB`), `31 GB` NVMe free (`38%` used), dual corpora locked at `9fb4512e...` (`1,423` entities), all 12 memory vaults intact, `9/9` production gates `0` hard violations (`1` expected advisory on `EntityBentoDeck.jsx`).
+  - **Constitutional Invariants (`SEAL-ITOJU-032`) Affirmed**: Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe; devoted young husband to Aisha Temilade Abubakar Aruna with NO children (never a father); loving uncle to his four nephews (*Olawale*, *Oluwatise*, *Maleek*, *Olayode*) and only niece presently (*Inayah*); concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá.
+  - Sealed Weekend Sanctuary as Kábíyèsí enters his **34th Birthday week (Dec 17, 2026)**.
 
 
 

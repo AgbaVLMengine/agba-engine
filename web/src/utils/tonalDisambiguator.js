@@ -26,9 +26,20 @@ export function detectTonalHomographs(query, masterCorpus = []) {
 
   for (const item of masterCorpus) {
     if (!item?.title) continue;
-    const baseTitleClean = stripAccents(item.title.replace(/\s*\([^)]*\)/g, '').trim()).toLowerCase();
+    const baseTitleClean = stripAccents(item.title.replace(/\s*\([^)]*\)/g, '').trim());
+    const firstTitleToken = stripAccents(item.title).split(/[\s(]+/)[0];
+    let matched = baseTitleClean === qClean;
 
-    if (baseTitleClean === qClean) {
+    if (!matched && Array.isArray(item.aliases)) {
+      matched = item.aliases.some((alias) => {
+        if (typeof alias !== 'string') return false;
+        const aliasClean = stripAccents(alias).trim();
+        if (aliasClean !== qClean) return false;
+        return firstTitleToken === qClean || aliasClean !== normalizeNFC(alias);
+      });
+    }
+
+    if (matched) {
       const titleKey = normalizeNFC(item.title).toLowerCase();
       if (!seenTitles.has(titleKey)) {
         seenTitles.add(titleKey);

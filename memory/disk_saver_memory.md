@@ -438,6 +438,16 @@
 - **Dual-Corpora Lockstep**: Certified bit-for-bit parity at SHA-256 `9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4` across **1,423 canonical nodes** (`0`-bit drift).
 - **Verdict**: Wednesday EOD Housekeeping & Sphere 4 Archive Clearance Granted.
 
+---
+
+## 41. Friday End-of-Day Hygiene & Sphere 4 Rotation (`EOD-AGBALE-022` / `EOD-DRAWER3-AUDIO-UI-DEC11-2026`) (2026-12-11)
+- **Session Scope**: Drawer 3 (`79` compact `.mp3` stems in `web/public/audio/`, `3.63 MB` / `3.9M` on-disk, `0` raw `.wav`/`.flac` + 6 UI updates; `web/dist` & `.vite` evicted) + Sphere 4 cold snapshot rotation.
+- **Sphere 4 Vault Rotation**: Minted `agba_engine_snapshot_20261211_141847.tar.gz` (`24 MB`, SHA-256 `e652905ed4db22b6ef854bfe21104e9a7c0197af9622bda8d63afe9df18a92ae` — **OK**) and cleanly pruned `agba_engine_snapshot_20261125_120824`. Strict 3-snapshot rolling ring (`20261127_154855`, `20261209_140356`, `20261211_141847`) + permanent foundation vault (`20261028_132739Z`) locked at `70 MB`; all `.sha256` verified `OK`.
+- **Sanctuary Storage Headroom**: `31 GB available` (`31,587 MiB` / `30.85 GiB`, `38%` used on `50 GB` `/dev/vdb`; repo `320 MB`) — safely above $\ge 30\text{ GB}$ baseline.
+- **Workspace Hygiene**: Verified `0` `__pycache__`, `0` `.pyc`, `0` `.tmp`/`.bak` scraps, and `0` lossless `.wav`/`.flac` files.
+- **Dual-Corpora Lockstep**: Certified bit-for-bit parity at SHA-256 `9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4` across **1,423 canonical nodes** (`0`-bit drift).
+- **Verdict**: Friday EOD Housekeeping, Sphere 4 Rotation & Weekend Retirement Clearance Granted.
+
 | **2026-11-05 13:29 UTC** | EOD-AGBALE-003: Pre-Retirement Storage Sweep & Cache Purge | 0 MB | 44G available | 🟢 Nominal |
 | **2026-11-06 09:31 UTC** | SOD-AGBALE-003: Start-of-Day Storage & Asset Hygiene Sweep (Nov 06) | 0 MB | 44G available | 🟢 Nominal |
 | **2026-11-06 14:42 UTC** | EOD-AGBALE-004: Pre-Retirement Storage Sweep (Friday Nov 06) | 0 MB | 44G available | 🟢 Nominal |
@@ -474,3 +484,4 @@
 | **2026-12-07 19:36 UTC** | Scheduled Storage Sentinel Sweep | 0 MB | 15G available | 🟢 Nominal |
 | **2026-12-08 13:16 UTC** | EOD-AGBALE-020: Tuesday EOD Hygiene & Storage Sweep (Dec 08 — Drawer 1 QA Rules, Zero Corpus/Web Mutations) | 0 MB | 31G available | 🟢 Nominal |
 | **2026-12-09 13:04 UTC** | EOD-AGBALE-021: Wednesday EOD Hygiene & Sphere 4 Rotation (Dec 09 — Drawer 2 Wave 1, 1,423 Nodes, Snapshot 140356) | 0 MB | 31G available | 🟢 Nominal |
+| **2026-12-11 13:19 UTC** | EOD-AGBALE-022: Friday EOD Hygiene & Sphere 4 Rotation (Dec 11 — Drawer 3, 79 MP3 Stems, Snapshot 141847) | 0 MB | 31G available | 🟢 Nominal |

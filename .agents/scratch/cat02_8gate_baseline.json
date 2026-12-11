@@ -7,13 +7,14 @@
   "corpus_total": 1423,
   "category_total": 120,
   "ui_contract": {
-    "rendered_relatives_cap": 5,
+    "rendered_relatives_cap": 6,
     "extracted_detail_keys": [
       "academic_citations",
       "aliases",
       "category",
       "culture",
       "curatorial_and_ethical_guidelines",
+      "curatorial_guidelines",
       "description",
       "diaspora_connections",
       "etymology_and_philosophy",
@@ -32,7 +33,7 @@
     ]
   },
   "summary": {
-    "G1_UI_Slice_And_Graph": 120,
+    "G1_UI_Slice_And_Graph": 61,
     "G2_14Tier_Diacritics": 4,
     "G3_AllTier_Depth": 64,
     "G4_Schema_And_Mirror": 89,
@@ -50,45 +51,9 @@
         ]
       },
       {
-        "id": "Ọba",
-        "issues": [
-          "UI_CLIPPED(6>5):['Èwù Ìlèkè']"
-        ]
-      },
-      {
-        "id": "Kábíyèsí",
-        "issues": [
-          "UI_CLIPPED(6>5):['Adé Ààrẹ']"
-        ]
-      },
-      {
-        "id": "Adé",
-        "issues": [
-          "UI_CLIPPED(6>5):['Bàtà Ìlèkè']"
-        ]
-      },
-      {
-        "id": "Adé Ààrẹ",
-        "issues": [
-          "UI_CLIPPED(6>5):['Iwarefa']"
-        ]
-      },
-      {
-        "id": "Ìrukẹ̀rẹ̀",
-        "issues": [
-          "UI_CLIPPED(6>5):['Èwù Ìlèkè']"
-        ]
-      },
-      {
         "id": "Ọ̀pá Ọ̀rànmíyàn",
         "issues": [
           "UNDERFLOW(0<6)"
-        ]
-      },
-      {
-        "id": "Èwù Ìlèkè",
-        "issues": [
-          "UI_CLIPPED(6>5):['Kábíyèsí']"
         ]
       },
       {
@@ -113,30 +78,6 @@
         "id": "Otún Ọba",
         "issues": [
           "UNDERFLOW(0<6)"
-        ]
-      },
-      {
-        "id": "Odùduwà",
-        "issues": [
-          "UI_CLIPPED(6>5):['Orangun']"
-        ]
-      },
-      {
-        "id": "Ọ̀rànmíyàn",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ilé-Ifẹ̀']"
-        ]
-      },
-      {
-        "id": "Aláàfin Ọ̀rànmíyàn",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ọba']"
-        ]
-      },
-      {
-        "id": "Ọọ̀ni Odùduwà",
-        "issues": [
-          "UI_CLIPPED(6>5):['ooni_of_ife']"
         ]
       },
       {
@@ -170,27 +111,9 @@
         ]
       },
       {
-        "id": "Asípa",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ọ̀yọ́-Ilé']"
-        ]
-      },
-      {
         "id": "Iyùn Aláró",
         "issues": [
           "UNDERFLOW(0<6)"
-        ]
-      },
-      {
-        "id": "Oloyye",
-        "issues": [
-          "UI_CLIPPED(6>5):['Iwarefa']"
-        ]
-      },
-      {
-        "id": "Iwarefa",
-        "issues": [
-          "UI_CLIPPED(6>5):['Oloyye']"
         ]
       },
       {
@@ -206,12 +129,6 @@
         ]
       },
       {
-        "id": "Ìjòyè",
-        "issues": [
-          "UI_CLIPPED(6>5):['Kábíyèsí']"
-        ]
-      },
-      {
         "id": "Ọmọ-Owa",
         "issues": [
           "UNDERFLOW(0<6)"
@@ -224,15 +141,9 @@
         ]
       },
       {
-        "id": "Aremo",
-        "issues": [
-          "UI_CLIPPED(6>5):['Aláàfin Àtìbà']"
-        ]
-      },
-      {
         "id": "oba_onitire_of_itire",
         "issues": [
-          "UI_CLIPPED(7>5):['Ìrukẹ̀rẹ̀', 'Kábíyèsí']"
+          "UI_CLIPPED(7>6):['Kábíyèsí']"
         ]
       },
       {
@@ -251,12 +162,6 @@
         "id": "Bíi-Ọba-Tí-Ń-Jẹ",
         "issues": [
           "UNDERFLOW(0<6)"
-        ]
-      },
-      {
-        "id": "Ologbo",
-        "issues": [
-          "UI_CLIPPED(6>5):['Oloyye']"
         ]
       },
       {
@@ -296,117 +201,15 @@
         ]
       },
       {
-        "id": "Olubadan",
-        "issues": [
-          "UI_CLIPPED(6>5):['Àkóso-Ìlú']"
-        ]
-      },
-      {
-        "id": "Aseyin",
-        "issues": [
-          "UI_CLIPPED(6>5):['Agbájọ-Ìlú']"
-        ]
-      },
-      {
-        "id": "Olowo",
-        "issues": [
-          "UI_CLIPPED(6>5):['Adé Ààrẹ']"
-        ]
-      },
-      {
-        "id": "Deji",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ìpínlẹ̀ Òndó']"
-        ]
-      },
-      {
-        "id": "Ataoja",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ìjòyè']"
-        ]
-      },
-      {
         "id": "Orangun",
         "issues": [
           "UNDERFLOW(0<6)"
         ]
       },
       {
-        "id": "Soun",
-        "issues": [
-          "UI_CLIPPED(6>5):['Àkóso-Ìlú']"
-        ]
-      },
-      {
-        "id": "Timi",
-        "issues": [
-          "UI_CLIPPED(6>5):['CORPUS_ALAAFIN_SANGO_001']"
-        ]
-      },
-      {
         "id": "Owa Obokun",
         "issues": [
           "UNDERFLOW(0<6)"
-        ]
-      },
-      {
-        "id": "Akarigbo",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ìpínlẹ̀ Èkó']"
-        ]
-      },
-      {
-        "id": "Olofa",
-        "issues": [
-          "UI_CLIPPED(6>5):['Àkóso-Ìlú']"
-        ]
-      },
-      {
-        "id": "Olugbo",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ìpínlẹ̀ Òndó']"
-        ]
-      },
-      {
-        "id": "Elemure",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ìjòyè']"
-        ]
-      },
-      {
-        "id": "Ajero",
-        "issues": [
-          "UI_CLIPPED(6>5):['ooni_of_ife']"
-        ]
-      },
-      {
-        "id": "Alara",
-        "issues": [
-          "UI_CLIPPED(6>5):['ooni_of_ife']"
-        ]
-      },
-      {
-        "id": "Olojudo",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ìjòyè']"
-        ]
-      },
-      {
-        "id": "Owa Ale",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ìjòyè']"
-        ]
-      },
-      {
-        "id": "Olugbon",
-        "issues": [
-          "UI_CLIPPED(6>5):['Baṣọ̀run']"
-        ]
-      },
-      {
-        "id": "Aresa",
-        "issues": [
-          "UI_CLIPPED(6>5):['Àkóso-Ìlú']"
         ]
       },
       {
@@ -512,12 +315,6 @@
         ]
       },
       {
-        "id": "Olori-Oluwa",
-        "issues": [
-          "UI_CLIPPED(6>5):['Oloyye']"
-        ]
-      },
-      {
         "id": "Igbá-Kejì",
         "issues": [
           "UNDERFLOW(0<6)"
@@ -530,39 +327,9 @@
         ]
       },
       {
-        "id": "Abobaku",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ẹlẹ́ṣị̀n']"
-        ]
-      },
-      {
-        "id": "Osi-Ike",
-        "issues": [
-          "UI_CLIPPED(6>5):['Oloyye']"
-        ]
-      },
-      {
-        "id": "Iku-Ogun",
-        "issues": [
-          "UI_CLIPPED(6>5):['basorun_oluyole']"
-        ]
-      },
-      {
         "id": "Ọ̀gbọ́n-Igbá",
         "issues": [
           "UNDERFLOW(0<6)"
-        ]
-      },
-      {
-        "id": "Baṣọ̀run",
-        "issues": [
-          "UI_CLIPPED(6>5):['Kábíyèsí']"
-        ]
-      },
-      {
-        "id": "CORPUS_ALAAFIN_SANGO_001",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ọ̀rànmíyàn']"
         ]
       },
       {
@@ -572,21 +339,9 @@
         ]
       },
       {
-        "id": "ebi_oba",
-        "issues": [
-          "UI_CLIPPED(6>5):['Adé']"
-        ]
-      },
-      {
         "id": "basorun_oluyole",
         "issues": [
-          "UI_CLIPPED(7>5):['Kurunmi of Ijaye', 'Balogun Ibikunle']"
-        ]
-      },
-      {
-        "id": "igba_iwa",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ìwà Lẹ̀ṣọ́']"
+          "UI_CLIPPED(7>6):['Balogun Ibikunle']"
         ]
       },
       {
@@ -616,151 +371,43 @@
       {
         "id": "oba_of_lagos_eleko",
         "issues": [
-          "UI_CLIPPED(9>5):['akarigbere_chiefs', 'ogalade_chiefs', 'modile_chiefs', 'Ọba']"
-        ]
-      },
-      {
-        "id": "akran_of_badagry",
-        "issues": [
-          "UI_CLIPPED(6>5):['olowu_of_owu']"
-        ]
-      },
-      {
-        "id": "alake_of_egbaland",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ìjòyè']"
-        ]
-      },
-      {
-        "id": "olowu_of_owu",
-        "issues": [
-          "UI_CLIPPED(6>5):['Iwarefa']"
+          "UI_CLIPPED(9>6):['ogalade_chiefs', 'modile_chiefs', 'Ọba']"
         ]
       },
       {
         "id": "idejo_white_cap_chiefs",
         "issues": [
-          "UI_CLIPPED(7>5):['Ìjòyè', 'asipa_of_lagos']"
+          "UI_CLIPPED(7>6):['asipa_of_lagos']"
         ]
       },
       {
         "id": "akarigbere_chiefs",
         "issues": [
-          "UI_CLIPPED(7>5):['akinsiku_eko_alagbaa', 'Ìjòyè']"
+          "UI_CLIPPED(7>6):['Ìjòyè']"
         ]
       },
       {
         "id": "ogalade_chiefs",
         "issues": [
-          "UI_CLIPPED(7>5):['akinsiku_eko_alagbaa', 'Ìjòyè']"
+          "UI_CLIPPED(7>6):['Ìjòyè']"
         ]
       },
       {
         "id": "modile_chiefs",
         "issues": [
-          "UI_CLIPPED(7>5):['erelu_kuti_of_lagos', 'Ìjòyè']"
-        ]
-      },
-      {
-        "id": "akinsiku_eko_alagbaa",
-        "issues": [
-          "UI_CLIPPED(6>5):['Ọba']"
+          "UI_CLIPPED(7>6):['Ìjòyè']"
         ]
       },
       {
         "id": "erelu_kuti_of_lagos",
         "issues": [
-          "UI_CLIPPED(8>5):['oba_of_lagos_eleko', 'iga_idunganran', 'idejo_white_cap_chiefs']"
+          "UI_CLIPPED(8>6):['iga_idunganran', 'idejo_white_cap_chiefs']"
         ]
       },
       {
         "id": "iga_idunganran",
         "issues": [
-          "UI_CLIPPED(7>5):['akinsiku_eko_alagbaa', 'modile_chiefs']"
-        ]
-      },
-      {
-        "id": "olofin_ogunfunminire",
-        "issues": [
-          "UI_CLIPPED(6>5):['asipa_of_lagos']"
-        ]
-      },
-      {
-        "id": "asipa_of_lagos",
-        "issues": [
-          "UI_CLIPPED(6>5):['iga_idunganran']"
-        ]
-      },
-      {
-        "id": "oba_orhogbua_of_benin",
-        "issues": [
-          "UI_CLIPPED(6>5):['olofin_ogunfunminire']"
-        ]
-      },
-      {
-        "id": "oba_ado_of_lagos",
-        "issues": [
-          "UI_CLIPPED(6>5):['idejo_white_cap_chiefs']"
-        ]
-      },
-      {
-        "id": "oba_gabaro_of_lagos",
-        "issues": [
-          "UI_CLIPPED(6>5):['oba_of_lagos_eleko']"
-        ]
-      },
-      {
-        "id": "oba_akinsemoyin_of_lagos",
-        "issues": [
-          "UI_CLIPPED(6>5):['idejo_white_cap_chiefs']"
-        ]
-      },
-      {
-        "id": "alagba_of_ijesaland",
-        "issues": [
-          "UI_CLIPPED(6>5):['iga_idunganran']"
-        ]
-      },
-      {
-        "id": "oba_ologun_kuti_of_lagos",
-        "issues": [
-          "UI_CLIPPED(6>5):['oba_of_lagos_eleko']"
-        ]
-      },
-      {
-        "id": "sokun_of_lagos_onilegbale",
-        "issues": [
-          "UI_CLIPPED(6>5):['idejo_white_cap_chiefs']"
-        ]
-      },
-      {
-        "id": "oba_kosoko_of_lagos",
-        "issues": [
-          "UI_CLIPPED(6>5):['akarigbere_chiefs']"
-        ]
-      },
-      {
-        "id": "oba_dosunmu_of_lagos",
-        "issues": [
-          "UI_CLIPPED(6>5):['akarigbere_chiefs']"
-        ]
-      },
-      {
-        "id": "oba_oyekan_of_lagos",
-        "issues": [
-          "UI_CLIPPED(6>5):['akinsiku_eko_alagbaa']"
-        ]
-      },
-      {
-        "id": "oba_akiolu_of_lagos",
-        "issues": [
-          "UI_CLIPPED(6>5):['akinsiku_eko_alagbaa']"
-        ]
-      },
-      {
-        "id": "oyo_mesi",
-        "issues": [
-          "UI_CLIPPED(6>5):['igba_iwa']"
+          "UI_CLIPPED(7>6):['modile_chiefs']"
         ]
       }
     ],
