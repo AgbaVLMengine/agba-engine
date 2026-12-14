@@ -12,7 +12,13 @@
     "search_tab_path": "web/src/components/SearchTab.jsx",
     "ui_consumer_files": [
       "web/src/components/EntityBentoDeck.jsx",
+      "web/src/components/Tier14KnowledgeAccordion.jsx",
       "web/src/components/AkosileProvenanceDrawer.jsx"
+    ],
+    "provenance_drawer_path": "web/src/components/AkosileProvenanceDrawer.jsx",
+    "forbidden_drawer_fallback_patterns": [
+      "Verger",
+      "Ewé"
     ],
     "min_extracted_detail_keys": 8,
     "required_detail_keys": [
@@ -118,5 +124,12 @@
       "sandals", "scepter", "shoes", "staff", "sword", "throne", "title",
       "tunic", "warrior"
     ]
+  },
+  "audio_parity": {
+    "index_path": "web/src/data/playableAudioIndex.json",
+    "public_dir": "web/public",
+    "audio_dir": "web/public/audio",
+    "url_regex": "^/audio/[a-zA-Z0-9._-]+\\.mp3$",
+    "forbidden_extensions": [".wav"]
   }
 }

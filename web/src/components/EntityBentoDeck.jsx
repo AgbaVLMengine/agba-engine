@@ -7,6 +7,8 @@ import AkosileProvenanceDrawer from './AkosileProvenanceDrawer';
 import LivingVariantConstellationGrid from './LivingVariantConstellationGrid';
 import OrukoMiLineageRibbon from './OrukoMiLineageRibbon';
 import MultiVoiceAcousticPlayer from './MultiVoiceAcousticPlayer';
+import Tier14KnowledgeAccordion from './Tier14KnowledgeAccordion';
+import VerifiedRegaliaCell from './VerifiedRegaliaCell';
 import { getOntologicalClassification, ONTOLOGICAL_TIER } from '../utils/ontologyClassifier';
 import { stripAccents } from '../utils/tonalContour';
 
@@ -21,7 +23,6 @@ export default function EntityBentoDeck({
 }) {
   const [tier14Open, setTier14Open] = useState(false);
   const [provenanceOpen, setProvenanceOpen] = useState(false);
-  const [imgFailed, setImgFailed] = useState(false);
 
   if (!topMatch) return null;
 
@@ -33,24 +34,6 @@ export default function EntityBentoDeck({
   const parentTitleToDisplay = classification?.parentTitle || effectiveParent;
   const etymologyText = topMatch.details?.etymology_and_philosophy || topMatch.etymology_and_philosophy || 'Rooted in ancestral Yorùbá philosophy and cultural identity.';
 
-  const tier14Items = [
-    ['1. Canonical Entity ID', topMatch.details?.id || topMatch.id, true],
-    ['2. Canonical Title (25-Letter Orthography)', topMatch.details?.title || topMatch.title, false],
-    ['3. Sovereign Parent Classification', isParent ? 'Sovereign Parent Concept' : isVariant ? `Living Sub-Variant of ${parentTitleToDisplay}` : 'Autonomous Cultural Canon', false],
-    ['4. Cultural Domain Category', topMatch.details?.category || topMatch.category, false],
-    ['5. Aliases & Cross-Dialect Variants', (topMatch.details?.aliases || []).join(', ') || 'Canonical primary nomenclature', false],
-    ['6. Primary Cultural Description', topMatch.details?.description, false],
-    ['7. Historical Antiquity Timeline', topMatch.details?.historical_timeline || 'Deep antiquity tracing to classical Ilé-Ifẹ̀.', false],
-    ['8. Etymology, Linguistics & Philosophy', etymologyText, false],
-    ['9. Materiality & Craftsmanship', topMatch.details?.material_and_craftsmanship || 'Indigenous craftsmanship and materials.', false],
-    ['10. Social Protocol & Ritual Context', topMatch.details?.social_and_ritual_context || 'Integral to royal court and ancestral rites.', false],
-    ['11. Proverbs & Praise Poetry (Oríkì)', Array.isArray(topMatch.details?.proverbs_and_oral_traditions) ? topMatch.details?.proverbs_and_oral_traditions.join('; ') : topMatch.details?.proverbs_and_oral_traditions || 'Preserved across oral verse.', false],
-    ['12. Transatlantic Diaspora Connections', topMatch.details?.diaspora_connections || 'Survives in Brazil Candomblé and Cuban Santería.', false],
-    ['13. Geographical Origin', topMatch.details?.geographical_origin || 'Yorùbáland (Southwestern Nigeria & Diaspora)', false],
-    ['14. Curatorial & Ethical Guidelines', topMatch.details?.curatorial_and_ethical_guidelines || topMatch.details?.curatorial_guidelines || topMatch.details?.media_production_notes || 'Ensure authentic period representation and correct tonal pronunciation.', false]
-  ];
-
-  const hasVisualAsset = !imgFailed && topMatch.multimodal_assets?.has_visual_asset && topMatch.multimodal_assets?.source_url;
   const currentTitleClean = stripAccents(topMatch.title || '');
   const sanitizedSubVariants = isParent
     ? (classification.subVariants || []).filter((sv) => stripAccents(typeof sv === 'string' ? sv : sv.title || '') !== currentTitleClean)
@@ -141,42 +124,7 @@ export default function EntityBentoDeck({
         </div>
 
         {/* CELL 3: VERIFIED REGALIA & VISUAL ARCHIVE CELL */}
-        <div className="bento-cell bento-cell-regalia">
-          {hasVisualAsset ? (
-            <div>
-              <span className="badge-gold" style={{ marginBottom: '12px', display: 'inline-block' }}>
-                VERIFIED MUSEUM MASTERWORK
-              </span>
-              <div style={{ height: '240px', borderRadius: '12px', overflow: 'hidden', background: '#0a0d14', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '14px', border: '1px solid var(--border-subtle)' }}>
-                <img
-                  src={topMatch.multimodal_assets.source_url}
-                  alt={topMatch.title}
-                  style={{ width: '100%', height: '100%', objectFit: 'contain' }}
-                  onError={() => setImgFailed(true)}
-                />
-              </div>
-              <h4 className="font-royal text-gold" style={{ fontSize: '1.15rem', marginBottom: '6px' }}>
-                {topMatch.multimodal_assets?.canonical_title_full || topMatch.title}
-              </h4>
-              <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', display: 'flex', flexDirection: 'column', gap: '3px' }}>
-                <p><strong>Custodial Vault:</strong> {topMatch.multimodal_assets?.current_custodial_repository || 'Sovereign Heritage Vault'}</p>
-                <p><strong>Accession Code:</strong> <code>{topMatch.multimodal_assets?.accession_number || 'ARCHIVE-001'}</code></p>
-                <p><strong>Medium:</strong> {topMatch.multimodal_assets?.medium_materials || 'Luxury handcrafted regalia'}</p>
-              </div>
-            </div>
-          ) : (
-            <div style={{ textAlign: 'center', padding: '24px 12px' }}>
-              <div style={{ width: '68px', height: '68px', borderRadius: '50%', margin: '0 auto 14px auto', background: 'linear-gradient(135deg, rgba(217, 119, 6, 0.25) 0%, rgba(217, 119, 6, 0.05) 100%)', border: '2px solid var(--gold-border)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '32px', boxShadow: '0 0 20px rgba(217, 119, 6, 0.25)' }}>
-                👑
-              </div>
-              <span className="badge-gold" style={{ marginBottom: '8px' }}>SOVEREIGN TEXTUAL CANON</span>
-              <h4 className="font-royal text-gold" style={{ fontSize: '1.2rem', marginBottom: '6px' }}>{topMatch.title}</h4>
-              <p style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', lineHeight: 1.5, maxWidth: '280px', margin: '0 auto 12px auto' }}>
-                Visual photography cataloged in Lead Architect curation queue. Verified across oral liturgy and lineage history.
-              </p>
-            </div>
-          )}
-        </div>
+        <VerifiedRegaliaCell key={topMatch.id || topMatch.title} topMatch={topMatch} />
 
         {/* CELL 4: ORAL LITURGY & ÒWE VERSE CELL */}
         <div className="bento-cell bento-cell-wisdom">
@@ -295,24 +243,14 @@ export default function EntityBentoDeck({
       )}
 
       {/* 14-TIER KNOWLEDGE GRAPH ACCORDION */}
-      {tier14Open && (
-        <div className="glass-panel animate-fade-in" style={{ padding: '28px', marginBottom: '28px' }}>
-          <h3 className="font-royal text-gold" style={{ fontSize: '1.4rem', marginBottom: '8px' }}>
-            14-Tier Cultural Knowledge Graph Schema
-          </h3>
-          <p style={{ color: 'var(--text-secondary)', fontSize: '0.86rem', marginBottom: '20px' }}>
-            Standardized metadata schema curated under Lead Architect Aruna Olanrewaju Kabiru.
-          </p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '16px' }}>
-            {tier14Items.map(([label, val, isCode]) => (
-              <div key={label} style={{ background: 'rgba(0,0,0,0.3)', padding: '14px', borderRadius: '8px', border: '1px solid var(--border-subtle)' }}>
-                <strong style={{ color: 'var(--gold-light)' }}>{label}:</strong>
-                <p style={{ fontSize: '0.88rem', marginTop: '4px' }}>{isCode ? <code>{val}</code> : val}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
+      <Tier14KnowledgeAccordion
+        isOpen={tier14Open}
+        topMatch={topMatch}
+        isParent={isParent}
+        isVariant={isVariant}
+        parentTitleToDisplay={parentTitleToDisplay}
+        etymologyText={etymologyText}
+      />
 
       {/* RELATED CONCEPTS & SUB-VARIANTS IN CORPUS */}
       {relatedMatches.length > 0 && (

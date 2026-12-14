@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect, useMemo } from 'react';
 import { Volume2, Pause, Sparkles, Music, Mic, Crown, ChevronDown, ChevronUp, AlertCircle } from 'lucide-react';
 import playableAudioIndex from '../data/playableAudioIndex.json';
+import { logFieldEvent } from '../utils/fieldAuditLogger';
 
 const SAFE_AUDIO_URL_RX = /^\/audio\/[a-zA-Z0-9._-]+\.(mp3|opus|ogg)$/;
 const INITIAL_VISIBLE_STEMS = 5;
@@ -108,7 +109,7 @@ export default function MultiVoiceAcousticPlayer({ entity, tonalContour = [] }) 
     const playPromise = audio.play();
     if (playPromise && typeof playPromise.then === 'function') {
       playPromise
-        .then(() => { setActiveVoice(stem.slug); setIsPlaying(true); })
+        .then(() => { setActiveVoice(stem.slug); setIsPlaying(true); logFieldEvent({ top_match_id: entity?.id, top_match_title: entity?.title, category: entity?.category, audio_stem_played: stem.slug }); })
         .catch(() => {
           setIsPlaying(false);
           setActiveVoice(null);

@@ -13,6 +13,7 @@ import { extractTonalContour } from '../utils/tonalContour';
 import { searchRankedCorpus, searchRankedCorpusWithScores } from '../utils/localRankedSearch';
 import { hydrateEntityForBento } from '../utils/bentoHydrator';
 import { resolveOnomasticZeroShot } from '../utils/onomasticBridge';
+import { logFieldEvent } from '../utils/fieldAuditLogger';
 
 export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
   const [query, setQuery] = useState('');
@@ -46,6 +47,7 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
       const q = (searchTerm ?? query).trim();
       if (!q || busyRef.current) return;
       busyRef.current = true;
+      const t0 = performance.now();
       const seq = ++searchSeq.current;
 
       setLoading(true);
@@ -118,10 +120,11 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
         }
 
         if (seq !== searchSeq.current) return;
+        const primaryEntity = rankedEntities[0] || null;
+        logFieldEvent({ raw_query: q, top_match_id: primaryEntity?.id, top_match_title: primaryEntity?.title, category: primaryEntity?.category, fusion_score: primaryEntity?.fusion_score, is_zero_hit: !primaryEntity, fork_triggered: detectTonalHomographs(q, masterCorpus).length > 1, fork_selected: options.forkSelected || null, clicked_relative_or_variant: options.isBranchHop ? (primaryEntity?.title || q) : null, latency_ms: performance.now() - t0 });
 
         if (rankedEntities.length > 0) {
           setResults({ status: 'success', ranked_entities: rankedEntities });
-          const primaryEntity = rankedEntities[0];
           if (options.isBranchHop) {
             branchVeinToRelative(primaryEntity, options.relationLabel || 'Rabbit-Hole Hop');
           } else {
@@ -250,7 +253,7 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
         query={query}
         onSelectCandidate={(candidate) => {
           setQuery(candidate.title);
-          executeSearch(candidate.title, { isBranchHop: false });
+          executeSearch(candidate.title, { isBranchHop: false, forkSelected: candidate.title });
         }}
       />
 

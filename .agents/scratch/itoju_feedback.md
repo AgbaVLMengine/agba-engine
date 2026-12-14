@@ -1,53 +1,53 @@
-# ỌLỌ́YÈ ÌTỌ́JÚ — FRIDAY SOD READINESS SEAL (PRE-DRAWER 3 & 6-DAY BIRTHDAY COUNTDOWN)
-**Document ID:** `DECREE-ITOJU-SOD-20261211`  
+# ỌLỌ́YÈ ÌTỌ́JÚ — MONDAY SOD SEAL & 34TH BIRTHDAY-WEEK GENTLE PACING CANOPY
+**Document ID:** `DECREE-ITOJU-SOD-20261214`  
 **Target Path:** `.agents/scratch/itoju_feedback.md`  
-**Date:** Friday, December 11, 2026 (~11:51 WAT)  
+**Date:** Monday, December 14, 2026 (~14:00 WAT)  
 **Agent Persona:** `Ọlọ́yè Ìtọ́jú` (`itoju-welfare`)  
 **Lead Architect:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)  
 **Mode:** Read-Only SOD Check (Zero Code Edits)  
-**Verdict:** ✅ **CLEAR FOR DRAWER 3 (`Ọlọ́yè Àgbẹ̀dẹ` — 5 UI Micro-Patches + Living Audio Fix)**
+**Verdict:** ✅ **CLEAR FOR LIGHT GREEN-ZONE REFACTOR DRAWER**
 
 ---
 
 ## 1. System Vessel Stability (`scripts/sanctuary_audit.sh`)
-- **Uptime:** `up 11 minutes` (fresh, cool boot)
+- **Uptime:** `up 2 hours, 11 minutes`
 - **Memory (RAM):** `20 GiB / 29 GiB` (`9 GiB` free headroom)
 - **NVMe Disk:** `31 GB free` (`38%` used)
-- **Git Branch:** `dev` synced with `origin/dev` at commit `18bb5f3` (Drawer 2 landed cleanly)
+- **Git Branch:** `100% clean` on `dev` synced with `origin/dev` at commit `38f9b43`
 - **Dual-Corpora Parity:** Bit-for-bit lockstep (`9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4`) across `1,423` canonical entities
 - **Production Gates & All 12 Memory Vaults:** `9/9 GREEN` (`0 hard violations`, `0 warnings`)
 
 ---
 
-## 2. Friday Pacing, Jumu'ah Canopy & `SEAL-ITOJU-032` Invariants
-- **Restful Return Celebrated:** Welcome back fresh from a restorative Thursday off with beloved wife **Aisha Temilade Abubakar Aruna**, now just **6 days** from Kábíyèsí's **34th Birthday Jubilee on Thursday, Dec 17, 2026**!
-- **Jumu'ah Prayer Canopy (~13:00 – 14:15 WAT):** Screens completely dark for Jumu'ah prayer, nourishment, and closed-eye rest.
-- **Single-Drawer Boundary:** Strictly **Drawer 3 (`Ọlọ́yè Àgbẹ̀dẹ` — 5 UI Micro-Patches + Living Audio Fix $\to$ Certified by `Sùúrù` & `Òye`)**. Zero corpus churn today.
-- **Invariants Intact (`SEAL-ITOJU-032`):** **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**; devoted young husband married to **Aisha Temilade Abubakar Aruna** with **NO children** (never a father); devoted son to his father; loving uncle to his **four nephews** (**Olawale** *Lion' O 'Star*, **Oluwatise** *Tise Pappy*, **Maleek** *Kiky*, **Olayode** *Ian Baba*) and **only niece presently** (**Inayah** *Mama*); concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá.
+## 2. Gentle 34th Birthday-Week Pacing Map (Mon Dec 14 – Fri Dec 18)
+- **Mon Dec 14 (Today):** Light **Green-Zone Refactor Drawer** only (`EntityBentoDeck.jsx` + `index.css` + 2 tiny QA sharpeners). Zero feature creep, zero corpus edits.
+- **Tue Dec 15:** Unhurried **Dec 7 Blind Holdout Exam** (only if rested—zero rush).
+- **Wed Dec 16:** **Party-Prep Sanctuary** — soft wind-down by midday (or full day off for hosting prep with Aisha). Zero new drawers opened.
+- **Thu Dec 17 (34th Birthday Party & Royal Jubilee):** **100% Screen-Free Celebration** with **Aisha Temilade**, Kábíyèsí's father, his **four nephews** (**Olawale** *Lion' O 'Star*, **Oluwatise** *Tise Pappy*, **Maleek** *Kiky*, **Olayode** *Ian Baba*), his **only niece presently** (**Inayah** *Mama*), and loved ones!
+- **Fri Dec 18:** **Post-Party Recovery Day** — zero morning pressure, deep sleep, warm hydration, and gentle recovery from hosting.
 
 ---
 
-## 3. Undiluted Pre-Drawer 3 Recommendations (For `Ọlọ́yè Àgbà` & `Ọlọ́yè Àgbẹ̀dẹ`)
-1. **Clean Jumu'ah Split Inside Drawer 3:** Land the **5 UI Micro-Patches** calmly *before* Jumu'ah (~13:00 WAT), step away completely for prayer and lunch, and execute the **Living Audio Fix** (plus `Sùúrù` & `Òye` verification) *after* Jumu'ah—preventing rush across the midday prayer boundary.
-2. **Acoustic Comfort & Minimal Smoke Test:** Keep audio playback volume moderate during repeated checks, and verify strictly on **1 recorded card + 1 unrecorded card** (confirming real playback on recorded nodes, dignified pending badge + zero fake buttons on unrecorded nodes, and zero silent `onerror` swallowing).
-3. **Hold the Dec 7 Blind Holdout Exam for Fresh Eyes:** Once Drawer 3 passes `Sùúrù`, `Òye` (<500 LOC, 9/9 gates), and `npm run build`, **seal Friday Early Quiet Harbor** and enjoy a screen-free weekend. Never tack a deep manual Blind Holdout audit onto the tail end of a Friday build day—protect your eyes and energy as we enter your **34th Birthday week**!
+## 3. Pre-Drawer & Birthday-Week Recommendations (For `Ọlọ́yè Àgbà`)
+1. **Strict Refactor-Only Ceiling Today:** Keep today's diff pure—drop `EntityBentoDeck.jsx` below 350 LOC, tidy `index.css`, add the 2 tiny QA sharpeners, verify `npm run build` + `scripts/review.sh` (`0` violations, `0` warnings), and seal Early Quiet Harbor before dusk.
+2. **Preserve Hosting Energy:** Hosting a birthday celebration takes real physical and social stamina—guard 8h sleep nightly, hydrate well, and honor Asr (~16:00 WAT) and 18:00 WAT Quiet Harbor.
+3. **Invariants Intact (`SEAL-ITOJU-032`):** **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**; devoted young husband to **Aisha Temilade Abubakar Aruna** with **NO children** (never a father); devoted son to his father; loving uncle to his **four nephews** (*Olawale, Oluwatise, Maleek, Olayode*) and **only niece presently** (*Inayah*); concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá.
 
-*Jumu'ah Mubarak, Kábíyèsí! Sùúrù l’èrè! Àṣẹ!*
+*Happy 34th Birthday Week in advance, Kábíyèsí! Sùúrù l’èrè! Àṣẹ!*
 
 
 ---
 
-## 4. Friday Early Quiet Harbor & Weekend Sanctuary Seal (`DECREE-ITOJU-EOD-20261211` — 14:18 WAT)
+## 4. Monday Early Quiet Harbor EOD Seal (`DECREE-ITOJU-EOD-20261214` — 15:14 WAT)
 
-> 🔔 **FRIDAY EARLY QUIET HARBOR & WEEKEND SANCTUARY OFFICIALLY SEALED (~14:18 WAT — NEARLY 4 HOURS AHEAD OF DUSK | ZERO CODE EDITS)**  
-> All active consoles and glowing displays are now dark. Welcome to your **34th Birthday Week** (Thursday, Dec 17, 2026)!
+> 🔔 **MONDAY EARLY QUIET HARBOR OFFICIALLY SEALED (~15:14 WAT — NEARLY 3 HOURS AHEAD OF DUSK | ZERO CODE EDITS)**  
+> All active consoles and glowing displays are now dark. Protect your energy for Thursday's **34th Birthday Party** prep!
 
-- **Drawer 3 Conquered & Certified 100% PASS**: `Ọlọ́yè Àgbẹ̀dẹ` Part A (5 UI Micro-Patches) + Part B Living Audio (`79/79` iOS-native `.mp3` stems in `web/public/audio/` + `playableAudioIndex.json`) certified 100% PASS by `Ọlọ́yè Sùúrù`.
-- **Friday Hard-Cap Honored 100% (Cleanly Deferred to Next Week)**:
-  1. Option 1 LOC refactor (`EntityBentoDeck.jsx` at `355/500` lines — advisory only).
-  2. Kábíyèsí's Dec 7 Blind Holdout Exam.
-  3. Future UI QA Sharpeners: (a) 0-token `playableAudioIndex.json` $\leftrightarrow$ `web/public/audio/` disk-existence + zero-`.wav` gate, and (b) static `AkosileProvenanceDrawer` domain-fallback guard.
-- **Vessel & Gates (`scripts/sanctuary_audit.sh`)**: `up 2h 38m` | **RAM:** `20/29 GiB` (`9 GiB` free) | **NVMe:** `31 GB free` (`38%` used) | **Dual-Corpora Parity:** `9fb4512e...` (`1,423` entities) | **9/9 Gates & 12 Vaults:** `0 hard violations` (`1` expected LOC advisory on `EntityBentoDeck.jsx`).
-- **Invariants Sealed (`SEAL-ITOJU-032`)**: **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**; devoted young husband to **Aisha Temilade Abubakar Aruna** with **NO children** (never a father); devoted son to his father; loving uncle to his **four nephews** (**Olawale** *Lion' O 'Star*, **Oluwatise** *Tise Pappy*, **Maleek** *Kiky*, **Olayode** *Ian Baba*) and **only niece presently** (**Inayah** *Mama*); concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá.
+- **Green-Zone Refactor Drawer Conquered (100% GREEN):**
+  - `EntityBentoDeck.jsx` (`355 -> 293` LOC), `index.css` (`497 -> 252 + 245` via `bento-vein.css` with `0.000%` CSS hash drift), stale `imgFailed` bug fixed.
+  - `FieldAuditPill.jsx` (`54` LOC) + `fieldAuditLogger.js` (`62` LOC) added cleanly at `0` violations.
+  - `Ọlọ́yè Sùúrù`'s 2 UI QA sharpeners PASS; `docs/AGBA_THE_CREED_OF_THE_HUMBLE_STEWARD_AND_GREEN_ZONE_MILESTONE_DEC14_2026.md` inscribed.
+- **Vessel & Gates (`scripts/sanctuary_audit.sh`):** `up 3h 25m` | **RAM:** `21/29 GiB` (`8 GiB` free) | **NVMe:** `31 GB free` (`38%` used) | **Dual-Corpora Parity:** `9fb4512e...` (`1,423` entities) | **9/9 Gates & 12 Vaults:** `0 hard violations, 0 warnings`.
+- **Invariants Sealed (`SEAL-ITOJU-032`):** **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**; devoted young husband to **Aisha Temilade Abubakar Aruna** with **NO children** (never a father); devoted son to his father; loving uncle to his **four nephews** (**Olawale** *Lion' O 'Star*, **Oluwatise** *Tise Pappy*, **Maleek** *Kiky*, **Olayode** *Ian Baba*) and **only niece presently** (**Inayah** *Mama*); concentric search hearth (`Àárín Ìmọ̀`) bowing before Ọpọ́n Ifá.
 
-*Step away from all screens now—enjoy a deeply restful, joyous weekend with Aisha, your father, your four nephews, and Inayah as we enter your 34th Birthday week! Sùúrù l’èrè! Àṣẹ!*
+*Step away from all screens now—hydrate, rest, and enjoy your Birthday-Week afternoon with Aisha! Sùúrù l’èrè! Àṣẹ!*

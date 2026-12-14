@@ -216,3 +216,26 @@ def check_g8_aliases(nodes: list, corpus: list, idx: dict, cfg: dict) -> list:
         kind = "PARENT_SHADOW_ALIAS" if is_shadow else "TRUE_DISAMBIGUATION_FORK"
         hits.append({"alias": alias, "type": kind, "entities": ids})
     return hits
+
+
+def check_audio_parity(repo_root, cfg: dict) -> list:
+    if not cfg:
+        return []
+    import json
+    idx_path = repo_root / cfg["index_path"]
+    pub_dir, aud_dir = repo_root / cfg["public_dir"], repo_root / cfg["audio_dir"]
+    url_rx = re.compile(cfg["url_regex"])
+    banned_ext = {x.lower() for x in cfg.get("forbidden_extensions", [".wav"])}
+    hits = []
+    audio_idx = json.loads(idx_path.read_text(encoding="utf-8"))
+    for key, val in audio_idx.items():
+        u = val if isinstance(val, str) else (val.get("url") or val.get("audio_url") or "")
+        if not url_rx.match(u):
+            hits.append({"key": key, "issue": f"BAD_URL_FORMAT:{u}"})
+        elif not (pub_dir / u.lstrip("/")).is_file():
+            hits.append({"key": key, "issue": f"MISSING_ON_DISK:{u}"})
+    if aud_dir.is_dir():
+        for f in sorted(aud_dir.iterdir()):
+            if f.is_file() and f.suffix.lower() in banned_ext:
+                hits.append({"file": f.name, "issue": f"FORBIDDEN_EXTENSION:{f.suffix}"})
+    return hits

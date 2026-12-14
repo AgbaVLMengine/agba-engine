@@ -16,6 +16,7 @@ if str(REPO_ROOT) not in sys.path:
 
 from scripts.qa.gate_checks import (
     build_corpus_indexes,
+    check_audio_parity,
     check_g1_relatives,
     check_g2_diacritics,
     check_g3_depth,
@@ -25,7 +26,7 @@ from scripts.qa.gate_checks import (
     check_g7_neutrality_security,
     check_g8_aliases,
 )
-from scripts.qa.ui_contract import extract_ui_contract
+from scripts.qa.ui_contract import check_provenance_drawer_guard, extract_ui_contract
 
 
 def sha256_file(path: Path) -> str:
@@ -75,6 +76,8 @@ def main():
             nodes, rules["g7_neutrality_and_security"], rules["g2_diacritics"]["scan_fields"]
         ),
         "G8_Alias_Collisions": check_g8_aliases(nodes, corpus, idx, rules["g8_aliases"]),
+        "UI_Provenance_Guard": check_provenance_drawer_guard(REPO_ROOT, rules["ui_contracts"]),
+        "UI_Audio_Disk_Parity": check_audio_parity(REPO_ROOT, rules.get("audio_parity", {})),
     }
 
     report = {

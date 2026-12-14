@@ -7,6 +7,7 @@ import GalleryTab from './components/GalleryTab';
 import AdminTab from './components/AdminTab';
 import ArchitectureTab from './components/ArchitectureTab';
 import FeedbackModal from './components/FeedbackModal';
+import FieldAuditPill from './components/FieldAuditPill';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('search');
@@ -73,6 +74,7 @@ export default function App() {
           <span style={{ color: 'var(--text-secondary)' }}>
             Cultural Intelligence Framework
           </span>
+          <div><FieldAuditPill /></div>
         </div>
       </footer>
     </div>

@@ -56,3 +56,13 @@ def extract_ui_contract(repo_root: Path, ui_cfg: dict) -> dict:
         "rendered_relatives_cap": rendered_cap,
         "extracted_detail_keys": sorted(extracted_keys),
     }
+
+
+def check_provenance_drawer_guard(repo_root: Path, ui_cfg: dict) -> list:
+    drawer_rel = ui_cfg.get("provenance_drawer_path")
+    pats = ui_cfg.get("forbidden_drawer_fallback_patterns", [])
+    if not drawer_rel or not pats:
+        return []
+    clean = strip_js_comments((repo_root / drawer_rel).read_text(encoding="utf-8"))
+    hits = [p for p in pats if re.search(p, clean, re.IGNORECASE)]
+    return [{"file": drawer_rel, "forbidden_patterns": hits}] if hits else []
