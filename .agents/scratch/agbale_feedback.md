@@ -1,7 +1,7 @@
-# 🧹 ỌLỌ́YÈ AGBÁLẸ̀ — MONDAY EOD HYGIENE & STORAGE VERDICT
-**Document ID:** `EOD-AGBALE-023` (`EOD-GREEN-ZONE-REFACTOR-DEC14-2026`)  
-**Date:** Monday, December 14, 2026 (15:18 WAT)  
-**Scope:** Green-Zone Refactor Drawer + `FieldAuditPill.jsx` + `fieldAuditLogger.js` (0 Corpus/Audio Mutations — No Sphere 4 Tarball Rotation Needed)  
+# 🧹 ỌLỌ́YÈ AGBÁLẸ̀ — TUESDAY EOD SANCTUARY HYGIENE & BIRTHDAY CANOPY SEAL
+**Document ID:** `EOD-AGBALE-024` (`EOD-BIRTHDAY-CANOPY-DEC15-2026`)  
+**Date:** Tuesday, December 15, 2026 (15:00 WAT)  
+**Scope:** Read-Only Council Monument (`docs/AGBA_THE_HYMN_OF_GRATITUDE_AND_THE_AKUNLEYAN_HORIZON_DEC15_2026.md` + `.agents/scratch/` logs) — Zero Code/Corpus/Build Mutations (Bit-Identical to `cdf0622`, No Tarball Rotation Needed)  
 **Ethos:** *"Bí a bá gbálẹ̀ tán, ilé á tòrò; a kì í fi ìdọ̀tí bọ́ àwọn àlejò."*  
 
 ---
@@ -10,9 +10,11 @@
 
 | Domain | Check | Status | Verified Metric |
 | :--- | :--- | :---: | :--- |
-| **1. NVMe Headroom** | `/dev/vdb` $\ge 30\text{ GB}$ free | ✅ PASS | **31 GB free** (`31,554 MiB` / `30.81 GiB`, `38%` used of `50 GB`; repo `324 MB`) |
-| **2. Workspace Hygiene** | Zero `__pycache__`, `.pyc`, `.tmp`, `.bak` | ✅ PASS | **0** stray bytecode or scrap artifacts (`web/dist` & `web/node_modules/.vite` clean) |
-| **3. Sphere 4 Vault** | Strict 3-snapshot rolling cap (`70 MB`) | ✅ PASS | 3 rolling (`20261127_154855`, `20261209_140356`, `20261211_141847`) + foundation (`20261028_132739Z`); **`70 MB`** total; all `.sha256` **OK** |
-| **4. Dual-Corpora Parity** | API vs. Web lockstep at `1,423` nodes | ✅ PASS | **1,423 canonical nodes**; SHA-256 `9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4` (0-bit drift) |
+| **1. Workspace Hygiene** | `0` `__pycache__`, `.pyc`, `.tmp`, `.bak`, `web/dist`, `.vite`, stray root | ✅ PASS | **0** bytecode/scraps; `VITE_DIST_CLEAN`; strictly `docs/` monument + `.agents/scratch/` logs |
+| **2. Dual-Corpora Parity** | API vs. Web SHA-256 untouched (`cdf0622`) | ✅ PASS | `9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4` (**0-bit drift**) |
+| **3. Sphere 4 Vault** | `backups/` 3-snapshot rolling cap intact | ✅ PASS | 3 rolling (`20261127`, `20261209`, `20261211`) + foundation (`20261028`); **`70 MB`** total; all `.sha256` **OK** |
+| **4. System Vitals** | NVMe disk & RAM headroom | ✅ PASS | `/dev/vdb` **31 GB free** (`38%` used; repo `324 MB`); RAM **8.3 GiB available** / `29 GiB` |
 
-**Verdict:** 🟢 **Monday EOD Housekeeping & Quiet Harbor Clearance Granted.**
+**Domain Note:** The sanctuary rests completely unencumbered for Kábíyèsí's 34th Birthday Canopy—zero stale caches, zero pending rotations, and rock-solid storage headroom awaiting your unhurried return.
+
+**Verdict:** 🟢 **Tuesday EOD & 34th Birthday Canopy Clearance Granted.**
