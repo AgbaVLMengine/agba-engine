@@ -1,41 +1,41 @@
-# 🧪 ỌLỌ́YÈ SÙÚRÙ — BLIND HOLDOUT FORENSIC TRIAGE (IPHONE `?field_audit=1` PASS #1)
-**Document ID:** `TRIAGE-SUURU-BLIND-HOLDOUT-20261215`  
+# 🧪 ỌLỌ́YÈ SÙÚRÙ — 34TH BIRTHDAY LIVE FIELD-AUDIT FORENSIC TRIAGE (`112` EVENTS)
+**Document ID:** `TRIAGE-SUURU-BIRTHDAY-FIELD-LOG-20261221`  
 **Target Path:** `.agents/scratch/suuru_feedback.md`  
-**Date:** Tuesday, December 15, 2026 (14:24 WAT)  
-**Mode:** Strictly Read-Only Dialogue Triage (Zero Code/Corpus Edits)  
-**Input:** Live iPhone `?field_audit=1` JSON (`7` events) + Kábíyèsí's Visual Holdout Catches (`alagba_of_ijesaland`, `sokun_of_lagos_onilegbale`, `oba_kosoko_of_lagos`)
+**Date:** Monday, December 21, 2026 (15:33 WAT)  
+**Mode:** Strictly Read-Only Forensic Triage (Zero Code/Corpus Edits)  
+**Telemetry Source:** [`.agents/scratch/birthday_field_audit_20261218.json`](file:///home/aruna_olanrewaju/agba-engine/.agents/scratch/birthday_field_audit_20261218.json) (`112` mobile events · `0` `is_zero_hit` · `10` `"Ọlá"` false fallbacks · `12` stalls `> 500 ms`)
 
 ---
 
-## 1. Why the Current 8-Gate Harness Missed These 3 Defects
+## 1. Smoking-Gun Root Causes (Verified Against Live Code & Corpus)
 
-| Blind Holdout Catch | Live Corpus Scope (Read-Only) | Exact QA Harness Blindspot |
-| :--- | :--- | :--- |
-| **(a) Stale Historical Name `"Ológun Kútì"`** | `2` Cat 2 nodes (`alagba_of_ijesaland`, `oba_ologun_kuti_of_lagos`) | `cat02_yo_rules.json` had no `deprecated_terms_map` rule class. Because `"Ológun Kútì"` carries full diacritics, `G2` treated it as valid and never swept cross-entity prose after Drawer 2's correction to `"Ológun Kútẹ̀rẹ̀"`. |
-| **(b) Bare ASCII `"Onilegbale"`** | `2` Cat 2 nodes (`sokun_of_lagos_onilegbale` title, `alagba_of_ijesaland` prose) | `G2` relied on a closed, hand-typed `bare_ascii_traps[]` list (65 words); `"Onilegbale"` was never manually listed, proving closed blacklists cannot scale. |
-| **(c) Under-Toned `"Kosọkọ"`** *(and `"Ṣokùn"` check)* | `3` Cat 2 nodes (`oba_kosoko_of_lagos`, `oba_of_lagos_eleko`, `oba_ologun_kuti_of_lagos`) | `"Kosọkọ"` has sub-dots (`ọ`) so it is neither bare ASCII nor non-NFC. `G2` lacked a **canonical-skeleton comparator** to catch *partially-diacritized* forms (`Kosọkọ` $\ne$ `Kòsọ́kọ́`). |
-| **(d) Raw Lowercase ASCII in Cell 5 Aliases** | All Batch 2B/2C cards (`alagba, alagba of ijesa, ...`) | Corpus `aliases[]` serves as a machine search index, yet `EntityBentoDeck.jsx:214` renders it verbatim to human readers. |
+### A. Silent `"Ọlá"` False-Positive Fallback + `860–1,257 ms` Stall (`10` Guest Queries)
+1. **Unconditional Parent Bonus ([`web/src/utils/localRankedSearch.js:60-62, 71`](file:///home/aruna_olanrewaju/agba-engine/web/src/utils/localRankedSearch.js#L60-L71))**: Every `is_parent === true` entity receives `score += 25` **even when lexical match is `0`**. Because `Ọlá` sits at **`corpus[0]`**, stable sort makes `Ọlá` win every `score = 25` tie.
+2. **Dead 1,200 ms Static-Mode API Timeout + Fake `0.992` ([`web/src/components/SearchTab.jsx:72-111`](file:///home/aruna_olanrewaju/agba-engine/web/src/components/SearchTab.jsx#L72-L111))**: Because `25 < 220`, `SearchTab.jsx` fires `fetch('/v6/retrieve/deep-context')` with a `1,200 ms` `AbortController` timeout (stalling `860–1,257 ms` on static Netlify). On abort, line 107 sees `localScored.length > 0` (always true!), stamps `fusion_score: 0.992` onto `Ọlá`, logs `is_zero_hit: false`, and makes the real zero-hit UI (line 134) **unreachable dead code**.
+3. **Personal Yorùbá Names Gap ([`onomasticDecomposer.js`](file:///home/aruna_olanrewaju/agba-engine/web/src/utils/onomasticDecomposer.js))**: Live Node check confirmed `decomposeYorubaName()` returns `null` for `Ayomi`, `Omogbolahan`, `Olamide`, and `Akin` (causing all 4 to fall into the `Ọlá` trap!), while properly returning `null` for non-Yorùbá `Raufu`, `Adamson`, `Amadioha`, `Corper`.
+- **Drawer A Fix Spec**: Guard `localRankedSearch.js:60` with `if (score > 0 && (...))`; skip `/v6/retrieve/deep-context` fetch when running static/no-API mode; expand `onomasticRegistry`/`onomasticAffixes` for core real-world names (`Ayọ̀mí`, `Ọmọgbọ́láhàn`, `Ọlámídé`, `Akín`).
 
----
+### B. English-to-Yorùbá Ranking Slip (`"Deity"` $\to$ `Adé Òrìṣà` Above `Òrìṣà`)
+- **`Adé Òrìṣà` (`idx=560`)** carries polluted singular alias `'deity'` (scoring `+980+`), while **`Òrìṣà` (`idx=987`)** only lists plural `'deities'`, `'divinity'`, `'god'` (missing singular `'deity'`).
+- **Drawer C Fix Spec**: Prune `'deity'` from `Adé Òrìṣà["aliases"]` (it is a royal crown, not a deity) and add `'deity'` to `Òrìṣà["aliases"]`.
 
-## 2. How to Sharpen Our Data-Blind QA Rule Packs (100% Culture-Agnostic in `scripts/qa/`)
-
-1. **Skeleton-Match Canonical Orthography Lock (Inside `G2` — Cures *Both* Partial Tones & Closed Lists)**:
-   - Declare a single `canonical_orthography[]` list in the JSON rule pack (e.g., `["Kòsọ́kọ́", "Ológun Kútẹ̀rẹ̀", "Onílégbàlẹ̀", ...]`).
-   - At runtime, `gate_checks.py` strips diacritics (`strip_accents(canon)`) to derive each word's ASCII skeleton, then flags **any occurrence in 14-Tier prose whose skeleton matches `strip_accents(canon)` unless it equals the exact `canon` string**.
-   - *Impact*: One entry automatically catches **all $2^n$ broken partial-tone permutations** (`Kosoko`, `Kosọkọ`, `Kòsọkọ`, `Kosọ́kọ`) across Yorùbá, Igbo, Vietnamese, Pinyin, or Fon with **zero culture-specific Python**.
-2. **`deprecated_terms_map` (Cross-Corpus Stale-History Guard Inside `G2`)**:
-   - Declare `{"retired_form": "canonical_replacement"}` in JSON (e.g., `"Ológun Kútì": "Ológun Kútẹ̀rẹ̀"`), scanning all titles + 14-Tier prose while exempting `aliases[]` (legacy search tokens). Guarantees 100% cross-corpus propagation of every historical ruling.
-3. **Unregistered Title Proper-Noun Advisory**:
-   - Flag capitalized bare-ASCII tokens inside `title` not present in the pack's `english_and_exempt_words[]` allowlist—catching brand-new `"Onilegbale"`-class omissions automatically before ingestion.
-4. **Display vs. Search Alias Separation**:
-   - Keep lowercase ASCII tokens strictly for search matching, and render only properly cased/diacritized `display_aliases` (or title-cased non-redundant cultural variants) in Cell 5.
+### C. Corpus & Audio Telemetry Catches
+1. **Bare-ASCII `Oogun` (`idx=1290`, Social Structure) vs. `Òògùn` (`idx=1291`, Herbal Medicine)**: Inheritance/family estate is **`Ogún`** (single `o`, Mid-High — confirmed by its own alias `'ogún ìdílé'`), not double-`o` `"Oogun"`, which falsely collides with `Òògùn` (medicine).
+2. **`audio_stem_played: null` Across All `112` Events**: [`MultiVoiceAcousticPlayer.jsx:112`](file:///home/aruna_olanrewaju/agba-engine/web/src/components/MultiVoiceAcousticPlayer.jsx#L112) *does* call `logFieldEvent` on `playPromise.then(...)`, so either guests never tapped Play during the loud party **or** `.catch()` / `onerror` failed silently without logging. Add `audio_tap_error` logging in `.catch()`/`onerror` to close that blindspot.
 
 ---
 
-## 3. Extra QA Signals Caught Inside the iPhone `?field_audit=1` Log
+## 2. First-Time User QA Regression Matrix (Data-Blind Suite Spec)
 
-- **⚡ `1,055 ms` Latency Spike on `"Alagba of Ijesha"`** *(vs. `10–25 ms` on the other 6 events)*: Anglicized `"sh"` (`Ijesha` vs `Ìjẹ̀ṣà`) likely missed fast local matching and waited on a network/fallback path. Add a **`> 250 ms` latency-outlier check** to our field-log replay script to expose `sh`/`ṣ` spelling-variant latency cliffs (`Ijesha`, `Oshogbo`, `Ashipa`).
-- **🔱 `"Asipa"` Fork Verified Live on iPhone**: Event #1 confirmed `fork_triggered: true` in `17 ms` (`fork_selected: null` worth verifying with `Àgbẹ̀dẹ` whether tapping a fork option logs `fork_selected` on the click event or as a new search event).
+Add declarative `scripts/data/qa_rules/first_time_user_matrix.json` verified offline at `0` tokens:
+1. **Honest Zero-Hit Gate**: `searchRankedCorpusWithScores(q, corpus)` MUST return `[]` (`is_zero_hit: true`, `< 50 ms`, zero `Ọlá` fallback) for `["Amadioha", "Corper", "Raufu", "Adamson", "__NONEXISTENT__"]`.
+2. **Main-Bar Personal Name Gate**: `Olamide`, `Omogbolahan`, `Ayomi`, `Akin` (+ 29 golden names) resolve cleanly via `Orúkọ Mi` without clashing with Sovereign Search or Fork; non-Yorùbá names (`Raufu`, `Adamson`) return `0` fabricated etymologies.
+3. **Live Rabbit-Hole Replay Gate**: Replay birthday chains (`Ifá → Àmọ̀lù Odù → Òfún Ọ̀ṣẹ́`; `Ọlọ́fin → Ọba Orhogbua → Aṣípa → Gàbàrò → Akínsẹ̀móyìn`; `Beads → Ìyùn`; `Deity → Òrìṣà`) asserting Top-1 accuracy `100%`, `0` parent loops, and `< 50 ms` latency.
 
-*Sùúrù l’èrè — The Blind Holdout Law just upgraded our QA engine from checking blacklists to enforcing mathematical canonical equivalence across every civilization.*
+---
+
+## 3. Extra QA Insights for Post-Birthday Drawers (A, B, C)
+- **Singular/Plural English Alias Parity Sweep**: Run a 0-token check across top English queries (`deity/deities`, `king/kings`, `crown/crowns`, `bead/beads`, `drum/drums`, `god/gods`) so singular and plural always resolve to the same Sovereign Parent.
+- **Autocorrect Bonus Win**: Notice `"401 tummies"` (Event #83) still matched `Òrìṣà (401 Irúnmọlẹ̀ Pantheon)` via token `"401"`—removing the dead `1,200 ms` API timeout speeds up exploratory/typo hits from `1,054 ms` to **`< 25 ms`** automatically.
+
+*Sùúrù l’èrè — One birthday party of real human curiosity just forged an unbreakable first-time-user shield!*
