@@ -156,7 +156,7 @@ export default function ChatTab({ apiBaseUrl }) {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'X-AGBA-API-KEY': 'agba_studio_dev_key_2026'
+          ...(import.meta.env.VITE_AGBA_API_KEY ? { 'X-AGBA-API-KEY': import.meta.env.VITE_AGBA_API_KEY } : {})
         },
         body: JSON.stringify({
           message: userMsg,

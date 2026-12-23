@@ -25,12 +25,13 @@ export function useCulturalTranslation(apiBaseUrl) {
     setDiacritizedOutput('');
 
     try {
+      const headers = {
+        'Content-Type': 'application/json',
+        ...(import.meta.env.VITE_AGBA_API_KEY ? { 'X-AGBA-API-KEY': import.meta.env.VITE_AGBA_API_KEY } : {})
+      };
       const res = await fetch(`${apiBaseUrl}/v6/translate/diacritize`, {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'X-AGBA-API-KEY': 'agba_studio_dev_key_2026'
-        },
+        headers,
         body: JSON.stringify({ text })
       });
 
@@ -54,12 +55,13 @@ export function useCulturalTranslation(apiBaseUrl) {
     setCulturalResult(null);
 
     try {
+      const headers = {
+        'Content-Type': 'application/json',
+        ...(import.meta.env.VITE_AGBA_API_KEY ? { 'X-AGBA-API-KEY': import.meta.env.VITE_AGBA_API_KEY } : {})
+      };
       const res = await fetch(`${apiBaseUrl}/v6/translate/cultural`, {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'X-AGBA-API-KEY': 'agba_studio_dev_key_2026'
-        },
+        headers,
         body: JSON.stringify({ text })
       });
 

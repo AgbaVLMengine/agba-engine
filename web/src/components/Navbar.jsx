@@ -53,21 +53,30 @@ export default function Navbar({ activeTab, setActiveTab }) {
             width: '34px',
             height: '34px',
             borderRadius: '9px',
-            background: 'linear-gradient(135deg, #d4af37 0%, #8c6710 100%)',
+            background: 'linear-gradient(135deg, #161d2e 0%, #090d16 100%)',
+            border: '1px solid rgba(212, 175, 55, 0.55)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            fontSize: '18px',
-            boxShadow: '0 4px 14px rgba(212, 175, 55, 0.35)'
+            boxShadow: '0 4px 14px rgba(212, 175, 55, 0.25)'
           }}>
-            👑
+            <svg width="26" height="26" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+              <circle cx="17" cy="17" r="12.5" stroke="#d4af37" strokeWidth="1.5" />
+              <circle cx="17" cy="17" r="8.2" stroke="#fbbf24" strokeWidth="1.2" strokeOpacity="0.85" />
+              <circle cx="17" cy="17" r="4.4" stroke="#f3e5ab" strokeWidth="1" strokeOpacity="0.7" />
+              <circle cx="17" cy="17" r="2.1" fill="#fef08a" />
+              <line x1="17" y1="2" x2="17" y2="5" stroke="#d4af37" strokeWidth="1.4" strokeLinecap="round" />
+              <line x1="17" y1="29" x2="17" y2="32" stroke="#d4af37" strokeWidth="1.4" strokeLinecap="round" />
+              <line x1="2" y1="17" x2="5" y2="17" stroke="#d4af37" strokeWidth="1.4" strokeLinecap="round" />
+              <line x1="29" y1="17" x2="32" y2="17" stroke="#d4af37" strokeWidth="1.4" strokeLinecap="round" />
+            </svg>
           </div>
           <div>
             <h1 className="font-royal text-gold" style={{ fontSize: '1.2rem', lineHeight: 1.1, fontWeight: 800 }}>
               ÀGBÀ ENGINE
             </h1>
             <p style={{ fontSize: '0.62rem', color: 'var(--text-muted)', letterSpacing: '0.06em', textTransform: 'uppercase' }}>
-              Sovereign Cultural Intelligence • v6.2.0
+              Global Heritage Search Engine
             </p>
           </div>
         </div>

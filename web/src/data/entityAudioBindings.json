@@ -1,0 +1,130 @@
+{
+  "Èjì Ogbè": [
+    {
+      "id": "odu_001_eji_ogbe_babalawo_intro",
+      "url": "/audio/odu_001_eji_ogbe_babalawo_intro.mp3",
+      "label": "Èjì Ogbè — Babaláwo Exoteric Introduction",
+      "category": "Babaláwo Oral Introduction • Ojú Odù Mẹ́rìndínlógún",
+      "duration_s": 16.49,
+      "provenance_rights": {
+        "custodian_id": "CUST-YO-IF-001",
+        "custodian_role": "babalawo_exoteric",
+        "consent_tier": "TIER_1_CUSTODIAL_STREAM_ONLY",
+        "ai_cloning_prohibited": true,
+        "royalty_weight_bps": 150
+      }
+    }
+  ],
+  "ODU_002_Ọ̀yẹ̀kú": [
+    {
+      "id": "odu_002_oyeku_meji_babalawo_intro",
+      "url": "/audio/odu_002_oyeku_meji_babalawo_intro.mp3",
+      "label": "Ọ̀yẹ̀kú Méjì — Babaláwo Exoteric Introduction",
+      "category": "Babaláwo Oral Introduction • Ojú Odù Mẹ́rìndínlógún",
+      "duration_s": 28.49,
+      "provenance_rights": {
+        "custodian_id": "CUST-YO-IF-001",
+        "custodian_role": "babalawo_exoteric",
+        "consent_tier": "TIER_1_CUSTODIAL_STREAM_ONLY",
+        "ai_cloning_prohibited": true,
+        "royalty_weight_bps": 150
+      }
+    }
+  ],
+  "ODU_003_Ìwòrì": [
+    {
+      "id": "odu_003_iwori_meji_babalawo_intro",
+      "url": "/audio/odu_003_iwori_meji_babalawo_intro.mp3",
+      "label": "Ìwòrì Méjì — Babaláwo Exoteric Introduction",
+      "category": "Babaláwo Oral Introduction • Ojú Odù Mẹ́rìndínlógún",
+      "duration_s": 27.91,
+      "provenance_rights": {
+        "custodian_id": "CUST-YO-IF-001",
+        "custodian_role": "babalawo_exoteric",
+        "consent_tier": "TIER_1_CUSTODIAL_STREAM_ONLY",
+        "ai_cloning_prohibited": true,
+        "royalty_weight_bps": 150
+      }
+    }
+  ],
+  "ODU_004_Òdí": [
+    {
+      "id": "odu_004_odi_meji_babalawo_intro",
+      "url": "/audio/odu_004_odi_meji_babalawo_intro.mp3",
+      "label": "Òdí Méjì — Babaláwo Exoteric Introduction",
+      "category": "Babaláwo Oral Introduction • Ojú Odù Mẹ́rìndínlógún",
+      "duration_s": 23.35,
+      "provenance_rights": {
+        "custodian_id": "CUST-YO-IF-001",
+        "custodian_role": "babalawo_exoteric",
+        "consent_tier": "TIER_1_CUSTODIAL_STREAM_ONLY",
+        "ai_cloning_prohibited": true,
+        "royalty_weight_bps": 150
+      }
+    }
+  ],
+  "ODU_005_Ìrosùn": [
+    {
+      "id": "odu_005_irosun_meji_babalawo_intro",
+      "url": "/audio/odu_005_irosun_meji_babalawo_intro.mp3",
+      "label": "Ìrosùn Méjì — Babaláwo Exoteric Introduction",
+      "category": "Babaláwo Oral Introduction • Ojú Odù Mẹ́rìndínlógún",
+      "duration_s": 24.12,
+      "provenance_rights": {
+        "custodian_id": "CUST-YO-IF-001",
+        "custodian_role": "babalawo_exoteric",
+        "consent_tier": "TIER_1_CUSTODIAL_STREAM_ONLY",
+        "ai_cloning_prohibited": true,
+        "royalty_weight_bps": 150
+      }
+    }
+  ],
+  "ODU_006_Ọ̀wọ́nrín": [
+    {
+      "id": "odu_006_owonrin_meji_babalawo_intro",
+      "url": "/audio/odu_006_owonrin_meji_babalawo_intro.mp3",
+      "label": "Ọ̀wọ́nrín Méjì — Babaláwo Exoteric Introduction",
+      "category": "Babaláwo Oral Introduction • Ojú Odù Mẹ́rìndínlógún",
+      "duration_s": 37.3,
+      "provenance_rights": {
+        "custodian_id": "CUST-YO-IF-001",
+        "custodian_role": "babalawo_exoteric",
+        "consent_tier": "TIER_1_CUSTODIAL_STREAM_ONLY",
+        "ai_cloning_prohibited": true,
+        "royalty_weight_bps": 150
+      }
+    }
+  ],
+  "ODU_007_Ọ̀bàrà": [
+    {
+      "id": "odu_007_obara_meji_babalawo_intro",
+      "url": "/audio/odu_007_obara_meji_babalawo_intro.mp3",
+      "label": "Ọ̀bàrà Méjì — Babaláwo Exoteric Introduction",
+      "category": "Babaláwo Oral Introduction • Ojú Odù Mẹ́rìndínlógún",
+      "duration_s": 27.34,
+      "provenance_rights": {
+        "custodian_id": "CUST-YO-IF-001",
+        "custodian_role": "babalawo_exoteric",
+        "consent_tier": "TIER_1_CUSTODIAL_STREAM_ONLY",
+        "ai_cloning_prohibited": true,
+        "royalty_weight_bps": 150
+      }
+    }
+  ],
+  "ODU_008_Ọ̀kànràn": [
+    {
+      "id": "odu_008_okanran_meji_babalawo_intro",
+      "url": "/audio/odu_008_okanran_meji_babalawo_intro.mp3",
+      "label": "Ọ̀kànràn Méjì — Babaláwo Exoteric Introduction",
+      "category": "Babaláwo Oral Introduction • Ojú Odù Mẹ́rìndínlógún",
+      "duration_s": 37.49,
+      "provenance_rights": {
+        "custodian_id": "CUST-YO-IF-001",
+        "custodian_role": "babalawo_exoteric",
+        "consent_tier": "TIER_1_CUSTODIAL_STREAM_ONLY",
+        "ai_cloning_prohibited": true,
+        "royalty_weight_bps": 150
+      }
+    }
+  ]
+}

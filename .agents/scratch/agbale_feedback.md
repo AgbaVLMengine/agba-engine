@@ -1,7 +1,7 @@
-# 🧹 ỌLỌ́YÈ AGBÁLẸ̀ — TUESDAY EOD SANCTUARY HYGIENE CHECK
-**Document ID:** `EOD-AGBALE-026` (`EOD-UPGRADE-HYGIENE-DEC22-2026`)  
-**Date:** Tuesday, December 22, 2026 (17:50 WAT)  
-**Scope:** Strictly Read-Only Council Dialogue (Only `.agents/scratch/` feedback logs updated; Zero Code/Corpus/Build Mutations — No Tarball Rotation Needed)  
+# 🧹 ỌLỌ́YÈ AGBÁLẸ̀ — WEDNESDAY EOD SANCTUARY HYGIENE & SPHERE 4 ROTATION VERDICT
+**Document ID:** `EOD-AGBALE-027` (`EOD-DRAWER-A-AUDIO-UI-DEC23-2026`)  
+**Date:** Wednesday, December 23, 2026 (14:55 WAT)  
+**Scope:** Drawer A (`web/src/` + 8 new metadata-stripped `.mp3` stems in `web/public/audio/` = `5.6 MB` across `87` stems), Host Upgrade Reclaim & Sphere 4 Cold Snapshot Rotation  
 **Ethos:** *"Bí a bá gbálẹ̀ tán, ilé á tòrò; a kì í fi ìdọ̀tí bọ́ àwọn àlejò."*  
 
 ---
@@ -10,11 +10,12 @@
 
 | Domain | Check | Status | Verified Metric |
 | :--- | :--- | :---: | :--- |
-| **1. Workspace Hygiene** | `0` `__pycache__`, `.pyc`, `.tmp`, `.bak`, `web/dist`, `.vite` | ✅ PASS | **0** bytecode/scraps; `VITE_DIST_CLEAN`; strictly `.agents/scratch/` logs |
-| **2. Dual-Corpora Parity** | API vs. Web SHA-256 untouched | ✅ PASS | `9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4` (**0-bit drift**) |
-| **3. Sphere 4 Vault** | `backups/` 3-snapshot rolling cap intact | ✅ PASS | 3 rolling (`20261127`, `20261209`, `20261211`) + foundation (`20261028`); **`70 MB`** total; all `.sha256` **OK** |
-| **4. System Vitals** | NVMe disk & RAM headroom | ✅ PASS | `/dev/vdb` **30 GB free** (`30,564 MiB`, `40%` used; repo `324 MB`); RAM **15 GiB available** / `29 GiB` |
+| **1. Workspace Hygiene** | `0` `__pycache__`, `.pyc`, `.tmp`, `.bak`, `web/dist`, `.vite`, `.wav`/`.flac` | ✅ PASS | **0** stray bytecode/scraps/lossless audio; `VITE_DIST_CLEAN`; `87` `.mp3` stems (`5.6 MB`, well under `10 MB` cap) |
+| **1b. Dual-Corpora Parity** | API vs. Web SHA-256 bit-identical | ✅ PASS | `9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4` (**0-bit drift**) |
+| **2. Sphere 4 Snapshot** | Mint `20261223` archive + rotate oldest | ✅ PASS | **`agba_engine_snapshot_20261223_145516.tar.gz`** (`26 MB`) — **OK** (`c9bd83731c70e9fa4fa701b42edf5e5344faf88fe8d9d6ec583fd851ec5f4262`); pruned `20261127_154855` |
+| **2b. Rolling Ring Cap** | 3-snapshot cap + permanent foundation | ✅ PASS | 3 rolling (`20261209`, `20261211`, `20261223`) + foundation (`20261028`); **`75 MB`** total; all `.sha256` **OK** |
+| **3. Fresh Vitals** | NVMe `/dev/vdb` & RAM after reclaim | ✅ PASS | `/dev/vdb` **30 GB free** (`30,622 MiB`, `40%` used; `+439 MiB` recovered since SOD; repo `331 MB`); RAM **15 GiB available** / `29 GiB` |
 
-**Host Reclaim Note (Deferred to Tomorrow):** `~/Antigravity.tar.gz` (`224 MB`) and `/opt/antigravity-hub-backup` from today's Antigravity upgrade temporarily account for the `~700 MB` dip (`31G -> 30G`); reclaiming them tomorrow once confirmed rock-solid will restore `/dev/vdb` to `~31+ GB` free (`38%` used).
+**Drive Mirror Target:** `backups/agba_engine_snapshot_20261223_145516.tar.gz` + `backups/agba_engine_snapshot_20261223_145516.sha256` $\rightarrow$ Google Drive `AgbaEngineBackups` (via ChromeOS Files app).
 
-**Verdict:** 🟢 **Tuesday EOD Housekeeping & Quiet Harbor Clearance Granted.**
+**Verdict:** 🟢 **Wednesday EOD Housekeeping & Sphere 4 Archive Clearance Granted.**

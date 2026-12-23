@@ -32,3 +32,32 @@ export function extractTonalContour(word) {
   }
   return tones.slice(0, 5);
 }
+
+const MINOR_WORDS = new Set(['of', 'the', 'and', 'to', 'in', 'for', 'at', 'by', 'on']);
+
+export function formatDisplayAliases(aliases = [], entityTitle = '') {
+  if (!Array.isArray(aliases) || aliases.length === 0) return 'Canonical primary nomenclature';
+  const baseTitleClean = stripAccents((entityTitle || '').replace(/\s*\([^)]*\)/g, '').trim());
+  const fullTitleClean = stripAccents(entityTitle || '').trim();
+  const byClean = new Map();
+
+  for (const raw of aliases) {
+    if (typeof raw !== 'string') continue;
+    const trimmed = raw.trim();
+    if (!trimmed) continue;
+    const clean = stripAccents(trimmed);
+    const isBareAscii = clean === normalizeNFC(trimmed);
+    if (isBareAscii && (clean === baseTitleClean || clean === fullTitleClean)) continue;
+    const prev = byClean.get(clean);
+    if (!prev || (!isBareAscii && stripAccents(prev) === normalizeNFC(prev))) {
+      byClean.set(clean, trimmed);
+    }
+  }
+
+  const formatted = Array.from(byClean.values()).map((a) => {
+    if (a !== a.toLowerCase()) return a;
+    return a.split(/\s+/).map((w, i) => (i > 0 && MINOR_WORDS.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
+  });
+
+  return formatted.length > 0 ? formatted.join(', ') : 'Canonical primary nomenclature';
+}

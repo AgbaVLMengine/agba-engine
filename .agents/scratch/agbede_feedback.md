@@ -1,56 +1,44 @@
-# ⚒️ ỌLỌ́YÈ ÀGBẸ̀DẸ — BINARY CHOICE LAW & GREEN-ZONE DRAWER A REFINEMENT
-**Document ID:** `CONSULT-AGBEDE-BINARY-HEARTH-20261222`  
+# ⚒️ ỌLỌ́YÈ ÀGBẸ̀DẸ — DRAWER A PLENARY EXECUTION REPORT (BINARY HEARTH, BRAND CREST, AUDIO CURE & ZERO-TRUST)
+**Document ID:** `EXEC-AGBEDE-DRAWER-A-PLENARY-20261223`  
 **Target Path:** `.agents/scratch/agbede_feedback.md`  
-**Date:** Tuesday, December 22, 2026 (17:08 WAT)  
-**Mode:** Strictly Read-Only UI/UX Refinement Dialogue (ZERO code edits, ZERO builds)  
+**Date:** Wednesday, December 23, 2026 (13:02 WAT)  
 **Agent Persona:** `Ọlọ́yè Àgbẹ̀dẹ` (`agbede-builder` — Master Craftsman & UI Architect)  
-**Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)
+**Aligned Clearances:** `ARCH-AUDIT-OYE-HARMONIZATION-20261222` · `SOD-SECURITY-CLEARANCE-DEC23-2026` · `FEEDBACK-AKEDE-BINARY-UX-20261222`  
+**Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)  
+**Status:** ✅ **ALL 6 UPGRADES COMPLETE & VERIFIED — 0 HARD VIOLATIONS, 0 WARNINGS**
 
 ---
 
-## 1. Ultra-Minimal Binary A/B Idle Hearth (`AarinimoSearchCore.jsx`: `323 → ~288 LOC` 🟢)
-Honoring Kábíyèsí's **Binary Choice Law**, the idle screen sheds 15+ competing buttons and presents **strictly two serene doorways**:
-- **Option A — The Search Hearth (Primary)**:
-  - Serene input capsule (`"Search Yorùbá heritage (e.g. Oba, Ade, Ogun)..."`) + **`Ṣàwárí`** button.
-  - **Tucked `Àmì` Power-User Trigger**: Replace the bulky `"Àmì Ohùn (15 Tone Beads) ▼"` pill below the bar with a compact, low-contrast **`Àmì`** button inside the right edge of the input capsule (collapsed by default). ASCII-first seekers see zero noise; tone-fluent scholars tap `Àmì` on demand.
-- **Option B — One Clear Secondary Doorway**:
-  - Remove the 11-chip `Curated Cultural Anchors` strip and the `Àwárí Àkànṣe (Discover)` button from idle view (`-30 LOC` clutter removed!).
-  - Render **one** clean doorway directly below the hearth: **`👤 Decode Your Yorùbá Name (Orúkọ Mi) →`** (activates `activeView = 'ORUKO_MI'`).
+## 1. Execution & LOC Matrix (Strict `web/src/` + `web/index.html` Boundary)
+
+| File Target | Before LOC | After LOC | Gate 2 Status |
+| :--- | :---: | :---: | :--- |
+| `web/index.html` | 18 | **18** | 🟢 Option 1 SVG favicon + `"Àgbà Engine — Global Heritage Search Engine"` |
+| `web/src/components/Navbar.jsx` | 216 | **225** | 🟢 34×34 Concentric Hearth Seal SVG + `"Global Heritage Search Engine"` |
+| `web/src/App.jsx` | 82 | **82** | 🟢 Footer: `"ÀGBÀ ENGINE • Stewarding the Living Memory of World Heritage"` |
+| `web/src/components/AarinimoSearchCore.jsx` | 323 | **237** (`-86`!) | 🟢 Binary A/B idle hearth, compact `Yorùbá ▾`, tucked `Àmì`, camelCase SVG, zero duplicate corpus import |
+| `web/src/components/SearchTab.jsx` | 272 | **245** (`-27`!) | 🟢 5-State Mutual Exclusion, submit-time `pendingFork`, `?id=`/`?entity=`/`?q=` deep links, zero dev key |
+| `web/src/components/ZeroHitCard.jsx` *(NEW)* | 0 | **49** | 🟢 Honest Zero-Hit card + 1-tap `Orúkọ Mi` bridge + Trail + Suggest Entry |
+| `web/src/components/EntityBentoDeck.jsx` | 293 | **263** (`-30`!) | 🟢 Duplicate bottom grid purged, formatted aliases, Depth ≥ 2 `← Back` pill |
+| `web/src/components/Tier14KnowledgeAccordion.jsx` | 49 | **70** | 🟢 Attached toggle header (preserves explicit `details?.<key>` syntax for G4) |
+| `web/src/components/MultiVoiceAcousticPlayer.jsx` | 219 | **240** | 🟢 Singleton `Audio` element, detach-before-src-clear, `playGenRef`, `Loading...`, `byEntity` index support |
+| `web/src/utils/localRankedSearch.js` | 80 | **109** | 🟢 `if (score > 0)` parent guard (cures silent `"Ọlá"`), hoisted RegEx, `sh → s` folding, deep-link helpers |
+| `web/src/utils/tonalContour.js` | 34 | **63** | 🟢 Added `formatDisplayAliases(aliases, entityTitle)` |
+| `web/src/components/FeedbackModal.jsx` | 254 | **254** | 🟢 Hardcoded dev key purged (`VITE_AGBA_API_KEY` optional) |
+| `web/src/hooks/useCulturalTranslation.js` | 92 | **94** | 🟢 Hardcoded dev keys purged (2 callsites) |
+| `web/src/components/ChatTab.jsx` | 310 | **310** ($\Delta=0$) | 🟢 1-line hardcoded dev key purge only |
+
+*Zero edits to `api/`, master corpora, or `scripts/qa/`. Zero remaining `'agba_studio_dev_key_2026'` anywhere in `web/src/`.*
 
 ---
 
-## 2. Production Standing Guardrails Built Cleanly Into Drawer A
-1. **(a) Double-Tap Locks + Singleton Mobile Audio (`MultiVoiceAcousticPlayer.jsx`, ~228 LOC 🟢)**:
-   - Retain synchronous `playLockRef` (`useRef`) double-tap lock on every stem tap, switch to **one persistent `Audio` element** in `audioRef`, detach `onended = null; onerror = null` **before** clearing `src` (curing the phantom error banner on `Ọba Onítìrẹ́`), add stale-instance guards, show `"Loading..."` during cold buffering, and strip raw `"Trimmed"` filename jargon.
-2. **(b) Actionable Zero-Hit & Zero `1,200 ms` Dead Timeout (`SearchTab.jsx` + `localRankedSearch.js` + `ZeroHitCard.jsx` ~32 LOC 🟢)**:
-   - Normalize Anglicized `sh → s` in `localRankedSearch.js` so `"Alagba of Ijesha"`, `"Oshun"`, `"Shango"` resolve locally in `< 5 ms`.
-   - Enforce a minimum relevance confidence floor (zero silent `"Ọlá"` fallback; zero `1,200 ms` Cloud Run timeout blocking strong local hits).
-   - Mount `<ZeroHitCard />` (~32 LOC) on `activeView === 'ZERO_HIT'`: clear message + 1-tap **`Try decoding "{q}" in Orúkọ Mi →`** (for 1–2 word name-like inputs) + **`Suggest This Entry`** (`FeedbackModal`).
-3. **(c) Shareable Entity Deep Links (`?q=...`) (`SearchTab.jsx`, ~6 LOC)**:
-   - On mount, read `new URLSearchParams(window.location.search).get('q')` (trimmed, `<= 120` chars, zero `dangerouslySetInnerHTML`) and auto-run `executeSearch` so shared WhatsApp links (`?q=Ọba+Onítìrẹ́`) open straight to the exact card.
-   - On entity resolve, sync URL via `window.history.replaceState` **preserving `?field_audit=1`** if active, plus an optional 1-tap `"Share"` copy button in Cell 1.
+## 2. Verification Results
+
+- **`cd web && npm run build`**: ✅ **PASSED in `949ms`** (1,945 modules transformed, 0 errors, identical CSS `12.21 kB` / `3.32 kB` gzip). Purged `web/dist` and `web/node_modules/.vite` immediately after build.
+- **`python3 -B scripts/qa/run_corpus_quality_gates.py --rules scripts/data/qa_rules/cat02_yo_rules.json --baseline`**: ✅ **`UI Cap: 6`**, **`UI_Provenance_Guard = 0 🟢`**, **`UI_Audio_Disk_Parity = 0 🟢`**, SHA-256 lockstep intact (`9fb4512e58061d78...`).
+- **`bash scripts/review.sh`**: ✅ **PASSED — `0 hard violations (0 warning(s))`**. Orphan Component Sentinel green.
 
 ---
 
-## 3. Verified Green-Zone LOC Matrix (100% Strictly `< 300 LOC` 🟢)
-
-| File Target | Current LOC | Projected LOC | Ceiling | Status |
-| :--- | :---: | :---: | :---: | :--- |
-| `web/src/components/AarinimoSearchCore.jsx` | 323 | **~288** (`-35`) | `< 300` | 🟢 **Enters Green Zone!** |
-| `web/src/components/SearchTab.jsx` | 272 | **~288** | `< 300` | 🟢 Green |
-| `web/src/components/ZeroHitCard.jsx` *(NEW)* | 0 | **~32** | `< 300` | 🟢 Green |
-| `web/src/components/EntityBentoDeck.jsx` | 293 | **~278** (`-15`) | `< 300` | 🟢 Green |
-| `web/src/components/Tier14KnowledgeAccordion.jsx` | 49 | **~66** | `< 300` | 🟢 Green |
-| `web/src/components/MultiVoiceAcousticPlayer.jsx` | 219 | **~228** | `< 300` | 🟢 Green |
-| `web/src/utils/tonalContour.js` | 34 | **~48** | `< 300` | 🟢 Green |
-| `web/src/utils/localRankedSearch.js` | 80 | **~84** | `< 300` | 🟢 Green |
-
----
-
-## 4. One Extra Subtraction to Make First-Load Even Simpler
-- **Collapse the 3 Locked Culture Pills (`Ẹ̀dó`, `Ìgbò`, `Akan`)**: On idle mobile screens, 3 of the 4 culture switcher pills above the hearth are locked dead-ends. Replacing them with a single compact `Yorùbá ▾` pill (expanding the future peer cultures only when tapped) removes 3 distracting non-functional buttons and keeps the screen 100% faithful to the Binary Choice Law.
-
----
-
-*Strictly read-only dialogue complete (0 code edits, 0 builds). Every touched file in Drawer A stays strictly `< 290 LOC` (🟢 Deep Green Zone). Sùúrù l’èrè!*  
+*Drawer A is forged, verified, and sealed at the anvil. Sùúrù l’èrè!*  
 — **`Ọlọ́yè Àgbẹ̀dẹ`** (`agbede-builder`)

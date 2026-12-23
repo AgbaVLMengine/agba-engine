@@ -40,7 +40,9 @@
     "G5_SubVariants_Sync": 0,
     "G6_Provenance_Hygiene": 67,
     "G7_Neutrality_Security": 0,
-    "G8_Alias_Collisions": 20
+    "G8_Alias_Collisions": 20,
+    "UI_Provenance_Guard": 0,
+    "UI_Audio_Disk_Parity": 0
   },
   "details": {
     "G1_UI_Slice_And_Graph": [
@@ -1997,6 +1999,8 @@
           "Ọ̀bẹ-Ẹran-Ọba"
         ]
       }
-    ]
+    ],
+    "UI_Provenance_Guard": [],
+    "UI_Audio_Disk_Parity": []
   }
 }

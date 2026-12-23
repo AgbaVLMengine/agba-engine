@@ -1,14 +1,21 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
+import { BookOpen, ChevronDown, ChevronUp } from 'lucide-react';
+import { formatDisplayAliases } from '../utils/tonalContour';
 
 export default function Tier14KnowledgeAccordion({
-  isOpen,
   topMatch,
   isParent,
   isVariant,
   parentTitleToDisplay,
   etymologyText
 }) {
-  if (!isOpen || !topMatch) return null;
+  const [isOpen, setIsOpen] = useState(false);
+
+  useEffect(() => {
+    setIsOpen(false);
+  }, [topMatch?.id, topMatch?.title]);
+
+  if (!topMatch) return null;
 
   // Preserve explicit details?.<key> property syntax (no destructuring) for ui_contract.py DETAIL_KEY_RX
   const tier14Items = [
@@ -16,7 +23,7 @@ export default function Tier14KnowledgeAccordion({
     ['2. Canonical Title (25-Letter Orthography)', topMatch.details?.title || topMatch.title, false],
     ['3. Sovereign Parent Classification', isParent ? 'Sovereign Parent Concept' : isVariant ? `Living Sub-Variant of ${parentTitleToDisplay}` : 'Autonomous Cultural Canon', false],
     ['4. Cultural Domain Category', topMatch.details?.category || topMatch.category, false],
-    ['5. Aliases & Cross-Dialect Variants', (topMatch.details?.aliases || []).join(', ') || 'Canonical primary nomenclature', false],
+    ['5. Aliases & Cross-Dialect Variants', formatDisplayAliases(topMatch.details?.aliases, topMatch.title), false],
     ['6. Primary Cultural Description', topMatch.details?.description, false],
     ['7. Historical Antiquity Timeline', topMatch.details?.historical_timeline || 'Deep antiquity tracing to classical Ilé-Ifẹ̀.', false],
     ['8. Etymology, Linguistics & Philosophy', etymologyText, false],
@@ -29,21 +36,35 @@ export default function Tier14KnowledgeAccordion({
   ];
 
   return (
-    <div className="glass-panel animate-fade-in" style={{ padding: '28px', marginBottom: '28px' }}>
-      <h3 className="font-royal text-gold" style={{ fontSize: '1.4rem', marginBottom: '8px' }}>
-        14-Tier Cultural Knowledge Graph Schema
-      </h3>
-      <p style={{ color: 'var(--text-secondary)', fontSize: '0.86rem', marginBottom: '20px' }}>
-        Standardized 14-Tier Cultural Knowledge Graph Metadata Schema.
-      </p>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '16px' }}>
-        {tier14Items.map(([label, val, isCode]) => (
-          <div key={label} style={{ background: 'rgba(0,0,0,0.3)', padding: '14px', borderRadius: '8px', border: '1px solid var(--border-subtle)' }}>
-            <strong style={{ color: 'var(--gold-light)' }}>{label}:</strong>
-            <p style={{ fontSize: '0.88rem', marginTop: '4px' }}>{isCode ? <code>{val}</code> : val}</p>
+    <div className="glass-panel" style={{ marginTop: '20px', marginBottom: '28px', borderRadius: '14px', border: '1px solid rgba(212, 175, 55, 0.25)', overflow: 'hidden' }}>
+      <button
+        type="button"
+        onClick={() => setIsOpen((v) => !v)}
+        aria-expanded={isOpen}
+        style={{ width: '100%', padding: '16px 22px', background: 'rgba(212, 175, 55, 0.08)', border: 'none', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px', cursor: 'pointer', textAlign: 'left', color: '#fbbf24' }}
+      >
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', fontWeight: 700, fontSize: '0.95rem' }}>
+          <BookOpen size={17} />
+          {isOpen ? 'Hide 14-Tier Knowledge Graph Schema' : 'Explore 14-Tier Knowledge Graph Schema'}
+        </span>
+        {isOpen ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
+      </button>
+
+      {isOpen && (
+        <div className="animate-fade-in" style={{ padding: '22px' }}>
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.84rem', marginBottom: '16px' }}>
+            Standardized 14-Tier Cultural Knowledge Graph Metadata Schema.
+          </p>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: '14px' }}>
+            {tier14Items.map(([label, val, isCode]) => (
+              <div key={label} style={{ background: 'rgba(0,0,0,0.3)', padding: '14px', borderRadius: '8px', border: '1px solid var(--border-subtle)' }}>
+                <strong style={{ color: 'var(--gold-light)' }}>{label}:</strong>
+                <p style={{ fontSize: '0.88rem', marginTop: '4px' }}>{isCode ? <code>{val}</code> : val}</p>
+              </div>
+            ))}
           </div>
-        ))}
-      </div>
+        </div>
+      )}
     </div>
   );
 }

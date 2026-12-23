@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import {
-  Sparkles, BookOpen, MapPin, Feather, Flag, ChevronDown, ChevronUp,
-  Shield, Volume2, GitBranch, Scroll, ArrowRight
+  Sparkles, MapPin, Feather, Flag,
+  Shield, GitBranch, Scroll, ArrowRight, ArrowLeft
 } from 'lucide-react';
 import AkosileProvenanceDrawer from './AkosileProvenanceDrawer';
 import LivingVariantConstellationGrid from './LivingVariantConstellationGrid';
@@ -10,7 +10,7 @@ import MultiVoiceAcousticPlayer from './MultiVoiceAcousticPlayer';
 import Tier14KnowledgeAccordion from './Tier14KnowledgeAccordion';
 import VerifiedRegaliaCell from './VerifiedRegaliaCell';
 import { getOntologicalClassification, ONTOLOGICAL_TIER } from '../utils/ontologyClassifier';
-import { stripAccents } from '../utils/tonalContour';
+import { stripAccents, formatDisplayAliases } from '../utils/tonalContour';
 
 export default function EntityBentoDeck({
   topMatch,
@@ -19,9 +19,10 @@ export default function EntityBentoDeck({
   relatedMatches,
   onBranchToRelative,
   onOpenFeedback,
-  masterCorpus = []
+  masterCorpus = [],
+  prevNode = null,
+  onRetracePrev = null
 }) {
-  const [tier14Open, setTier14Open] = useState(false);
   const [provenanceOpen, setProvenanceOpen] = useState(false);
 
   if (!topMatch) return null;
@@ -41,6 +42,17 @@ export default function EntityBentoDeck({
 
   return (
     <div className="animate-fade-in" style={{ marginBottom: '48px' }}>
+      {prevNode && onRetracePrev && (
+        <div style={{ marginBottom: '12px' }}>
+          <button
+            type="button"
+            onClick={() => onRetracePrev(prevNode.id)}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '6px 12px', borderRadius: '999px', background: 'rgba(15, 23, 42, 0.85)', border: '1px solid rgba(212, 175, 55, 0.35)', color: '#fbbf24', fontSize: '0.78rem', fontWeight: 700, cursor: 'pointer' }}
+          >
+            <ArrowLeft size={13} /> Back to {prevNode.title}
+          </button>
+        </div>
+      )}
       {topMatch.details?.onomastic_card && (
         <OrukoMiLineageRibbon card={topMatch.details.onomastic_card} />
       )}
@@ -87,13 +99,12 @@ export default function EntityBentoDeck({
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
             <button
               type="button"
-              onClick={() => setTier14Open(!tier14Open)}
+              onClick={() => setProvenanceOpen(true)}
               className="btn-gold"
               style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '9px 18px', borderRadius: '10px' }}
             >
-              <BookOpen size={16} />
-              {tier14Open ? 'Hide 14-Tier Schema' : 'Explore 14-Tier Knowledge Graph'}
-              {tier14Open ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
+              <Scroll size={15} />
+              Àkọsílẹ̀ Provenance
             </button>
 
             <button
@@ -104,16 +115,6 @@ export default function EntityBentoDeck({
             >
               <Flag size={15} />
               Audit / Report Correction
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setProvenanceOpen(true)}
-              className="btn-ghost"
-              style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '9px 16px', borderRadius: '10px', color: '#fbbf24', borderColor: 'rgba(251, 191, 36, 0.4)' }}
-            >
-              <Scroll size={15} />
-              Àkọsílẹ̀ Provenance
             </button>
           </div>
         </div>
@@ -159,7 +160,7 @@ export default function EntityBentoDeck({
             Morphemic Structure & Aliases
           </h4>
           <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)', marginBottom: '12px' }}>
-            <strong>Cross-Dialect Aliases:</strong> {(topMatch.details?.aliases || []).join(', ') || 'Primary sovereign title'}
+            <strong>Cross-Dialect Aliases:</strong> {formatDisplayAliases(topMatch.details?.aliases, topMatch.title)}
           </p>
           <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)', marginBottom: '8px' }}>
             <strong>Antiquity Timeline:</strong> {topMatch.details?.historical_timeline || 'Classical Ilé-Ifẹ̀ antiquity.'}
@@ -242,45 +243,14 @@ export default function EntityBentoDeck({
         />
       )}
 
-      {/* 14-TIER KNOWLEDGE GRAPH ACCORDION */}
+      {/* 14-TIER KNOWLEDGE GRAPH ACCORDION (ATTACHED TOGGLE HEADER) */}
       <Tier14KnowledgeAccordion
-        isOpen={tier14Open}
         topMatch={topMatch}
         isParent={isParent}
         isVariant={isVariant}
         parentTitleToDisplay={parentTitleToDisplay}
         etymologyText={etymologyText}
       />
-
-      {/* RELATED CONCEPTS & SUB-VARIANTS IN CORPUS */}
-      {relatedMatches.length > 0 && (
-        <div>
-          <h3 className="font-royal text-gold" style={{ fontSize: '1.35rem', marginBottom: '16px' }}>
-            Branch Deeper into the Rabbit Hole (Connected Relatives & Sub-Variants)
-          </h3>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '16px' }}>
-            {relatedMatches.map((item, idx) => (
-              <div
-                key={item.id || idx}
-                className="glass-panel"
-                style={{ padding: '18px', cursor: 'pointer', border: '1px solid var(--border-subtle)', transition: 'transform 0.2s ease, border-color 0.2s ease' }}
-                onClick={() => onBranchToRelative(item, 'Rabbit-Hole Branch')}
-              >
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '6px' }}>
-                  <h4 className="font-royal text-gold" style={{ fontSize: '1.1rem' }}>{item.title}</h4>
-                  <span className="badge-emerald" style={{ fontSize: '0.72rem' }}>+Vein Branch #{idx + 1}</span>
-                </div>
-                <p style={{ fontSize: '0.82rem', color: 'var(--gold-light)', marginBottom: '8px' }}>
-                  {item.category || 'General Heritage'}
-                </p>
-                <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)', lineHeight: 1.4 }}>
-                  {(item.description || item.details?.description || 'Authentic Yorùbá entity.').slice(0, 100)}...
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
 
       {/* AKOSILE ACADEMIC PROVENANCE DRAWER */}
       <AkosileProvenanceDrawer

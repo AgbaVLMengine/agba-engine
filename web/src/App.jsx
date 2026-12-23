@@ -72,7 +72,7 @@ export default function App() {
           </strong>
           {' '}•{' '}
           <span style={{ color: 'var(--text-secondary)' }}>
-            Cultural Intelligence Framework
+            Stewarding the Living Memory of World Heritage
           </span>
           <div><FieldAuditPill /></div>
         </div>
