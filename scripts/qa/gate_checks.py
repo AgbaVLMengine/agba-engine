@@ -65,30 +65,6 @@ def check_g1_relatives(nodes: list, idx: dict, ui_cap: int, cfg: dict) -> list:
     return hits
 
 
-def check_g2_diacritics(nodes: list, cfg: dict) -> list:
-    fields = [f for f in cfg.get("scan_fields", []) if f not in set(cfg.get("exempt_fields", []))]
-    traps = sorted(cfg.get("bare_ascii_traps", []), key=len, reverse=True)
-    trap_rx = re.compile(r"(?<!\w)(" + "|".join(re.escape(t) for t in traps) + r")(?!\w)") if traps else None
-    hits = []
-    for e in nodes:
-        found, meta = set(), []
-        for k in fields:
-            val = get_field(e, k)
-            raw = " ".join(str(x) for x in val) if isinstance(val, list) else str(val or "")
-            if not raw:
-                continue
-            nfc = unicodedata.normalize("NFC", raw)
-            if cfg.get("check_nfc", True) and raw != nfc:
-                meta.append(f"NON_NFC:{k}")
-            if cfg.get("check_invisible_chars", True) and INVISIBLE_RX.search(raw):
-                meta.append(f"INVISIBLE_CHAR:{k}")
-            if trap_rx:
-                found.update(trap_rx.findall(nfc))
-        if found or meta:
-            hits.append({"id": e["id"], "traps": sorted(found), "meta": meta})
-    return hits
-
-
 def check_g3_depth(nodes: list, cfg: dict) -> list:
     min_provs = cfg.get("min_proverbs", 3)
     floors = {k: v for k, v in cfg.items() if k != "min_proverbs"}

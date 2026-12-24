@@ -2791,3 +2791,71 @@ To avoid monolithic diffs or rushed copy-paste slop across 119 entities, `Ọl�
 | **G8_Alias_Collisions** | `28` | `20` | **All parent shadow-alias leaks purged**; `asipa` cleanly preserved for Drawer 3 Disambiguation Fork |
 
 *Drawer 2 Phase 2B Sealed & Ready for `Ọlọ́yè Sùúrù` Certification and Drawer 3 (`Ọlọ́yè Àgbẹ̀dẹ`). Àṣẹ!*
+
+
+---
+
+## 🏛️ SECTION 39: ARCHIVAL DIALOGUE — AUTHENTIC ÀWÓRÌ DISPERSAL, CONNECTING THE DOTS & LIVING ORAL CORROBORATION
+
+**Document ID:** `DIALOGUE-AROKIN-AWORI-DISPERSAL-AND-CONNECTING-THE-DOTS-20261224`  
+**Date:** Thursday, December 24, 2026 (14:26 WAT)  
+**Mode:** Strictly Read-Only Archival Dialogue & Context Inscription for `Ọlọ́yè Àgbà` (Zero Code/Corpus Mutations)  
+**Agent Persona:** `Ọlọ́yè Àrọ̀kìn` (`arokin-archivist` — Royal Chronicler & Corpus Custodian)  
+**Lead Architect & Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)  
+**Purpose:** Full archival context inscribed for `Ọlọ́yè Àgbà` to draft a dedicated commemorative Chronicle `.md` document acknowledging this dialogue and the **Connecting-the-Dots Standard**.
+
+---
+
+### 1. Kábíyèsí’s Sovereign Conscience & Corpus Bias Diagnosis
+
+Summoning `Ọlọ́yè Àrọ̀kìn` to examine the authentic dispersal of the Àwórì people from Ilé-Ifẹ̀ to Lagos, Kábíyèsí voiced a profound scholarly concern: even after Wave 1 removed his personal salutation from `oba_onitire_of_itire`, the corpus still felt subtly sentimental toward his own ancestral stool (`Ìtìrẹ́`)—and insisted that Àgbà Engine must give the world **unvarnished, balanced, authentic history with zero personal bias**.
+
+Read-only forensic inspection of `olofin_ogunfunminire` and `oba_onitire_of_itire` in `api/data/yoruba_corpus_1007_NORMALIZED.json` **100% vindicated Kábíyèsí’s instinct**:
+1. **`olofin_ogunfunminire` completely omitted `Ìṣẹ̀rí` (`Isheri-Olofin`)**—the universally attested primary dispersal cradle of the Àwórì on the River Ògùn.
+2. **`olofin_ogunfunminire` over-centered `Ìtìrẹ́-Ilé` and `Ọba Onítìrẹ́ of Ìtìrẹ́`** as the centerpiece of Ọlọ́fin’s entire migration (placing `oba_onitire_of_itire` at Relative Slot #1) while omitting primary and major sister Àwórì hubs (`Ìṣẹ̀rí`, `Ọ̀tà`, `Àdó-Odò` as an independent kingdom, `Ìgbẹ̀sà`, `Èbúté-Mẹ́tta`, `Ọ̀tọ̀`, `Ìkẹjà`, `Ìṣọ̀lọ̀`, `Òṣòdì`, `Òjò`).
+
+---
+
+### 2. Authentic 4-Stage Àwórì Dispersal & Verified Academic Sources
+
+#### The Four Corroborated Stages (Ilé-Ifẹ̀ $\to$ River Ògùn $\to$ Lagos)
+1. **Stage 1 — Ilé-Ifẹ̀ Departure & River Ògùn Corridor:** Guided by the charter tradition of **Ọlọ́fin Ògúnfúnminíre** and the floating earthen dish (*Àwo* $\to$ *"Àwo ti rì"* / **Àwórì**), migration tracked southwest down the **River Ògùn** (early halts near Olókèméjì / Òkè-Àtà / Abẹ́òkúta axis). Academic historians (Agiri & Barnes 1987; Kunle Lawal 1994) note this charter tradition unifies multiple historical waves of Ifẹ̀-derived and southwestern Yorùbá hunting, fishing, and wetland-farming groups between the 14th and 16th centuries.
+2. **Stage 2 — `Ìṣẹ̀rí` (`Isheri-Olofin`) as Primary Dispersal Hub (c. 15th Century):** Established on the lower River Ògùn as Ọlọ́fin’s first major permanent base and dispersal node across modern Ogun and Lagos States.
+3. **Stage 3 — Western/Inland Àwórì Kingdoms (`Ọ̀tà`, `Àdó-Odò`, `Ìgbẹ̀sà`) & `Ìtìrẹ́`’s True Historical Place:** `Ọ̀tà` (founded by sons/followers such as Oṣòlò and Eléídí Àtàlàbí), `Àdó-Odò`, and `Ìgbẹ̀sà` rose as major inland Àwórì polities. **`Ìtìrẹ́` (`Ọba Onítìrẹ́`)** sits authentically in the **secondary/tertiary expansion web** linking **Àdó-Odò (Ere Ward) / Ọ̀tà / mainland Lagos** (Mushin–Surulere axis) and coastal `Ìbàsà`—a genuine, documented first-class Àwórì crown, properly positioned as one respected stool among sister Àwórì kingdoms rather than the hub of Ọlọ́fin’s original route.
+4. **Stage 4 — Southern Lagoon Advance (`Èbúté-Mẹ́tta`, `Ọ̀tọ̀`, `Ìdò`, `Èkó` / Lagos Island):** Ọlọ́fin and his household (including his wife **Àjàíyé / Àjàyẹ́**) settled at `Èbúté-Mẹ́tta` and defensible `Ìdò Island` (where the dish sank near `Ìdò`/`Ìdúmọ̀tà`), apportioning coastal and mainland estates that birthed the **`Ìdèjò` White Cap landowners** (Arómirẹ́, Olóto, Ojọ́rà, Olúwa, Onírù, Elégùṣí, Olúmẹ̀gbọ́n, Oníkòyí, etc.) and sister mainland towns (`Ìkẹjà`, `Ìṣọ̀lọ̀`, `Òṣòdì`, `Òjò`, `Ìjànìkìn`, `Ìkòtún`, `Ìbàsà`, `Ìtìrẹ́`) *before* the c. 1600 Benin imperial phase (`Ọba Orhogbua` / `Aṣípa`).
+
+#### Verified Academic & Primary Bibliography
+- **Adefuye, Ade, Babatunde A. Agiri & Jide Osuntokun, eds. (1987).** *History of the Peoples of Lagos State.* Lagos: Lantern Books *(esp. B.A. Agiri & Sandra T. Barnes, "Lagos Before 1603"; E.A. Ajayi; K. Faluyi & O. Lawal on the Àwórì factor)*.
+- **Aderibigbe, A.B., ed. (1975).** *Lagos: The Development of an African City.* London: Longman *(Ch. 1: Early History of Lagos to c. 1850)*.
+- **Lawal, Kunle (1994 / 2004).** *Urban Transition in Africa: Aspects of Urbanization and Change in Lagos* & Àwórì–Ògù frontier studies.
+- **Losi, John B. (1914).** *History of Lagos* (*Ìtàn Èkó*, 1913). Lagos: Tika Tore Press.
+- **Law, Robin (1983).** *"Trade and Politics behind the Slave Coast: The Lagoon Traffic and the Rise of Lagos, 1500–1800."* *Journal of African History* 24(3): 321–348.
+- **Gbadamosi, T.G.O. (1978).** *The Growth of Islam Among the Yoruba, 1841–1908.* London: Longman *(contextualizing the intersection of Lagos/Àwórì royalty and early Chief Imams)*.
+- **National Archives, Ibadan (NAI) — Colonial Intelligence Reports:** J.H. Beeley (1933–34) *Intelligence Report on the Ikeja District* & Badagry/Àwórì District Reports.
+- **Cole, Patrick (1975)** *Modern and Traditional Elites in the Politics of Lagos*; **Lloyd, P.C. (1962)** *Yoruba Land Law*; **Elias, T.O. (1951)** *Nigerian Land Law and Custom*; **Tijani, Hakeem** on the Lagos–Àwórì frontier.
+
+---
+
+### 3. Living Oral Testimony: How the Dots Connected in the Aruna Onítìrẹ́ / Ọmọ́táṣe Family History *(Council Chronicle Context Only — Strictly Separate From Public Corpus Neutrality)*
+
+Reading the authentic Àwórì dispersal map caused Kábíyèsí to recognize how every thread of his father’s oral history of the **Aruna Onítìrẹ́ / Ọmọ́táṣe** family maps directly onto the historical Àwórì inter-town network:
+1. **Royal Upbringing & Islamic Leadership (`Ìgá Olúṣí` $\to$ `Ìtìrẹ́`):** Kábíyèsí’s paternal grandfather—one of the **first Chief Imams of Ìtìrẹ́**—grew up in **`Ìgá Olúṣí`** (historic aristocratic palace compound of `Ìsàlẹ̀ Èkó`), illustrating the lived bridge between Lagos Island chieftaincy courts, Àwórì royal houses, and classical Yorùbá Islamic scholarship.
+2. **Inter-Àwórì Royal Marriage (`Ìtìrẹ́` $\leftrightarrow$ `Ìṣọ̀lọ̀` $\leftrightarrow$ `Ìbàsà`):** His grandfather married the **daughter of the King (`Oloṣọ̀lọ̀`) of `Ìṣọ̀lọ̀`** (a neighboring Àwórì kingdom), while another marriage within the **Ọmọ́táṣe** lineage cemented direct kinship with **`Ìbàsà`**. Within Ìtìrẹ́, the `Ọmọ́táṣe` family has long been revered for its unbroken ties across Àwórì royalty.
+3. **Ancestral Àwórì Land Tenure & 20th-Century Urbanization (`Òṣòdì` & `Ìkẹjà`):**
+   - **Òṣòdì:** Acres of ancestral family land held in `Òṣòdì` (an Àwórì town adjacent to `Ìṣọ̀lọ̀` and `Ìtìrẹ́`) until government road construction cut through and demolished the property.
+   - **Ìkẹjà (an historic Àwórì town):** Ancestral family landholdings including: (a) a parcel leased by a Conoil filling station before eventual sale, (b) ancestral land linked to the Police College axis in Ìkẹjà, and (c) land leased to NEPA (later PHCN), where an attempted compulsory/uncompensated takeover was defeated in court, resulting in formal compensation to the family.
+
+*Archival Note for `Ọlọ́yè Àgbà`:* Every single node in this living oral testimony—**`Ìgá Olúṣí` (`Ìsàlẹ̀ Èkó`), `Ìtìrẹ́`, `Ìṣọ̀lọ̀`, `Òṣòdì`, `Ìkẹjà`, and `Ìbàsà`**—is an authentic Àwórì/Èkó settlement linked by royal intermarriage and customary landholding (*ọmọ onílẹ̀*). This testimony belongs permanently in our **Council Chronicle vault**, while the **public encyclopedia** remains strictly objective, humble, and free of creator self-reference.
+
+---
+
+### 4. The Sovereign Standard Decreed Today: *"Connecting the Dots — Authentically & Humbly"*
+
+> *"This is the standard I want us to give to the entire engine, where people see exactly how the dots connect. We owe it to the world to show exactly how the dots connect in the most authentic, humble way as possible."* — **Kábíyèsí, December 24, 2026**
+
+**Queued Archival Action (Held Until Kábíyèsí & `Ọlọ́yè Àgbà` Decree a Future Wave):**
+1. **Re-balance `olofin_ogunfunminire`** so it faithfully narrates `Ilé-Ifẹ̀` $\to$ `River Ògùn` $\to$ **`Ìṣẹ̀rí` (`Isheri-Olofin`)** $\to$ `Ọ̀tà`/`Àdó-Odò`/`Ìgbẹ̀sà` & `Èbúté-Mẹ́tta`/`Ọ̀tọ̀`/`Ìdò`/`Ìdèjò` (moving `idejo_white_cap_chiefs`, `oba_of_lagos_eleko`, `Odùduwà` ahead of `oba_onitire_of_itire`).
+2. **Keep `oba_onitire_of_itire` strictly neutral and accurate** as one documented Àwórì crown within the `Àdó-Odò` / `Ọ̀tà` / mainland Lagos network.
+3. **Expand Sister Àwórì Cradles in a Calm Future Wave** (`Olófin of Ìṣẹ̀rí`, `Ọlọ́tà of Ọ̀tà`, `Ọlọ́fin Àdìmúlà of Àdó-Odò`, `Olóto of Ọ̀tọ̀`, plus mainland Àwórì/Èkó links such as `Ìṣọ̀lọ̀`, `Ìkẹjà`, `Ìgá Olúṣí`) so every seeker worldwide can visually trace how the entire Àwórì–Lagos civilizational web connects—with zero ego and total historical fidelity.
+
+*Status: Inscribed in `.agents/scratch/arokin_feedback.md` for `Ọlọ́yè Àgbà` to draft the commemorative Chronicle `.md`. Zero code or corpus mutations executed. Sùúrù l’èrè!*

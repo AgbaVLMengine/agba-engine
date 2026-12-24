@@ -18,7 +18,6 @@ from scripts.qa.gate_checks import (
     build_corpus_indexes,
     check_audio_parity,
     check_g1_relatives,
-    check_g2_diacritics,
     check_g3_depth,
     check_g4_schema,
     check_g5_subvariants,
@@ -26,6 +25,7 @@ from scripts.qa.gate_checks import (
     check_g7_neutrality_security,
     check_g8_aliases,
 )
+from scripts.qa.linguistics_gates import check_g2_diacritics
 from scripts.qa.ui_contract import check_provenance_drawer_guard, extract_ui_contract
 
 

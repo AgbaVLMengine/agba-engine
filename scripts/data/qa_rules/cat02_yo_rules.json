@@ -58,19 +58,49 @@
     "exempt_fields": [
       "provenance_and_citations",
       "id",
-      "source_url"
+      "source_url",
+      "aliases"
     ],
+    "exempt_phrases": [
+      "Ogun State"
+    ],
+    "canonical_orthography": [
+      "Kòsọ́kọ́",
+      "Ológun Kútẹ̀rẹ̀",
+      "Ìlẹ̀kẹ̀",
+      "Gbẹ̀du",
+      "Kétu",
+      "Ìtìrẹ́-Ilé",
+      "Ìrẹtẹ̀",
+      "Mẹ́rìndínlógún",
+      "Onílégbàlẹ̀",
+      "Àwórì",
+      "Ògúnfúnminíre",
+      "Aṣípa",
+      "Gàbàrò",
+      "Akínsẹ̀móyìn",
+      "Dọ̀sùnmú",
+      "Ọ̀yẹ̀kàn",
+      "Akíolú"
+    ],
+    "deprecated_terms_map": {
+      "Ológun Kútì": "Ológun Kútẹ̀rẹ̀",
+      "Ologun Kuti": "Ológun Kútẹ̀rẹ̀",
+      "Méjìdínlógún": "Mẹ́rìndínlógún",
+      "Mejidinlogun": "Mẹ́rìndínlógún"
+    },
     "bare_ascii_traps": [
       "Awori", "Ado-Odo", "Ogunfunminire", "Asipa", "Gabaro", "Akinsemoyin",
       "Enu Owa", "Ologun Kutere", "Adele", "Eshinlokun", "Kosoko", "Dosunmu",
       "Oyekan", "Akiolu", "Alagba", "Idejo", "Akarigbere", "Ogalade", "Modile",
       "Akinsiku", "Iga Idunganran", "Erelu Kuti", "Oyo", "Ile-Ife", "Egba",
-      "Owu", "Ijebu", "Ijesa", "Oba", "Alaafin", "Ooni", "Basorun", "Ijoye",
-      "Oloye", "Kabiyesi", "Orisa", "Ifa", "Ogun", "Sango", "Osun",
-      "Olodumare", "Yoruba", "Eko", "Itire", "Ibasa", "Obere", "Sokun",
-      "Olotu", "Oluwo", "Oduduwa", "Oranmiyan", "Iwarefa", "Ogboni",
+      "Owu", "Ijebu", "Ijesa", "Oba", "Obas", "Alaafin", "Ooni", "Basorun",
+      "Ijoye", "Oloye", "Kabiyesi", "Orisa", "Ifa", "Ogun", "Sango", "Osun",
+      "Olodumare", "Yoruba", "Eko", "Itire", "Itire-Ile", "Ibasa", "Obere",
+      "Sokun", "Olotu", "Oluwo", "Oduduwa", "Oranmiyan", "Iwarefa", "Ogboni",
       "Egungun", "Aare", "Kakanfo", "Ibadan", "Akure", "Ogbomoso", "Owo",
-      "Osogbo", "Ede", "Offa", "Remo", "Ife"
+      "Osogbo", "Ede", "Offa", "Remo", "Ife", "Gbedu", "Oro", "Ketu",
+      "Onilegbale"
     ],
     "check_nfc": true,
     "check_invisible_chars": true
@@ -91,6 +121,7 @@
     "banned_neutrality_patterns": [
       "honoring Kábíyèsí",
       "Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n",
+      "Royal\\s+Father",
       "Aruna\\s+Olanrewaju",
       "Lead\\s+Architect",
       "Àgbà\\s+Engine",

@@ -1,0 +1,21 @@
+{
+  "zero_hit": [],
+  "sh_hits": [],
+  "alias_parity": [
+    {
+      "query": "Deity",
+      "expected": "Òrìṣà",
+      "got": "Adé Òrìṣà",
+      "ms": 8
+    }
+  ],
+  "rabbit_hops": [],
+  "standalone_shadowing": [
+    {
+      "query": "Iyun",
+      "expected_standalone": "Ìyùn",
+      "shadowed_by_parent": "Ìlèkè",
+      "synthesized_variant": "Ìyùn"
+    }
+  ]
+}

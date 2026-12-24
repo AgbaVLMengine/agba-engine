@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "matrix_id": "FIRST_TIME_USER_AND_SHADOWING_MATRIX_V1",
+  "culture_iso": "yo",
+  "corpus_path": "web/src/data/yoruba_master_corpus.json",
+  "max_local_latency_ms": 50,
+  "honest_zero_hit_queries": [
+    "Amadioha",
+    "Corper",
+    "Raufu",
+    "Adamson",
+    "__NONEXISTENT__"
+  ],
+  "anglicized_sh_queries": [
+    {"query": "Alagba of Ijesha", "expected_id": "alagba_of_ijesaland"},
+    {"query": "Oshun", "expected_id": "CORPUS_OSUN_001"},
+    {"query": "Shango", "expected_id": "CORPUS_SANGO_COSMIC_001"}
+  ],
+  "english_alias_parity": [
+    {"query": "Deity", "expected_id": "Òrìṣà"},
+    {"query": "Deities", "expected_id": "Òrìṣà"},
+    {"query": "God", "expected_id": "Òrìṣà"},
+    {"query": "Kings", "expected_id": "Ọba"},
+    {"query": "Crown", "expected_id": "Adé"},
+    {"query": "Beads", "expected_id": "Ìlèkè"}
+  ],
+  "rabbit_hole_hops": [
+    {"query": "Ifa", "expected_id": "Ifá"},
+    {"query": "Àmọ̀lù Odù", "expected_id": "Amolu_Odu"},
+    {"query": "Òfún Ọ̀ṣẹ́", "expected_id": "ODU_256_Òfún_Ọ̀ṣẹ́"},
+    {"query": "Olofin", "expected_id": "olofin_ogunfunminire"},
+    {"query": "Oba Orhogbua", "expected_id": "oba_orhogbua_of_benin"},
+    {"query": "Akinsemoyin", "expected_id": "oba_akinsemoyin_of_lagos"},
+    {"query": "Ologun Kutere", "expected_id": "oba_ologun_kuti_of_lagos"}
+  ],
+  "standalone_shadowing_probes": [
+    {"query": "Iyun", "expected_standalone_id": "Ìyùn"},
+    {"query": "Èjì Ogbè", "expected_standalone_id": "Èjì Ogbè"},
+    {"query": "Fìlà Abetí Ajá", "expected_standalone_id": "Fìlà Abetí Ajá"}
+  ]
+}
