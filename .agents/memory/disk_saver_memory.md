@@ -496,3 +496,4 @@
 | **2026-12-09 13:04 UTC** | EOD-AGBALE-021: Wednesday EOD Hygiene & Sphere 4 Rotation (Dec 09 — Drawer 2 Wave 1, 1,423 Nodes, Snapshot 140356) | 0 MB | 31G available | 🟢 Nominal |
 | **2026-12-11 13:19 UTC** | EOD-AGBALE-022: Friday EOD Hygiene & Sphere 4 Rotation (Dec 11 — Drawer 3, 79 MP3 Stems, Snapshot 141847) | 0 MB | 31G available | 🟢 Nominal |
 | **2026-12-14 14:18 UTC** | EOD-AGBALE-023: Monday EOD Hygiene & Storage Sweep (Dec 14 — Green-Zone Refactor + FieldAuditPill, 0 Corpus/Audio Mutations) | 0 MB | 31G available | 🟢 Nominal |
+| **2026-12-28 19:30 UTC** | Scheduled Storage Sentinel Sweep | 0 MB | 15G available | 🟢 Nominal |

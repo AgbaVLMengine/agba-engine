@@ -2913,3 +2913,17 @@
   3. **Zero-Harm Invariant Verified**: All user source code, canonical corpora, Qdrant vectors, and Chrome user profile credentials/bookmarks/cookies remained untouched.
   4. **Memory Synchronization**: Logged sweep entry (`2026-12-07 19:36 UTC`) to [`memory/disk_saver_memory.md`](file:///home/aruna_olanrewaju/agba-engine/memory/disk_saver_memory.md) and synced to [`.agents/memory/disk_saver_memory.md`](file:///home/aruna_olanrewaju/agba-engine/.agents/memory/disk_saver_memory.md) and the Shared Brain via [`scripts/sync-brain.sh`](file:///home/aruna_olanrewaju/agba-engine/scripts/sync-brain.sh).
 - **Verification**: ✅ **NOMINAL — 15 GB HEADROOM SECURED / 0 HARD VIOLATIONS / SHARED BRAIN SYNCHRONIZED**.
+
+---
+
+### Checkpoint 147 — 2026-12-28 (`CHECKPOINT-AGBALE-STORAGE-SWEEP-147`)
+- **Domain**: Scheduled Storage Headroom Audit, Safe Cache Purge & Sanctuary Hygiene
+- **Agent Persona**: `Ọlọ́yè Agbálẹ̀` (`disk-saver`)
+- **Supervising Architect**: `Ọlọ́yè Àgbà` (`agba-pa-architect`)
+- **Lead Architect**: Kábíyèsí Àrùnà Ọlànrewájú Kábírù (**Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n**)
+- **Key Deliverables**:
+  1. **Storage Headroom Audit (`df -h / /home/aruna_olanrewaju /tmp`)**: Confirmed `15G` available (`15,467,464` 1K-blocks) on `/` and `/home/aruna_olanrewaju` (`0%` used), and `15G` available (`7.6M` used, `1%`) on `/tmp` (`tmpfs`), safely above the `2.0 GB` (`2,097,152` KB) emergency alert floor.
+  2. **Safe Cache & Debris Purge**: Executed [`scripts/reclaim_disk.sh`](file:///home/aruna_olanrewaju/agba-engine/scripts/reclaim_disk.sh) (`Scheduled Storage Sentinel Sweep`): checked Chrome cache path (`/home/aruna_olanrewaju/.cache/google-chrome/Default` not present in environment), cleared developer package caches (`~/.cache/pip`, `~/.npm/_cacache`), pruned `/tmp` files older than 48h, vacuumed system journal logs, compacted Git objects (`git gc --quiet`), and cleared transient Vite/Python bytecode caches (`web/.vite`, `__pycache__`, scratch mirrors). Reclaimed space: `0 MB`; post-cleanup headroom: `15G` available.
+  3. **Zero-Harm Invariant Verified**: All user source code, canonical corpora, Qdrant vectors, and Chrome user profile credentials/bookmarks/cookies remained untouched.
+  4. **Memory Synchronization**: Logged sweep entry (`2026-12-28 19:30 UTC`) to [`memory/disk_saver_memory.md`](file:///home/aruna_olanrewaju/agba-engine/memory/disk_saver_memory.md) and synced to [`.agents/memory/disk_saver_memory.md`](file:///home/aruna_olanrewaju/agba-engine/.agents/memory/disk_saver_memory.md) and the Shared Brain via [`scripts/sync-brain.sh`](file:///home/aruna_olanrewaju/agba-engine/scripts/sync-brain.sh).
+- **Verification**: ✅ **NOMINAL — 15 GB HEADROOM SECURED / 0 HARD VIOLATIONS / SHARED BRAIN SYNCHRONIZED**.
