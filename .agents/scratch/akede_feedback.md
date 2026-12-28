@@ -1,68 +1,59 @@
-# ỌLỌ́YÈ AKÉDE — BINARY CHOICE UX COPY, HONEST ZERO-HIT & MICRO-COPY HARMONY
-**Document ID:** `FEEDBACK-AKEDE-BINARY-UX-20261222`  
+# ỌLỌ́YÈ AKÉDE — NORTH-STAR CHARTER, DA SILVA FIELD-TEST UX DIAGNOSIS & TOMORROW'S UI RENAME TABLE
+**Document ID:** `FEEDBACK-AKEDE-CHARTER-UX-20261228`  
 **Target Path:** `.agents/scratch/akede_feedback.md`  
-**Date:** Tuesday, December 22, 2026  
+**Date:** Monday, December 28, 2026  
 **Seat:** #9 — `Ọlọ́yè Akéde` (`akede-herald`, Royal Herald & Cultural Storyteller)  
 **To:** **Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe** & `Ọlọ́yè Àgbà`  
-**Scope:** Strictly Read-Only UX-Copy & Brand Dialogue (Zero Code Edits)
+**Scope:** Strictly Read-Only Editorial & UX-Copy Counsel (Zero Code Edits)
 
 ---
 
-## 0. Brand Crest Ratification Logged
-Option 1 (`Àárín Ìmọ̀` Concentric Hearth SVG + `Global Heritage Search Engine` + `ÀGBÀ ENGINE • Stewarding the Living Memory of World Heritage`) is honored and locked for Drawer A.
+## PART 1: NORTH-STAR CHARTER (`docs/AGBA_MISSION_AND_SOUL_CHARTER.md` INPUTS)
+
+### One-Sentence Mission Statement
+> **"Àgbà Engine is a free global heritage search engine that connects the living dots of human civilization—uniting modern precision with elder-verified memory so the true story of every people endures for generations."**
+
+### The Four Timeless Pillars
+
+1. **The Living Vessel Principle**  
+   Automation guards precision, consistency, and scale—never the human spirit. Only living elders, cultural custodians, and unbroken communities carry the breath, tone, and ancestral love that make heritage alive. Copycats can clone code in an afternoon, but no machine can replicate patience, reverence, and the living voice of a people.
+
+2. **The Connecting-the-Dots Standard**  
+   Human heritage does not live in isolated dictionary entries; every crown, proverb, drum, plant, and name belongs to a wider constellation of meaning. Àgbà Engine humbly reveals how civilizational dots truly connect across language, history, and geography without ego or Western flattening. We do not claim to own wisdom—we simply clear the dust so seekers can trace the lineage for themselves.
+
+3. **The 99% Free / 1% Gated Custodian Royalty Covenant**  
+   Public cultural learning remains 100% free forever for every student, diaspora youth, and seeker on Earth—without paywalls, ads, or extractive algorithms. The remaining 1%—high-throughput institutional APIs, museum integrations, and licensed research pipelines—funds fair royalties for living elders, ongoing stewardship, and a perpetual sanctuary. Commerce serves preservation, never the other way around.
+
+4. **Sacred Primacy & Anti-Cloning Protection**  
+   Software perpetually bows before consecrated ancestral wisdom; Àgbà Engine is never a "digital Ọpọ́n Ifá," and initiatory *Awo* secrets remain strictly outside our archives. Every elder voice and living acoustic stem is shielded against unauthorized AI voice cloning, commercial extraction, and synthetic mimicry. Dignity and consent are not compliance checkboxes—they are the foundation of our covenant.
 
 ---
 
-## 1. Exact Binary A/B Wording for the Idle Hearth
+## PART 2: FIELD-TEST DIAGNOSIS (AUNTIE YẸMÍ & DA SILVA FAMILY PARTY)
 
-The idle screen should present **strictly two paths**—zero competing chip clouds, zero visible mode toggles:
+**What Happened**: A first-time mobile visitor hesitated on the old UI, then typed a natural sentence (`"Look for old artist song from the 90s"`). The engine brilliantly bridged it to **`Orin`** (`0.992`), yet Kábíyèsí still had to manually guide him to scroll down to discover the **Cultural Variants** of `Orin`.
 
-- **Option A — Primary Search Bar (ASCII-First, Zero Friction)**
-  - **Placeholder**: `Search any heritage word, name, or tradition (e.g., Ade, Iyan, Sango)...`
-  - **Action Button**: `Search`
-  - **Micro-Reassurance (1 whisper line below input)**: `Type naturally in plain letters — tone marks optional.`
-  - *Progressive Disclosure*: Tuck the `Àmì Ohùn` keyboard behind a quiet `À` icon inside the input edge so scholars have it on tap while first-time ASCII users feel zero intimidation.
-  - *Why `Orúkọ Mi` stays inside Option A*: Typing any name (`Yetunde`, `Oyegunle`) automatically triggers the Golden Lineage Ribbon—no separate mode switch needed.
-
-- **Option B — The Single Guided Doorway (Rabbit-Hole Entry)**
-  - **Label**: `Not sure where to start?` → Button: **`Explore a Living Trail →`**
-  - *Why Curated Trail beats `Orúkọ Mi` for Option B*: Non-Yorùbá seekers, journalists, and curious diaspora youth often don't have a specific name in mind. One click on **`Explore a Living Trail →`** drops them directly into Àgbà Engine's signature Rabbit Hole with zero typing.
+### Four Missing UX Signposts Causing First-Time Hesitation
+1. **No 2-Second Human Orientation**: Without one plain sentence above the input (*"Discover the roots, sounds, and living connections of world heritage"*), first-timers don't know whether this is Google, a dictionary, or a scholar-only tool.
+2. **Search Box Competes With Visual Noise**: On mobile, the decorative SVG, canon switcher, and chip cloud dilute the primary action. Enforcing Kábíyèsí's **Binary Choice Law** fixes this: **Option A** (a crisp, unmistakable search input with placeholder `Try "Orin", "Ade", "Iyan", or ask in plain English...`) and **Option B** (one single button: **`Explore a Living Trail →`**).
+3. **Embrace Sentence Queries With a 1-Line Bridge Banner**: Everyday humans type sentences, not database keys—and the engine already handled it! When a multi-word query maps to a root entity, display a warm bridge right above the top card:  
+   > *`Connected your search to:`* **`Orin`** *(Auditory Arts, Music, Drums & Chants)*
+4. **Rabbit-Hole Magic Is Hidden Below the Fold**: Never rely on Kábíyèsí standing beside a user to say *"scroll down."* Add one clickable pill at the top of the result card: **`↓ Explore Living Variants & Connections`** (smooth-scrolls straight into the Cultural Variants & Rabbit Hole).
 
 ---
 
-## 2. Honest Zero-Hit Copy ("Actionable Errors")
+## PART 3: FINAL UI RENAME TABLE FOR ÀGBẸ̀DẸ'S FRONTEND DRAWER TOMORROW
 
-Never silently fall back to `Ọlá`. Turning an uncataloged query into an honest, dignified 2-line response builds immediate scholarly trust:
-
-- **General / Peer-Culture Out-of-Corpus (e.g., `"Amadioha"`):**
-  > **`"Amadioha"` is not yet inscribed in this archive.**  
-  > *We steward world heritage one elder-verified canon at a time — **[Suggest this entry]** or **[Explore a Living Trail]**.*
-
-- **Uncataloged Personal Name (e.g., `"Olamide"` when not yet mapped):**
-  > **We haven't yet mapped the full lineage of `"Olamide"`.**  
-  > *Our archivists verify every name by hand rather than guessing — **[Request this name]** or explore a root like **`Ola`** or **`Ade`**.*
-
----
-
-## 3. Future Micro-Copy Harmony (`Navbar.jsx` Polish Drawer)
-
-| Current Label (`Navbar.jsx`) | Recommended Museum-Grade Label | Why It Improves Clarity |
+| Current UI Copy (`Navbar.jsx`) | Recommended Museum-Grade Copy | Rationale |
 | :--- | :--- | :--- |
-| `Sovereign Search` | **`Search`** *(or `Heritage Search`)* | Instant, ego-free global comprehension. |
-| `Ọgbọ́n (Intelligence)` + `Synthesis Core` | **`Ask Ọgbọ́n`** *(badge: `Guided Q&A`, or omit badge)* | Replaces cold AI-SaaS jargon with warm elder-guided inquiry. |
-| `Diacritize & Translate` | **`Tone & Translate`** | Everyday users understand *Tone*; few know *Diacritize*. |
-| `Museum Regalia` | **`Archive Gallery`** | Scales cleanly from Yorùbá regalia to all world cultures under Mandate A. |
-| `HITL Review` + `Protected` | **`Curator Desk`** *(badge: `Council`)* | Retires opaque ML acronym (`HITL`) in favor of dignified museum stewardship. |
-| `Architecture` | **`How It Works`** *(or keep `Architecture`)* | Welcomes both everyday seekers and grant/technical reviewers. |
-
----
-
-## 4. Extra Voice Insights for Effortless First-Time ASCII Discovery
-
-1. **Gentle ASCII-to-Diacritic Mirroring**: When a user searches `sango` or `iyan`, display a quiet confirmation above the result card: *`Matched "sango" → Ṣàngó (tone marks restored)`*. This teaches diacritics organically without ever blocking or scolding bare-ASCII typing.
-2. **Retire the Blood-Drop Emoji (`🩸`) in `AarinimoSearchCore.jsx:303`**: Removing the idle anchor cloud cleanly retires `🩸 Curated Cultural Anchors`, avoiding unintended Western visual misreadings next to African heritage.
-3. **Warm the Locked Peer-Culture Notice (`AarinimoSearchCore.jsx:37`)**: Replace *"Sequential 14-Tier Ingestion Pending"* with: *`[Culture] Heritage is currently in archival stewardship — opening soon under the same elder-verified standard.`*
+| `ÀGBÀ ENGINE` / `Global Heritage Search Engine` | **Keep as Ratified** | Timeless, instant global comprehension. |
+| `Sovereign Search` | **`Search`** | Cleanest, zero-jargon primary anchor on mobile & desktop. |
+| `Ọgbọ́n (Intelligence)` + `Synthesis Core` | **`Ask Ọgbọ́n`** *(badge: `Guide`, or omit badge)* | Retires sci-fi/corporate AI jargon for warm elder-guided inquiry. |
+| `Diacritize & Translate` | **`Tone & Translate`** | Everyday seekers immediately grasp *Tone*; few know *Diacritize*. |
+| `Museum Regalia` | **`Archive Gallery`** | Scales cleanly beyond royal regalia to all world cultures. |
+| `HITL Review` + `Protected` | **`Curator Desk`** *(badge: `Council`)* | Retires ML acronym (`HITL`); consider moving to footer later so public visitors aren't distracted by an internal admin tab. |
+| `Architecture` | **`How It Works`** | Inviting to everyday visitors, press, and grantmakers alike. |
 
 ---
 *Submitted in strict read-only counsel by `Ọlọ́yè Akéde` (`akede-herald`).*  
-*Happy belated 34th Birthday, Kábíyèsí! Kí iná ààrò ìmọ̀ má ṣe kú láéláé!* 🎺🏛️
+*Àṣẹ! Kí iná ààrò ìmọ̀ má ṣe kú láéláé!* 🎺🏛️

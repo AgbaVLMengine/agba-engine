@@ -1,8 +1,7 @@
-# 🧹 ỌLỌ́YÈ AGBÁLẸ̀ — THURSDAY EOD & LONG-WEEKEND SANCTUARY HYGIENE SEAL
-**Document ID:** `EOD-AGBALE-028` (`EOD-LONG-WEEKEND-SEAL-DEC24-2026`)  
-**Date:** Thursday, December 24, 2026 (15:53 WAT)  
-**Scope:** Drawer B (`scripts/qa/` + `scripts/data/qa_rules/` ONLY, `python3 -B`) + `docs/` Chronicle — Corpus & UI Bit-Identical to `20261223_145516` (No Tarball Rotation Needed)  
-**Rest Window:** Friday Dec 25 – Sunday Dec 27, 2026  
+# 🧹 ỌLỌ́YÈ AGBÁLẸ̀ — MONDAY EOD HYGIENE & SPHERE 4 ROTATION VERDICT
+**Document ID:** `EOD-AGBALE-029` (`EOD-DRAWER-C-PHASE1B-DEC28-2026`)  
+**Date:** Monday, December 28, 2026 (14:28 WAT)  
+**Scope:** Drawer C Phase 1B Global Corpus Upgrade (`bc624847...`, `web/` built in `961 ms` & purged) + Sphere 4 Cold Snapshot Rotation  
 **Ethos:** *"Bí a bá gbálẹ̀ tán, ilé á tòrò; a kì í fi ìdọ̀tí bọ́ àwọn àlejò."*  
 
 ---
@@ -11,9 +10,12 @@
 
 | Domain | Check | Status | Verified Metric |
 | :--- | :--- | :---: | :--- |
-| **1. Workspace Hygiene** | `0` `__pycache__`, `.pyc`, `.tmp`, `.bak`, `web/dist`, `.vite` | ✅ PASS | **0** bytecode/scraps (`python3 -B` honored); `VITE_DIST_CLEAN` |
-| **2. Dual-Corpora Parity** | API vs. Web SHA-256 untouched | ✅ PASS | `9fb4512e58061d78fa596a54da37317a6b6903d53b16b580aff6ac96c002b4d4` (**0-bit drift**) |
-| **3. Sphere 4 Vault** | 3-snapshot rolling cap intact (`75 MB`) | ✅ PASS | 3 rolling (`20261209`, `20261211`, `20261223_145516`) + foundation (`20261028`); **`75 MB`** total; all `.sha256` **OK** |
-| **4. Fresh Vitals** | NVMe `/dev/vdb` & RAM headroom | ✅ PASS | `/dev/vdb` **30 GB free** (`29,922 MiB`, `41%` used; repo `334 MB`); RAM **14 GiB available** / `29 GiB` |
+| **1. Workspace Hygiene** | `0` `__pycache__`, `.pyc`, `.tmp`, `.bak`, `web/dist`, `.vite` | ✅ PASS | **0** bytecode/scraps; `VITE_DIST_CLEAN`; `/home/aruna_olanrewaju/Ajewole Finance Specialist` strictly excluded |
+| **1b. Dual-Corpora Parity** | API vs. Web SHA-256 lockstep (`1,423` nodes) | ✅ PASS | `bc6248474bb14eebb1b6092cccde63e1a226af1a869bbf9460e707ae643cd92e` (**0-bit drift**) |
+| **2. Sphere 4 Snapshot** | Mint `20261228` archive + prune `20261209` | ✅ PASS | **`agba_engine_snapshot_20261228_142758.tar.gz`** (`26 MB`) — **OK** (`d5a1177796d1e6ecab15ff7e187a7ee7fedf38d108cf5fdb4b5f2e55c964e42f`); pruned `20261209_140356` |
+| **2b. Rolling Ring Cap** | 3-snapshot cap + permanent foundation | ✅ PASS | 3 rolling (`20261211`, `20261223`, `20261228_142758`) + foundation (`20261028`); **`80 MB`** total; all `.sha256` **OK** |
+| **3. Fresh Vitals** | NVMe `/dev/vdb` & RAM headroom | ✅ PASS | `/dev/vdb` **29 GiB free** (`29,643 MiB` / `31.08 GB` decimal, `42%` used; repo `340 MB`); RAM **14 GiB available** / `29 GiB` |
 
-**Verdict:** 🟢 **Thursday EOD & Long-Weekend Sanctuary Seal Granted (Dec 25 – Dec 27 Rest Canopy).**
+**Drive Mirror Target:** `backups/agba_engine_snapshot_20261228_142758.tar.gz` + `backups/agba_engine_snapshot_20261228_142758.sha256` $\rightarrow$ Google Drive `AgbaEngineBackups` (via ChromeOS Files app).
+
+**Verdict:** 🟢 **Monday EOD Housekeeping & Sphere 4 Archive Clearance Granted.**

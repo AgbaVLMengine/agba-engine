@@ -1,0 +1,183 @@
+{
+  "batch_id": "DRAWERC_GLOBAL_MECHANICAL_SWEEP_20261228",
+  "expected_invariants": {
+    "expected_corpus_count": 1423,
+    "require_strict_id_immutability": true,
+    "forbid_legacy_keys": ["curatorial_guidelines"],
+    "require_symmetrical_details": true
+  },
+  "scan_fields": [
+    "title",
+    "description",
+    "etymology_and_philosophy",
+    "historical_timeline",
+    "social_and_ritual_context",
+    "material_and_craftsmanship",
+    "geographical_origin",
+    "diaspora_connections",
+    "curatorial_and_ethical_guidelines",
+    "proverbs_and_oral_traditions"
+  ],
+  "mirror_keys": [
+    "title",
+    "description",
+    "etymology_and_philosophy",
+    "historical_timeline",
+    "social_and_ritual_context",
+    "material_and_craftsmanship",
+    "geographical_origin",
+    "diaspora_connections",
+    "proverbs_and_oral_traditions",
+    "curatorial_and_ethical_guidelines",
+    "provenance_and_citations",
+    "related_entities",
+    "sub_variants",
+    "aliases",
+    "audio_links"
+  ],
+  "global_exact_replacements": [
+    ["archival scholarship, and the Àgbà Engine canonical heritage matrix.", "archival scholarship, and living oral heritage."],
+    ["archival scholarship, and the Agba Engine canonical heritage matrix.", "archival scholarship, and living oral heritage."],
+    ["the Àgbà Engine canonical heritage matrix", "the living Yorùbá oral and archival heritage"],
+    ["the Agba Engine canonical heritage matrix", "the living Yorùbá oral and archival heritage"],
+    ["voiced by the Royal Father", "voiced by royal lineage custodians"],
+    ["his royal father", "his sovereign father"],
+    ["Méjìdínlógún", "Mẹ́rìndínlógún"],
+    ["Mejidinlogun", "Mẹ́rìndínlógún"],
+    ["Mẹ́jìdínlógún", "Mẹ́rìndínlógún"],
+    ["Ológun Kútì", "Ológun Kútẹ̀rẹ̀"],
+    ["Ologun Kuti", "Ológun Kútẹ̀rẹ̀"],
+    ["Obas", "Ọbas"]
+  ],
+  "canonical_skeleton_orthography": [
+    "Ológun Kútẹ̀rẹ̀",
+    "Ìtìrẹ́-Ilé",
+    "Ògúnfúnminíre",
+    "Mẹ́rìndínlógún",
+    "Akínsẹ̀móyìn",
+    "Onílégbàlẹ̀",
+    "Kòsọ́kọ́",
+    "Dọ̀sùnmú",
+    "Ọ̀yẹ̀kàn",
+    "Akíolú",
+    "Àwórì",
+    "Aṣípa",
+    "Gàbàrò",
+    "Ìlẹ̀kẹ̀",
+    "Gbẹ̀du",
+    "Ìrẹtẹ̀",
+    "Kétu"
+  ],
+  "bare_ascii_prose_map": {
+    "Iga Idunganran": "Ìgá Ìdúngànrán",
+    "Eshinlokun": "Ẹ̀ṣìnlọ́kùn",
+    "Akarigbere": "Àkárìgbèrè",
+    "Erelu Kuti": "Erelú Kútì",
+    "Olodumare": "Olódùmarè",
+    "Ado-Odo": "Àdó-Odò",
+    "Ile-Ife": "Ilé-Ifẹ̀",
+    "Enu Owa": "Ẹnu Ọwá",
+    "Oranmiyan": "Ọ̀rànmíyàn",
+    "Akinsiku": "Àkìnsìkú",
+    "Ogbomoso": "Ògbómọ̀ṣọ́",
+    "Kabiyesi": "Kábíyèsí",
+    "Oduduwa": "Odùduwà",
+    "Ogalade": "Ọ̀gáládé",
+    "Iwarefa": "Ìwàrẹ̀fà",
+    "Egungun": "Egúngún",
+    "Kakanfo": "Kakaǹfò",
+    "Basorun": "Baṣọ̀run",
+    "Alaafin": "Aláàfin",
+    "Alagba": "Alágba",
+    "Modile": "Mọ̀dílẹ̀",
+    "Ogboni": "Ògbóni",
+    "Ibadan": "Ìbàdàn",
+    "Osogbo": "Òṣogbo",
+    "Yoruba": "Yorùbá",
+    "Adele": "Adélè",
+    "Idejo": "Ìdèjò",
+    "Ijebu": "Ìjẹ̀bú",
+    "Ijesa": "Ìjẹ̀ṣà",
+    "Ijoye": "Ìjòyè",
+    "Oloye": "Olóyè",
+    "Orisa": "Òrìṣà",
+    "Sango": "Ṣàngó",
+    "Itire": "Ìtìrẹ́",
+    "Ibasa": "Ìbàsà",
+    "Obere": "Obẹ́rẹ́",
+    "Sokun": "Ṣokùn",
+    "Olotu": "Olótùú",
+    "Oluwo": "Olúwo",
+    "Akure": "Àkúrẹ́",
+    "Egba": "Ẹ̀gbá",
+    "Ooni": "Ọọ̀ni",
+    "Osun": "Ọ̀ṣun",
+    "Aare": "Ààrẹ",
+    "Offa": "Ọ̀fà",
+    "Remo": "Rẹ́mọ",
+    "Oyo": "Ọ̀yọ́",
+    "Owu": "Òwu",
+    "Oba": "Ọba",
+    "Ifa": "Ifá",
+    "Eko": "Èkó",
+    "Owo": "Ọ̀wọ̀",
+    "Ede": "Ẹdẹ",
+    "Ife": "Ifẹ̀",
+    "Oro": "Orò"
+  },
+  "entity_patches": {
+    "Oju_Odu_Mejidinlogun": {
+      "title": "Ojú Odù Mẹ́rìndínlógún",
+      "add_aliases": ["Oju Odu Mejidinlogun", "Ojú Odù Méjìdínlógún", "Oju Odu Merindinlogun", "Ojú Odù Mẹ́rìndínlógún", "Sixteen Principal Odu Ifa"]
+    },
+    "Adé Òrìṣà": {
+      "prune_aliases": ["deity"]
+    },
+    "Òrìṣà": {
+      "add_aliases": ["deity"],
+      "sub_variants": [
+        "Obàtálá", "Ṣàngó", "Ọ̀ṣun", "Èṣù", "Ògún", "Ọ̀yá", "Yemọja",
+        "Ọ̀ṣọ́ọ̀sì", "Ọ̀sanyìn", "Erinlẹ̀", "Ọbalúayé", "Òṣùmàrè",
+        "Ọbá (River Divinity of Marital Devotion)", "Olóṣa", "Ajé Ṣàlúgà",
+        "Yewá", "Aganjù", "Nàná Burúkú"
+      ]
+    },
+    "CORPUS_OSANYIN_001": {
+      "sub_variants": ["Àjà (Forest Whirlwind Spirit)"]
+    },
+    "awon_iya_agba_ijoye": {
+      "sub_variants": ["Ìyámòdè", "Iyaláṣẹ", "Iyá Nṣo"]
+    },
+    "aabo_ati_ibile": {
+      "sub_variants": ["Sìgìdì"]
+    },
+    "Ìlèkè": {
+      "prune_aliases": ["iyun"]
+    },
+    "Oogun": {
+      "title": "Ogún (Ancestral Estate & Lineage Inheritance)",
+      "add_aliases": ["Oogun", "Ogun Idile", "Ogún Ìdílé", "Ogún"]
+    },
+    "oba_onitire_of_itire": {
+      "replace_alias": ["omo onitire oforun", "Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n"]
+    },
+    "Àmì_Ọlá": {
+      "sub_variants": ["Ìrukẹ̀rẹ̀", "Ọ̀pá Àṣẹ", "Àpótí Ọba", "Bàtà Ìlẹ̀kẹ̀", "Èwù Ìlẹ̀kẹ̀", "Kàkàkí", "Ọ̀pá Ọ̀rànmíyàn"]
+    },
+    "olofin_ogunfunminire": {
+      "description": "The foundational royal prince of Ilé-Ifẹ̀, master hunter-statesman, and unifying charter patriarch of the Àwórì nation, who led the southward migration along the River Ògùn following a consecrated earthen dish (Àwo) from ancient Ifẹ̀, established the primary dispersal cradle at Ìṣẹ̀rí (Isheri-Olofin), and advanced to Èbúté-Mẹ́tta and Ìdò Island—where the dish sank ('Àwo ti rì')—anchoring the ancestral estates of the Ìdèjò White Cap landowners and the wider Àwórì kingdoms across Lagos State and Ogun State.",
+      "historical_timeline": "Classical Àwórì Dispersal Era (c. 14th–16th Century CE): Oral charter traditions trace the peopling of the Àwórì homeland to Prince Ògúnfúnminíre (titled Ọlọ́fin), who departed Ilé-Ifẹ̀ with Ifá divinatory charge to follow a floating earthen dish (Àwo) downriver and settle wherever it submerged. Tracking southwest along the River Ògùn—with early halts near Olókèméjì and the Òkè-Àtà corridor—Ọlọ́fin established Ìṣẹ̀rí (Isheri-Olofin) as the primary permanent base and dispersal hub of the Àwórì. From Ìṣẹ̀rí, demographic growth and hunting-farming expeditions radiated westward into major inland Àwórì kingdoms including Ọ̀tà, Àdó-Odò, and Ìgbẹ̀sà, and southward down the lower River Ògùn to Èbúté-Mẹ́tta, Ọ̀tọ̀, and defensible Ìdò Island in the Lagos Lagoon, where the sacred Àwo finally sank ('Àwo ti rì'). At Ìdò, Ọlọ́fin and his household (remembered alongside his wife Àjàíyé) apportioned coastal and mainland estates that birthed the Ìdèjò White Cap landowners (Arómirẹ́, Olóto, Ojọ́rà, Olúwa, Onírù, Elégùṣí, Olúmẹ̀gbọ́n, Oníkòyí) and connected sister mainland Àwórì towns including Ìkẹjà, Ìṣọ̀lọ̀, Òṣòdì, Òjò, Ìbàsà, and Ìtìrẹ́—predating the c. 1600 CE Benin imperial era under Ọba Orhogbua and Aṣípa. Critical historians (Agiri & Barnes 1987; Kunle Lawal 1994) interpret this charter narrative as unifying multiple pre-1600 waves of Ifẹ̀-derived wetland settlers.",
+      "etymology_and_philosophy": "The personal name Ògúnfúnminíre translates morphologically as 'Ògún (the Divinity of Iron) Has Conferred Good Fortune Upon Me' (Ògún + fún + mi + ní + ire), celebrating the hunting, metallurgical, and pioneering mastery required to settle the dense coastal forests and lagoon creeks. The archaic Ifẹ̀ sacerdotal title 'Ọlọ́fin' ('Custodian of the Sacred Palace and Covenant Law') links the Àwórì directly to the constitutional prestige of Ilé-Ifẹ̀, while the ethnonym 'Àwórì' derives from the exclamation 'Àwo ti rì' ('The earthen dish has sunk') marking the culmination of the River Ògùn journey at Ìdò and Ìdúmọ̀tà. Philosophically, Ọlọ́fin embodies the Invariant of Aboriginal Land Custodianship (Onílẹ̀): in classical Yorùbá-Àwórì jurisprudence, executive political authority (Àṣẹ Ìjọba) may shift through treaties or dynasties, yet ancestral land tenure remains inalienably rooted in the descendants of Ọlọ́fin across Ìṣẹ̀rí, Ọ̀tà, Àdó-Odò, Ìdò, Lagos Island, and the mainland Àwórì towns.",
+      "geographical_origin": "Ilé-Ifẹ̀, River Ògùn Corridor, Ìṣẹ̀rí (Isheri-Olofin), Ọ̀tà, Àdó-Odò, Èbúté-Mẹ́tta & Ìdò Island (Lagos State & Ogun State)",
+      "related_entities": [
+        "idejo_white_cap_chiefs",
+        "oba_of_lagos_eleko",
+        "Odùduwà",
+        "asipa_of_lagos",
+        "Ọba",
+        "oba_onitire_of_itire"
+      ],
+      "provenance_and_citations": "Adefuye, Ade, Babatunde A. Agiri & Jide Osuntokun, eds. (1987). History of the Peoples of Lagos State (esp. Agiri & Barnes, 'Lagos Before 1603'). Lagos: Lantern Books; Aderibigbe, A.B., ed. (1975). Lagos: The Development of an African City. London: Longman; Lawal, Kunle (1994). Urban Transition in Africa: Aspects of Urbanization and Change in Lagos. Lagos: Pumark; Losi, John B. (1914). History of Lagos. Lagos: Tika Tore Press; Law, Robin (1983). 'Trade and Politics behind the Slave Coast: The Lagoon Traffic and the Rise of Lagos, 1500–1800.' Journal of African History 24(3); Beeley, J.H. (1933–34). Intelligence Report on the Ikeja District (NAI)."
+    }
+  }
+}
