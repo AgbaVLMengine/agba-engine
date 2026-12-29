@@ -58,11 +58,11 @@ export default function App() {
         apiBaseUrl={apiBaseUrl}
       />
 
-      {/* Luxury Footer (Clean Single Line) */}
+      {/* Luxury Footer (Clean Single Line + Mobile Gesture-Bar Safe-Area) */}
       <footer style={{
         borderTop: '1px solid var(--border-subtle)',
         background: 'rgba(6, 9, 14, 0.95)',
-        padding: '24px 16px',
+        padding: '24px 16px calc(24px + env(safe-area-inset-bottom)) 16px',
         textAlign: 'center',
         fontSize: '0.92rem'
       }}>

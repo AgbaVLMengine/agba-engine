@@ -85,13 +85,15 @@ export function searchRankedCorpus(q, masterCorpus = []) {
   return searchRankedCorpusWithScores(q, masterCorpus).map((s) => s.entity);
 }
 
-export function syncDeepLinkUrl(entityId) {
+export function syncDeepLinkUrl(entityId, variantSlug = null) {
   try {
     const url = new URL(window.location.href);
     url.searchParams.delete('q');
     url.searchParams.delete('entity');
     if (entityId) url.searchParams.set('id', entityId);
     else url.searchParams.delete('id');
+    if (entityId && variantSlug) url.searchParams.set('variant', variantSlug);
+    else url.searchParams.delete('variant');
     window.history.replaceState(null, '', url.toString());
   } catch (_) { /* noop */ }
 }
@@ -101,9 +103,10 @@ export function readDeepLinkParams(corpusById, masterCorpus = []) {
     const params = new URLSearchParams(window.location.search);
     const rawId = (params.get('id') || params.get('entity') || '').trim().slice(0, 120);
     const rawQ = (params.get('q') || '').trim().slice(0, 120);
+    const rawVariant = (params.get('variant') || '').trim().slice(0, 120);
     const directEntity = rawId ? corpusById.get(rawId) || masterCorpus.find((e) => e?.title === rawId) : null;
-    return { directEntity, rawQ };
+    return { directEntity, rawQ, rawVariant };
   } catch (_) {
-    return { directEntity: null, rawQ: '' };
+    return { directEntity: null, rawQ: '', rawVariant: '' };
   }
 }

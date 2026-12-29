@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import {
   Sparkles, MapPin, Feather, Flag,
-  Shield, GitBranch, Scroll, ArrowRight, ArrowLeft
+  Shield, GitBranch, Scroll, ArrowRight, ArrowLeft, Crown, ArrowDown, Info
 } from 'lucide-react';
 import AkosileProvenanceDrawer from './AkosileProvenanceDrawer';
 import LivingVariantConstellationGrid from './LivingVariantConstellationGrid';
@@ -21,7 +21,9 @@ export default function EntityBentoDeck({
   onOpenFeedback,
   masterCorpus = [],
   prevNode = null,
-  onRetracePrev = null
+  onRetracePrev = null,
+  sentenceBridgeQuery = null,
+  activeUnindexedVariant = null
 }) {
   const [provenanceOpen, setProvenanceOpen] = useState(false);
 
@@ -40,6 +42,12 @@ export default function EntityBentoDeck({
     ? (classification.subVariants || []).filter((sv) => stripAccents(typeof sv === 'string' ? sv : sv.title || '') !== currentTitleClean)
     : [];
 
+  const handleJumpToConnections = () => {
+    const targetId = isParent && sanitizedSubVariants.length > 0 ? 'living-variants-anchor' : 'kinship-relatives-anchor';
+    const el = document.getElementById(targetId);
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
   return (
     <div className="animate-fade-in" style={{ marginBottom: '48px' }}>
       {prevNode && onRetracePrev && (
@@ -51,6 +59,17 @@ export default function EntityBentoDeck({
           >
             <ArrowLeft size={13} /> Back to {prevNode.title}
           </button>
+        </div>
+      )}
+      {activeUnindexedVariant && (
+        <div style={{ marginBottom: '14px', padding: '12px 16px', borderRadius: '12px', background: 'rgba(245, 158, 11, 0.12)', border: '1px solid rgba(251, 191, 36, 0.45)', color: '#fef08a', fontSize: '0.82rem', lineHeight: 1.5, display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
+          <Info size={16} color="#fbbf24" style={{ flexShrink: 0, marginTop: '2px' }} />
+          <span>Viewing Sovereign Parent: <strong>{topMatch.title}</strong>. &ldquo;{activeUnindexedVariant}&rdquo; is preserved within this lineage and queued for dedicated 14-tier archival expansion.</span>
+        </div>
+      )}
+      {sentenceBridgeQuery && !activeUnindexedVariant && (
+        <div style={{ marginBottom: '14px', padding: '10px 14px', borderRadius: '10px', background: 'rgba(16, 185, 129, 0.1)', border: '1px solid rgba(16, 185, 129, 0.3)', color: '#a7f3d0', fontSize: '0.8rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '8px' }}>
+          <span>Matched via living heritage bridge for &ldquo;{sentenceBridgeQuery}&rdquo; → <strong style={{ color: '#f8fafc' }}>{topMatch.title}</strong></span>
         </div>
       )}
       {topMatch.details?.onomastic_card && (
@@ -96,7 +115,18 @@ export default function EntityBentoDeck({
             </div>
           </div>
 
-          <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
+          <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
+            {(sanitizedSubVariants.length > 0 || relatedMatches.length > 0) && (
+              <button
+                type="button"
+                onClick={handleJumpToConnections}
+                className="btn-ghost"
+                style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '9px 14px', borderRadius: '10px', color: '#fbbf24', borderColor: 'rgba(212, 175, 55, 0.4)' }}
+              >
+                <ArrowDown size={14} />
+                Explore Living Variants &amp; Connections
+              </button>
+            )}
             <button
               type="button"
               onClick={() => setProvenanceOpen(true)}
@@ -168,12 +198,12 @@ export default function EntityBentoDeck({
         </div>
 
         {/* CELL 6: KINSHIP ROOT NETWORK CELL (GROWS RABBIT-HOLE VEIN) */}
-        <div className="bento-cell bento-cell-roots">
+        <div id="kinship-relatives-anchor" className="bento-cell bento-cell-roots" style={{ scrollMarginTop: '16px' }}>
           <span className="badge-gold" style={{ marginBottom: '12px', display: 'inline-block' }}>
             <GitBranch size={12} /> KINSHIP ROOT NETWORK (CLICK TO GROW VEIN)
           </span>
           <h4 className="font-royal text-gold" style={{ fontSize: '1.2rem', marginBottom: '10px' }}>
-            Connected Cultural Relatives & Variants
+            Connected Cultural Relatives
           </h4>
           <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
             {relatedMatches.slice(0, 6).map((rel) => (
@@ -181,9 +211,10 @@ export default function EntityBentoDeck({
                 key={rel.id || rel.title}
                 type="button"
                 onClick={() => onBranchToRelative(rel, 'Kinship Relative')}
-                style={{ background: 'rgba(217, 119, 6, 0.15)', border: '1px solid rgba(217, 119, 6, 0.35)', borderRadius: '8px', padding: '6px 12px', color: '#f8fafc', fontSize: '0.82rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '5px' }}
+                style={{ background: 'rgba(217, 119, 6, 0.15)', border: '1px solid rgba(217, 119, 6, 0.35)', borderRadius: '8px', padding: '6px 12px', color: '#f8fafc', fontSize: '0.82rem', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
               >
-                <span>🩸 {rel.title}</span>
+                <GitBranch size={12} color="#94a3b8" />
+                <span>{rel.title}</span>
                 <span style={{ fontSize: '0.7rem', color: '#fbbf24' }}>→</span>
               </button>
             ))}
@@ -193,21 +224,10 @@ export default function EntityBentoDeck({
 
       {/* ANCESTRY RIBBON FOR LIVING VARIANTS */}
       {isVariant && parentTitleToDisplay && (
-        <div style={{
-          marginTop: '16px',
-          padding: '12px 18px',
-          background: 'linear-gradient(135deg, rgba(217, 119, 6, 0.12) 0%, rgba(15, 23, 42, 0.8) 100%)',
-          border: '1px solid rgba(217, 119, 6, 0.35)',
-          borderRadius: '12px',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          flexWrap: 'wrap',
-          gap: '10px'
-        }}>
+        <div style={{ marginTop: '16px', padding: '12px 18px', background: 'linear-gradient(135deg, rgba(217, 119, 6, 0.12) 0%, rgba(15, 23, 42, 0.8) 100%)', border: '1px solid rgba(217, 119, 6, 0.35)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '10px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <span style={{ fontSize: '0.86rem', color: '#fbbf24', fontWeight: 700 }}>
-              👑 Sovereign Parent Lineage:
+            <span style={{ fontSize: '0.86rem', color: '#fbbf24', fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
+              <Crown size={14} color="#fbbf24" /> Sovereign Parent Lineage:
             </span>
             <span style={{ fontSize: '0.92rem', color: '#f8fafc', fontWeight: 600 }}>
               {parentTitleToDisplay}
@@ -216,19 +236,7 @@ export default function EntityBentoDeck({
           <button
             type="button"
             onClick={() => onBranchToRelative({ title: parentTitleToDisplay, is_parent: true }, 'Sovereign Ancestry')}
-            style={{
-              background: 'rgba(217, 119, 6, 0.2)',
-              border: '1px solid #d97706',
-              borderRadius: '8px',
-              padding: '6px 12px',
-              color: '#fbbf24',
-              fontSize: '0.8rem',
-              fontWeight: 700,
-              cursor: 'pointer',
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '6px'
-            }}
+            style={{ background: 'rgba(217, 119, 6, 0.2)', border: '1px solid #d97706', borderRadius: '8px', padding: '6px 12px', color: '#fbbf24', fontSize: '0.8rem', fontWeight: 700, cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '6px' }}
           >
             Ascend to Sovereign Origin <ArrowRight size={13} />
           </button>
@@ -239,6 +247,7 @@ export default function EntityBentoDeck({
       {isParent && sanitizedSubVariants.length > 0 && (
         <LivingVariantConstellationGrid
           subVariants={sanitizedSubVariants} masterCorpus={masterCorpus}
+          activeUnindexedVariant={activeUnindexedVariant}
           onSelectVariant={(variantTitle) => onBranchToRelative({ title: variantTitle, is_subvariant: true }, 'Living Sub-Variant')}
         />
       )}

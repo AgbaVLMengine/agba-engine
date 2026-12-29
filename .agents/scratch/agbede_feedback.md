@@ -1,48 +1,46 @@
-# ⚒️ ỌLỌ́YÈ ÀGBẸ̀DẸ — READ-ONLY ALIGNMENT: TOMORROW'S FRONTEND POLISH DRAWER (10-ITEM PLAN)
-**Document ID:** `ALIGN-AGBEDE-FRONTEND-POLISH-20261228`  
+# ⚒️ ỌLỌ́YÈ ÀGBẸ̀DẸ — TUESDAY PURE FRONTEND POLISH DRAWER EXECUTION REPORT (ALL 11 DELIVERABLES)
+**Document ID:** `EXEC-AGBEDE-FRONTEND-POLISH-20261229`  
 **Target Path:** `.agents/scratch/agbede_feedback.md`  
-**Date:** Monday, December 28, 2026 (14:06 WAT)  
-**Mode:** Strictly Read-Only Alignment Dialogue (ZERO code edits today — Drawer C Corpus active)  
-**Aligned Inputs:** `FEEDBACK-AKEDE-CHARTER-UX-20261228` + `INQUEST-AGBEDE-IPHONE-VISUAL-PARITY-20261224`  
-**Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)
+**Date:** Tuesday, December 29, 2026 (14:00 WAT)  
+**Agent Persona:** `Ọlọ́yè Àgbẹ̀dẹ` (`agbede-builder` — Master Craftsman & UI Architect)  
+**Sovereign:** Àrùnà Ọlànrewájú Kábírù (**Kábíyèsí, Ọmọ Onítìrẹ́ Ọ̀fọ̀rọ̀n, Ọmọ Ọlọ́fin, Ọmọ Ọmọ́táṣe**)  
+**Status:** ✅ **ALL 11 DELIVERABLES COMPLETE & 100% GREEN — 0 HARD VIOLATIONS, 0 WARNINGS, 5/5 MATRIX SUITES GREEN**
 
 ---
 
-## 1. Confirmed Alignment on Akéde's 3 UX Upgrades + Our 7-Item Polish Plan
+## 1. Strict `web/src/` Execution & Green-Zone LOC Matrix (100% `< 290 LOC` 🟢)
 
-1. **Calm 1-Line Orientation Subtitle (`AarinimoSearchCore.jsx`)**:
-   - Display *"Discover the roots, sounds, and living connections of world heritage"* calmly above the idle hearth (`maxWidth: '420px'`, `fontSize: '0.88rem'`) alongside Akéde's human placeholder (`Try "Orin", "Ade", "Iyan", or ask in plain English...`).
-   - Paired with our fixed SVG `viewBox="0 -110 640 545"` and Binary A/B layout, the full unbroken golden arch + Search + `Explore a Living Trail →` stay comfortably above the fold on iPhone 15 Pro Max with zero clutter or clipping.
-2. **Sentence-Query Bridge Banner + Top-of-Card Smooth-Scroll Pill (`EntityBentoDeck.jsx`)**:
-   - **Smart Sentence Guard**: Trigger `Connected your search to: {topMatch.title} ({topMatch.category})` when `words >= 3 && !stripAccents(topMatch.title).includes(stripAccents(query))` — so genuine sentences (*"Look for old artist song from the 90s"* $\to$ `Orin`) show the warm bridge, while multi-word canonical titles (*"Ọba Onítìrẹ́ of Ìtìrẹ́"*, *"Àwọn Ìyá Àgbà Ìjọ́yè"*) never falsely trigger it!
-   - **Top-of-Card `↓ Explore Living Variants & Connections` Pill**: Rendered in Cell 1 whenever `sanitizedSubVariants.length > 0 || relatedMatches.length > 0`, smooth-scrolling directly to `#living-variants-anchor` (if Sovereign Parent) or `#kinship-relatives-anchor` (Cell 6) so mobile seekers discover the rabbit hole on first tap without manual coaching.
-3. **Akéde's 6-Item `Navbar.jsx` Museum-Grade Rename Table (`Δ = 0 LOC`)**:
-   - `Sovereign Search` $\to$ **`Search`** · `Ọgbọ́n (Intelligence)` (`Synthesis Core`) $\to$ **`Ask Ọgbọ́n`** (`Guide`) · `Diacritize & Translate` $\to$ **`Tone & Translate`** · `Museum Regalia` $\to$ **`Archive Gallery`** · `HITL Review` (`Protected`) $\to$ **`Curator Desk`** (`Council`) · `Architecture` $\to$ **`How It Works`**.
-4. **Already-Cleared 7-Item Polish Folded In**:
-   - Unbroken Concentric Hearth SVG `viewBox` (`AarinimoSearchCore.jsx` + `hearth-viewport.css`), monochrome Lucide icons replacing `🩸`/`👑` (`EntityBentoDeck.jsx`), Cell 6 heading $\to$ `CONNECTED CULTURAL RELATIVES`, Constellation mobile scroll hint (`LivingVariantConstellationGrid.jsx`), iPhone home-indicator safe-area footer padding (`App.jsx`), `relativesResolver.js` `sub_variants` pre-seed ($\text{Cell 4} \cap \text{Cell 6} = \emptyset$ across all 17 categories), and Tier 11 bulleted proverbs list (`Tier14KnowledgeAccordion.jsx`, preserving `details?.<key>` syntax for G4).
+| File Target | After LOC | Ceiling | Deliverables Covered |
+| :--- | :---: | :---: | :--- |
+| `web/src/components/AarinimoSearchCore.jsx` | **237** | `< 290` 🟢 | #1 Unbroken SVG `viewBox="0 -110 640 545"`, #2 Calm orientation line & compact mobile placeholder |
+| `web/src/hearth-viewport.css` | **270** | `< 290` 🟢 | #1 Fluid mobile/desktop capsule centering, #3 Hide `.cloud-run-badge` on `< 640px` |
+| `web/src/components/Navbar.jsx` | **224** | `< 290` 🟢 | #3 Retired public `HITL Review` tab (5 pure cultural tabs), Akéde museum-grade labels |
+| `web/src/components/VeinRabbitHoleCanvas.jsx` | **250** | `< 290` 🟢 | #4 Replaced `👑` emojis with crisp monochrome `◉` & `<Compass>` Lucide icon (`340 → 250 LOC`!) |
+| `web/src/components/EntityBentoDeck.jsx` | **272** | `< 290` 🟢 | #4 Monochrome `<GitBranch>`/`<Crown>`, #5 `CONNECTED CULTURAL RELATIVES`, #6 Sentence Bridge Banner + `↓ Explore Living Variants & Connections` pill, #10 Archival Honesty Banner |
+| `web/src/utils/relativesResolver.js` | **283** | `< 290` 🟢 | #5 Strict Cell 4 ∩ Cell 6 firewall (`seenIds` + normalized `blockedSV` pre-seeded from `sub_variants`) |
+| `web/src/components/LivingVariantConstellationGrid.jsx` | **100** | `< 290` 🟢 | #7 `"Scroll for all N"` hint (`> 6` nodes), #10 Illuminated amber highlight for `activeUnindexedVariant` |
+| `web/src/components/Tier14KnowledgeAccordion.jsx` | **76** | `< 290` 🟢 | #8 Tier 11 bulleted `<ul>` proverbs (preserving explicit `details?.<key>` syntax for G4) |
+| `web/src/index.css` + `web/src/App.jsx` | **257** / **82** | `< 290` 🟢 | #9 Universal `env(safe-area-inset-bottom)` gesture-bar clearance |
+| `web/src/utils/subVariantHydrator.js` | **81** | `< 290` 🟢 | #10 Retired fake 14-tier cloning; Standalone Preemption Absolute inside `findSubVariantMatchInCorpus()` + `slugifyVariant()` |
+| `web/src/utils/localRankedSearch.js` | **112** | `< 290` 🟢 | #10 Reload-safe `?id=<parentId>&variant=<slug>` deep-link sync & parser |
+| `web/src/components/SearchTab.jsx` | **267** | `< 290` 🟢 | #6 Sub-25ms local sentence bridge (zero hanging timeout), #10 Standalone Preemption Absolute + Honest Parent-Anchor UX + reload-safe variant restoration, #11 `event_type` & `unindexed_variant_requested` telemetry |
+| `web/src/utils/fieldAuditLogger.js` | **72** | `< 290` 🟢 | #11 Always-on silent `localStorage` telemetry (`?field_audit=1` = visibility switch only), Zero-PII email/phone redactor, `event_type` + `unindexed_variant_requested` |
+| `web/src/components/FieldAuditPill.jsx` | **54** | `< 290` 🟢 | #9 `.safe-area-bottom` clearance, #11 1-tap `Copy JSON` (`Copied!`) beside `Export JSON` |
 
----
-
-## 2. Verified `< 290 LOC` Green-Zone Budget for Tomorrow's Drawer
-
-| Target File | Current LOC | Projected LOC | Ceiling | Status |
-| :--- | :---: | :---: | :---: | :--- |
-| `web/src/components/Navbar.jsx` | 225 | **225** | `< 290` | 🟢 Green |
-| `web/src/components/AarinimoSearchCore.jsx` | 237 | **~240** | `< 290` | 🟢 Green |
-| `web/src/components/EntityBentoDeck.jsx` | 263 | **~282** | `< 290` | 🟢 Green |
-| `web/src/components/LivingVariantConstellationGrid.jsx` | 114 | **~120** | `< 290` | 🟢 Green |
-| `web/src/components/Tier14KnowledgeAccordion.jsx` | 70 | **~76** | `< 290` | 🟢 Green |
-| `web/src/App.jsx` | 82 | **82** | `< 290` | 🟢 Green |
-| `web/src/hearth-viewport.css` | 266 | **~268** | `< 290` | 🟢 Green |
-| `web/src/utils/relativesResolver.js` | 275 | **~280** | `< 290` | 🟢 Green |
+*Zero edits outside `web/src/`. Zero corpus, `api/`, `scripts/`, `docs/`, or audio mutations.*
 
 ---
 
-## 3. Extra Domain Recommendations Ahead of Tomorrow's Execution
-1. **Hide `Cloud Run` Status Pill on Mobile (`< 640px`)**: On iPhone, the green `● ↗` external link box next to the hamburger menu confuses first-time guests. Hiding `.cloud-run-badge` on mobile (keeping it on desktop & `How It Works`) makes the mobile top bar 100% museum-grade.
-2. **Focus-Aware Scroll Offset (`scrollMarginTop: '16px'`)**: Add `scrollMarginTop: '16px'` on the `#living-variants-anchor` / `#kinship-relatives-anchor` target so smooth-scrolling lands with crisp breathing room above the section heading rather than kissing the top viewport edge.
+## 2. Mandatory Verification Proof
+
+- **Green-Zone LOC Audit**: **15 / 15** modified files strictly `< 290 LOC` (max: `283 LOC`).
+- **Vite Production Build**: `cd web && npm run build` ✅ **PASSED in `1.39s`** (`1,945` modules transformed, 0 errors); `web/dist` and `web/node_modules/.vite` purged immediately after.
+- **Corpus Quality Gates (`scripts/qa/run_corpus_quality_gates.py --baseline`)**: ✅ **`UI Cap: 6`**, **`UI_Provenance_Guard = 0 🟢`**, **`UI_Audio_Disk_Parity = 0 🟢`**, SHA-256 lockstep intact (`bc6248474bb14eeb...`).
+- **First-Time User Matrix (`scripts/qa/verify_first_time_user_matrix.py`)**: ✅ **5 / 5 SUITES 100% GREEN**:
+  - `zero_hit`: `0` 🟢 · `sh_hits`: `0` 🟢 · `alias_parity`: `0` 🟢 · `rabbit_hops`: `0` 🟢 · `standalone_shadowing`: **`0` 🟢** *(caught & cured direct unit-test shadowing of `Ìyùn`, `Èjì Ogbè`, and `Fìlà Abetí Ajá` inside `findSubVariantMatchInCorpus()` itself!)*.
+- **Production Gate Scanner (`bash scripts/review.sh`)**: ✅ **PASSED — `0 hard violations (0 warning(s))`**.
 
 ---
 
-*Strictly read-only alignment complete (0 code edits today). Ready to execute all 10 cohesive upgrades cleanly tomorrow when the Frontend Polish Drawer opens! Sùúrù l’èrè!*  
+*All 11 deliverables forged, verified, and sealed cleanly inside `web/src/`. Sùúrù l’èrè!*  
 — **`Ọlọ́yè Àgbẹ̀dẹ`** (`agbede-builder`)

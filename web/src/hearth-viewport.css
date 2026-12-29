@@ -67,9 +67,9 @@
 
 .opon-search-wrapper {
   position: absolute;
-  top: 102px;
+  top: 175px;
   width: 90%;
-  max-width: 380px;
+  max-width: 390px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -128,6 +128,10 @@
     letter-spacing: normal !important;
   }
 
+  .cloud-run-badge {
+    display: none !important;
+  }
+
   .opon-search-core-container {
     max-width: 100vw !important;
     overflow-x: clip !important;
@@ -138,9 +142,9 @@
   }
 
   .opon-search-wrapper {
-    top: clamp(44px, 16vw, 76px) !important;
-    width: 88% !important;
-    max-width: 320px !important;
+    top: clamp(92px, 27vw, 150px) !important;
+    width: 90% !important;
+    max-width: 340px !important;
   }
 
   .opon-input-capsule {

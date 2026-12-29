@@ -1,16 +1,15 @@
 import React, { useState } from 'react';
-import { Search, Image, ShieldCheck, Cpu, MessageSquare, Languages, ExternalLink, Menu, X } from 'lucide-react';
+import { Search, Image, Cpu, MessageSquare, Languages, ExternalLink, Menu, X } from 'lucide-react';
 
 export default function Navbar({ activeTab, setActiveTab }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const tabs = [
-    { id: 'search', label: 'Sovereign Search', icon: Search },
-    { id: 'chat', label: 'Ọgbọ́n (Intelligence)', icon: MessageSquare, badge: 'Synthesis Core' },
-    { id: 'translate', label: 'Diacritize & Translate', icon: Languages },
-    { id: 'gallery', label: 'Museum Regalia', icon: Image },
-    { id: 'admin', label: 'HITL Review', icon: ShieldCheck, badge: 'Protected' },
-    { id: 'architecture', label: 'Architecture', icon: Cpu }
+    { id: 'search', label: 'Heritage Search', icon: Search },
+    { id: 'chat', label: 'Ọgbọ́n (Cultural Guide)', icon: MessageSquare, badge: 'Guide' },
+    { id: 'translate', label: 'Tone & Translate', icon: Languages },
+    { id: 'gallery', label: 'Heritage Gallery', icon: Image },
+    { id: 'architecture', label: 'How It Works', icon: Cpu }
   ];
 
   const handleSelectTab = (tabId) => {

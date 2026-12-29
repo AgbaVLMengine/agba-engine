@@ -249,4 +249,9 @@ body {
   text-transform: uppercase;
 }
 
+/* Universal Mobile Gesture-Bar Safe-Area Clearance (Android & iOS) */
+.safe-area-bottom {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+
 

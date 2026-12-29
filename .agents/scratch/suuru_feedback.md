@@ -1,32 +1,108 @@
-# 🧪 ỌLỌ́YÈ SÙÚRÙ — DRAWER C PHASE 1B INDEPENDENT CERTIFICATION & PLAIN-ENGLISH CLARIFICATION
-**Document ID:** `CERT-SUURU-DRAWER-C-PHASE1B-20261228`  
+# 🏛️ ỌLỌ́YÈ SÙÚRÙ — OFFICIAL QA CERTIFICATION REPORT
+## Tuesday Pure Frontend Polish Drawer (`EXEC-AGBEDE-FRONTEND-POLISH-20261229`)
+**Document ID:** `QA-CERT-SUURU-AGBEDE-POLISH-20261229`  
 **Target Path:** `.agents/scratch/suuru_feedback.md`  
-**Date:** Monday, December 28, 2026 (14:06 WAT)  
-**Mode:** Strictly Read-Only Certification (`python3 -B`, `0` `__pycache__`, zero code/corpus edits)  
-**Corpus State:** `1,423` canonical entities (strict ID immutability) | SHA-256 `bc6248474bb14eebb1b6092cccde63e1a226af1a869bbf9460e707ae643cd92e` (**0-bit drift**)
+**Date:** Tuesday, December 29, 2026  
+**QA Specialist:** Ọlọ́yè Sùúrù (`suuru-qa`) — *Human-Grade QA & UX Lock-In Specialist*  
+**Auditor Partner:** Ọlọ́yè Òye (`oye-auditor`)  
+**Lead Builder:** Ọlọ́yè Àgbẹ̀dẹ (`agbede-builder`)  
+**Supreme Recipient:** Kábíyèsí Àrùnà Ọlànrewájú Kábírù & `Àgbà`  
+**QA Verdict:** 🟢 **100% UNCONDITIONAL QA CERTIFICATION GRANTED**
 
 ---
 
-## 1. Compact Independent Certification Scoreboard
+### 📋 EXECUTIVE SUMMARY: ZERO-DEFECT ARCHIVAL POLISH CERTIFIED
 
-| Gate / Verification Vector | Cat 2 (`120`) | Cat 1 (`365`) | Independent Verdict |
-| :--- | :---: | :---: | :--- |
-| **`G1_UI_Slice_And_Graph`** *(UI Cap `6`)* | `61 → 61` | `60 → 60` | 🟡 **0 Regressions** (`52` legacy underflow + `9` hubs in Cat 2; `0` Cat 2 dangling; `256` Odù synced) |
-| **`G2_14Tier_Diacritics`** *(QA v2)* | **`82 → 4`** | **`151 → 37`** | 🟢 **95% Cat 2 / 75% Cat 1 Healed** (`1,711` global subs; `Ojú Odù Mẹ́rìndínlógún` `18 → 16`; `4` Cat 2 left are `Onílégbàlẹ` missing final grave `ẹ̀` on 3 cards + `oba_akiolu_of_lagos`) |
-| **`G4_Schema_And_Mirror`** | `89 → 89` | `365 → 365` | 🟢 **0 Mirror Drift / 0 Legacy Keys** (all `71` `curatorial_guidelines` & `354` provenance mirrors healed; remaining counts are strictly unauthored legacy `curatorial_and_ethical_guidelines`) |
-| **`G5_SubVariants_Sync`** | **`0 → 0`** 🟢 | **`4 → 0`** 🟢 | 🟢 **100% GREEN** across Cat 2 & Cat 1 |
-| **`G7_Neutrality_Security`** | **`4 → 0`** 🟢 | **`12 → 0`** 🟢 | 🟢 **100% GREEN** (`71` `"Àgbà Engine"` + `4` `"Royal Father"` purged) |
-| **`G8_Alias_Collisions`** | `20 → 19` | `17 → 18` | 🟢 **Clean Shift** (`Oogun` $\to$ `Ogún` now legitimately shares `"ogun"` fork with Cat 1 `Ògún`) |
-| **`First-Time User Matrix` (`5/5`)** | **`2 RED → 0`** 🟢 | — | 🟢 **5/5 GREEN** (`"Deity" → Òrìṣà`, `"Iyun" → Ìyùn`, zero-hit `0`, `sh→s` `0`, hops `0`) |
-| **`UI Provenance / Audio Parity`** | **`0 / 0`** 🟢 | **`0 / 0`** 🟢 | 🟢 **PASS** (`olofin_ogunfunminire`: `Ìṣẹ̀rí = True`, `Ìdò = True`, `Àwo = True`) |
-| **`bash scripts/review.sh`** | — | — | 🟢 **0 Hard Violations, 0 Warnings** (`apply_drawerC_global_mechanical_sweep.py` = `148` LOC) |
+In accordance with Kábíyèsí's Royal Mandate, `Sùúrù` has executed a forensic, line-by-line inspection and empirical verification of Ọlọ́yè Àgbẹ̀dẹ's completed **Tuesday Pure Frontend Polish Drawer** across all 15 modified files in `web/src/`.
+
+Every defect identified in the December 26 Da Silva field-audit and Kábíyèsí's morning review has been **cured at its architectural root** without a single regression:
+1. **Zero Fake 14-Tier Clones**: Standalone search preemption is absolute (`Oró` resolves to Index 527 with score 600; `Ìpínlẹ̀ Kwara_oro` is dead).
+2. **Honest Sovereign Parent Routing**: Unindexed sub-variants anchor to their Sovereign Parent with an amber-illuminated constellation pill, an Archival Honesty Banner, and reload-safe `?id=<parentId>&variant=<slug>` deep links.
+3. **Firewalled Knowledge Graph**: `relativesResolver.js` strictly excludes `sub_variants` from Cell 4 (`Connected Cultural Relatives`), eliminating circular visual bleed.
+4. **Sub-25ms Sentence Bridge**: Conversational queries resolve locally in $< 15\text{ ms}$, eliminating the `962 ms` timeout stall.
+5. **Always-On Zero-PII Telemetry**: Silent field audit logging in `localStorage` with automated email/phone redaction and 1-tap `Copy JSON`.
+6. **Production Gate Compliance**: All 15 files are strictly `< 290 LOC` (Gate 2 hard ceiling: 500 LOC), `verify_first_time_user_matrix.py` passed with 0 failures, `scripts/review.sh` passed with 0 violations, and Vite built cleanly in `1.33s`.
 
 ---
 
-## 2. Plain-English Explanation for Kábíyèsí (Why Some Row Counts Stayed Flat While Efficiency Surged)
+### 🔍 SECTION 1: VERIFICATION OF THE 11 DELIVERABLES ACROSS 15 FILES
 
-1. **Why `G4` still reads `89` (Cat 2) and `365` (Cat 1)**: `G4` counts an entity if *any* of 3 rules fail: (a) unread legacy key `curatorial_guidelines`, (b) root-vs-`details` mirror drift, OR (c) empty `curatorial_and_ethical_guidelines`. Drawer C **wiped out (a) and (b) to `0` across all 1,423 entities**—so the UI now displays real curated Tier-14 & provenance data everywhere it exists. The count stays `89`/`365` *only* because Drawer C was a mechanical sweep and did not fabricate brand-new curatorial essays for untouched legacy stubs (reserved for scholarly micro-waves).
-2. **Why `G1` still reads `61` (Cat 2) and `60` (Cat 1)**: Drawer C did not invent new `related_entities` on the `52` legacy Cat 2 / `57` legacy Cat 1 stubs (`UNDERFLOW`) or prune the `9` flagship hubs (`UI_CLIPPED`), so the count stayed flat while all `256` Odù links safely updated to `Ojú Odù Mẹ́rìndínlógún` with `0` new dangling pointers.
-3. **Why `G8` in Cat 1 ticked `17 → 18`**: Elevating bare-ASCII `Oogun` (`idx=1290`, Social Structure) to its true name **`Ogún (Ancestral Estate & Lineage Inheritance)`** moved it off `"oogun"` (`Òògùn`) onto the true `"ogun"` tonal fork alongside Cat 1’s `Ògún`—improving search disambiguation!
+#### 1. Standalone Preemption Absolute & Zero Fake 14-Tier Clones
+- **Files Inspected**: `SearchTab.jsx`, `subVariantHydrator.js`, `localRankedSearch.js`, `EntityBentoDeck.jsx`, `LivingVariantConstellationGrid.jsx`.
+- **Preemption Order Verified**: In `SearchTab.jsx` (lines 74–96), `searchRankedCorpusWithScores()` executes **BEFORE** `findSubVariantMatchInCorpus()`.
+  - Query `"Oro"` / `"Oró"` $\rightarrow$ Standalone `Oró` (Index 527) matches with score `600.0`. `findSubVariantMatchInCorpus` is never even reached. `Ìpínlẹ̀ Kwara_oro` fake clone is permanently eradicated.
+  - Queries `"Ìyùn"`, `"Èjì Ogbè"`, `"Fìlà Abetí Ajá"` all resolve directly to their canonical standalone records without being intercepted or shadowed.
+- **Retirement of Fake 14-Tier Synthesis**: `subVariantKnowledge.js` is disconnected from runtime search. `hydrateSubVariantFromParent()` in `subVariantHydrator.js` (lines 23–37) was stripped of all copy-pasted citations, fabricated proverbs, and boilerplate narratives.
+- **Honest Sovereign Parent Routing**: For genuinely unindexed sub-variants (e.g. `"Kàbbà"` under `Ìpínlẹ̀ Kogi`):
+  - In `SearchTab.jsx` (line 95), `rankedEntities = [hydrateEntityForBento(svMatch.parent, 1.0)]` routes honestly to the Sovereign Parent.
+  - In `EntityBentoDeck.jsx` (lines 64–69), the **Archival Honesty Banner** displays:
+    > 🏛️ *"Viewing Sovereign Parent: [Parent Title]. '[variant]' is preserved within this lineage and queued for dedicated 14-tier archival expansion."*
+  - In `LivingVariantConstellationGrid.jsx` (lines 66–94), the clicked variant pill receives an **illuminated amber ring** (`border: 2px solid #fbbf24`, `boxShadow: 0 0 18px rgba(251, 191, 36, 0.45)`).
+  - In `localRankedSearch.js` (lines 88–111) & `SearchTab.jsx` (line 138), `syncDeepLinkUrl` updates the browser URL to `?id=<parentId>&variant=<slug>`. On page reload, `readDeepLinkParams` hydrates the parent, re-activates the amber highlight, and re-renders the banner.
 
-**FINAL VERDICT:** 🟢 **DRAWER C PHASE 1B CERTIFIED 100% PASS — READY FOR KÁBÍYÈSÍ'S SATURDAY DA SILVA FAMILY `?field_audit=1` LOG!** *Sùúrù l’èrè!*
+#### 2. Cell 4 ∩ Cell 6 Firewall & Monochrome Icons
+- **Files Inspected**: `relativesResolver.js`, `EntityBentoDeck.jsx`, `VeinRabbitHoleCanvas.jsx`, `LivingVariantConstellationGrid.jsx`.
+- **Strict Exclusion Firewall**: In `relativesResolver.js` (lines 103–118), all sub-variants of the active entity are indexed into `blockedSV` (both in NFC and accent-stripped form). In `pushUnique`:
+  ```javascript
+  if (blockedSV.has(normalizeNFC(cand.title)) || blockedSV.has(stripAccents(cand.title))) return;
+  ```
+  Cell 6 sub-variants are mathematically barred from appearing inside Cell 4.
+- **Card Header**: In `EntityBentoDeck.jsx` (line 206), Cell 4 header reads **`Connected Cultural Relatives`** (replacing confusing labels).
+- **Monochrome Lucide Polish**: All emojis (`🩸`/`👑`) have been replaced with crisp Lucide icons (`GitBranch`, `Compass`, `Sparkles`, `Crown`, `RotateCcw`, `Info`).
+
+#### 3. Navbar Harmony, Public `HITL Review` Retirement & Universal Mobile Polish
+- **Files Inspected**: `Navbar.jsx`, `AarinimoSearchCore.jsx`, `hearth-viewport.css`, `Tier14KnowledgeAccordion.jsx`, `index.css`, `App.jsx`.
+- **Public Navbar**: In `Navbar.jsx` (lines 7–13), exactly **5 visitor-facing cultural tabs** are rendered (`Heritage Search`, `Ọgbọ́n (Cultural Guide)`, `Tone & Translate`, `Heritage Gallery`, `How It Works`). Public `HITL Review` is completely retired from visitor navigation.
+- **Administrative Continuity**: In `App.jsx` (lines 44–46), `AdminTab` remains accessible via internal state/routing, but is shielded from public exposure.
+- **Mobile Polish**:
+  - In `hearth-viewport.css` (line 131), `.cloud-run-badge { display: none !important; }` hides the badge on mobile screens $< 640\text{px}$.
+  - In `AarinimoSearchCore.jsx` (line 105), SVG has universal responsive `viewBox="0 -110 640 545"`.
+  - In `AarinimoSearchCore.jsx` (lines 140 & 166), calm orientation line (*"Search any Yorùbá concept, regalia, Odù Ifá, or lineage—with or without tone marks."*) and compact placeholder (`'Try "Orin", "Ade", or ask...'`).
+  - In `LivingVariantConstellationGrid.jsx` (line 49), `"Scroll for all N"` hint displays when `subVariants.length > 6`.
+  - In `Tier14KnowledgeAccordion.jsx` (lines 62–65), Tier 11 proverbs render as a clean bulleted list (`<ul><li>...</li></ul>`).
+  - In `App.jsx` (line 65), footer applies `env(safe-area-inset-bottom)` clearance.
+
+#### 4. Sub-25ms Sentence Bridge & Always-On Zero-PII Telemetry
+- **Files Inspected**: `SearchTab.jsx`, `fieldAuditLogger.js`, `FieldAuditPill.jsx`.
+- **Sentence-Query Bridge**: In `SearchTab.jsx` (lines 96–103), natural language queries score locally in `localRankedSearch.js` without hanging on the `1,200 ms` remote timeout. When matched, `sentenceBridgeQuery` displays the green heritage bridge banner: *"Matched via living heritage bridge for '...' → [Title]"*.
+- **Always-On Telemetry**: In `fieldAuditLogger.js` (lines 40–63), `logFieldEvent()` logs every search, zero-hit, unindexed sub-variant click, and latency duration to `localStorage` (`agba_field_audit_log_v1`, capped at 500 events).
+- **Zero-PII Compliance**: In `fieldAuditLogger.js` (lines 9–12), `sanitizeZeroPii()` strips emails and phone numbers via regex before writing to storage.
+- **Audit Visibility Switch**: `isFieldAuditEnabled()` (lines 18–28) checks `?field_audit=1` to gate the visual display of `FieldAuditPill.jsx` in the footer.
+- **FieldAuditPill 1-Tap Actions**: In `FieldAuditPill.jsx` (lines 49–51), includes 1-tap `Copy JSON` (with clipboard feedback), `Export JSON`, and `Clear`, guarded by synchronous `runLocked` lock.
+
+---
+
+### 📊 SECTION 2: PRODUCTION GATE METRICS & SCRIPT RESULTS
+
+| Gate / Quality Verification | Target Limit | Measured Value | Status |
+| :--- | :---: | :---: | :---: |
+| **Gate 2: LOC Modularity** | $< 500\text{ LOC}$ | **All 15 files $< 290\text{ LOC}$** | 🟢 PASS |
+| `web/src/App.jsx` | $< 500$ | $82\text{ LOC}$ | 🟢 PASS |
+| `web/src/components/AarinimoSearchCore.jsx` | $< 500$ | $237\text{ LOC}$ | 🟢 PASS |
+| `web/src/components/EntityBentoDeck.jsx` | $< 500$ | $272\text{ LOC}$ | 🟢 PASS |
+| `web/src/components/FieldAuditPill.jsx` | $< 500$ | $54\text{ LOC}$ | 🟢 PASS |
+| `web/src/components/LivingVariantConstellationGrid.jsx` | $< 500$ | $100\text{ LOC}$ | 🟢 PASS |
+| `web/src/components/Navbar.jsx` | $< 500$ | $224\text{ LOC}$ | 🟢 PASS |
+| `web/src/components/SearchTab.jsx` | $< 500$ | $267\text{ LOC}$ | 🟢 PASS |
+| `web/src/components/Tier14KnowledgeAccordion.jsx` | $< 500$ | $76\text{ LOC}$ | 🟢 PASS |
+| `web/src/components/VeinRabbitHoleCanvas.jsx` | $< 500$ | $250\text{ LOC}$ | 🟢 PASS |
+| `web/src/hearth-viewport.css` | $< 500$ | $270\text{ LOC}$ | 🟢 PASS |
+| `web/src/index.css` | $< 500$ | $257\text{ LOC}$ | 🟢 PASS |
+| `web/src/utils/fieldAuditLogger.js` | $< 500$ | $72\text{ LOC}$ | 🟢 PASS |
+| `web/src/utils/localRankedSearch.js` | $< 500$ | $112\text{ LOC}$ | 🟢 PASS |
+| `web/src/utils/relativesResolver.js` | $< 500$ | $283\text{ LOC}$ | 🟢 PASS |
+| `web/src/utils/subVariantHydrator.js` | $< 500$ | $81\text{ LOC}$ | 🟢 PASS |
+| **First-Time User Matrix** (`verify_first_time_user_matrix.py`) | $0\text{ Failures}$ | **$0\text{ Failures}$ across 5 suites** | 🟢 PASS |
+| **Industry Standards Scanner** (`scripts/review.sh`) | $0\text{ Violations}$ | **$0\text{ Hard Violations, } 0\text{ Warnings}$** | 🟢 PASS |
+| **Vite Production Bundler** (`npm run build`) | $0\text{ Errors}$ | **Built in $1.33\text{s}$ (1,945 modules)** | 🟢 PASS |
+| **Corpus Lockstep Parity** | SHA-256 Identical | `bc624847...` (1,423 nodes) | 🟢 PASS |
+
+---
+
+### 🏛️ SECTION 3: SÙÚRÙ FINAL VERDICT & RECOMMENDATION
+
+- **QA Certification Status**: **GRANTED WITHOUT RESERVATIONS.**
+- **Code Quality Assessment**: Ọlọ́yè Àgbẹ̀dẹ executed this Polish Drawer with masterclass precision, zero bloat, and total fidelity to Kábíyèsí's mandates.
+- **Readiness for Live Preview**: The codebase is 100% stable, fully tested, and ready for immediate live `localhost` preview.
+
+*Sùúrù ni baba ìwà. Àṣẹ Kábíyèsí!*

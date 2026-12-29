@@ -102,7 +102,7 @@ export default function AarinimoSearchCore({
         <div id="central-tooth-search-anchor" style={{ position: 'relative', width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
           <div className="dust-heart" style={{ position: 'absolute', width: '380px', height: '380px', background: 'radial-gradient(circle, rgba(212, 175, 55, 0.22) 0%, rgba(251, 191, 36, 0.08) 55%, transparent 75%)', borderRadius: '50%', pointerEvents: 'none', top: '10px' }} />
 
-          <svg viewBox="0 0 640 430" style={{ width: '100%', maxWidth: '620px', height: 'auto', filter: 'drop-shadow(0 20px 45px rgba(0,0,0,0.9))' }} fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg viewBox="0 -110 640 545" style={{ width: '100%', maxWidth: '580px', height: 'auto', filter: 'drop-shadow(0 18px 36px rgba(0,0,0,0.85))' }} fill="none" xmlns="http://www.w3.org/2000/svg">
             <defs>
               <linearGradient id="oponBronzeRim" x1="0%" y1="0%" x2="100%" y2="100%">
                 <stop offset="0%" stopColor="#fef08a" stopOpacity="0.95" />
@@ -137,7 +137,7 @@ export default function AarinimoSearchCore({
                 onChange={(e) => setQuery(e.target.value)}
                 onFocus={() => setIsFocused(true)}
                 onBlur={() => setIsFocused(false)}
-                placeholder={orukoMode ? 'Orúkọ Mi: Enter a Yorùbá name...' : 'Search heritage...'}
+                placeholder={orukoMode ? 'Enter a Yorùbá name...' : 'Try "Orin", "Ade", or ask...'}
                 style={{ flex: 1, minWidth: 0, background: 'transparent', border: 'none', color: '#f8fafc', fontSize: '16px', fontWeight: 600, outline: 'none' }}
               />
               {query && (
@@ -163,8 +163,8 @@ export default function AarinimoSearchCore({
               </button>
             </div>
 
-            <p style={{ marginTop: '7px', fontSize: '0.73rem', color: '#94a3b8', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', flexWrap: 'wrap' }}>
-              <span>Type naturally in plain letters — tone marks optional.</span>
+            <p style={{ marginTop: '7px', fontSize: '0.72rem', color: '#94a3b8', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', flexWrap: 'wrap', lineHeight: 1.4 }}>
+              <span>Search any Yorùbá concept, regalia, Odù Ifá, or lineage—with or without tone marks.</span>
               <button
                 type="button"
                 onClick={() => { const next = !orukoMode; setOrukoMode(next); if (next && !query) setQuery('Oyegunle'); }}

@@ -29,7 +29,7 @@ export default function Tier14KnowledgeAccordion({
     ['8. Etymology, Linguistics & Philosophy', etymologyText, false],
     ['9. Materiality & Craftsmanship', topMatch.details?.material_and_craftsmanship || 'Indigenous craftsmanship and materials.', false],
     ['10. Social Protocol & Ritual Context', topMatch.details?.social_and_ritual_context || 'Integral to royal court and ancestral rites.', false],
-    ['11. Proverbs & Praise Poetry (Oríkì)', Array.isArray(topMatch.details?.proverbs_and_oral_traditions) ? topMatch.details?.proverbs_and_oral_traditions.join('; ') : topMatch.details?.proverbs_and_oral_traditions || 'Preserved across oral verse.', false],
+    ['11. Proverbs & Praise Poetry (Oríkì)', Array.isArray(topMatch.details?.proverbs_and_oral_traditions) && topMatch.details?.proverbs_and_oral_traditions.length > 0 ? topMatch.details.proverbs_and_oral_traditions : [topMatch.details?.proverbs_and_oral_traditions || 'Preserved across oral verse.'], 'list'],
     ['12. Transatlantic Diaspora Connections', topMatch.details?.diaspora_connections || 'Survives in Brazil Candomblé and Cuban Santería.', false],
     ['13. Geographical Origin', topMatch.details?.geographical_origin || 'Yorùbáland (Southwestern Nigeria & Diaspora)', false],
     ['14. Curatorial & Ethical Guidelines', topMatch.details?.curatorial_and_ethical_guidelines || topMatch.details?.curatorial_guidelines || topMatch.details?.media_production_notes || 'Ensure authentic period representation and correct tonal pronunciation.', false]
@@ -56,10 +56,16 @@ export default function Tier14KnowledgeAccordion({
             Standardized 14-Tier Cultural Knowledge Graph Metadata Schema.
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: '14px' }}>
-            {tier14Items.map(([label, val, isCode]) => (
+            {tier14Items.map(([label, val, mode]) => (
               <div key={label} style={{ background: 'rgba(0,0,0,0.3)', padding: '14px', borderRadius: '8px', border: '1px solid var(--border-subtle)' }}>
                 <strong style={{ color: 'var(--gold-light)' }}>{label}:</strong>
-                <p style={{ fontSize: '0.88rem', marginTop: '4px' }}>{isCode ? <code>{val}</code> : val}</p>
+                {mode === 'list' && Array.isArray(val) ? (
+                  <ul style={{ margin: '6px 0 0 0', paddingLeft: '18px', fontSize: '0.86rem', lineHeight: 1.6, display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                    {val.map((p, idx) => <li key={idx}>{p}</li>)}
+                  </ul>
+                ) : (
+                  <p style={{ fontSize: '0.88rem', marginTop: '4px' }}>{mode === true ? <code>{val}</code> : val}</p>
+                )}
               </div>
             ))}
           </div>

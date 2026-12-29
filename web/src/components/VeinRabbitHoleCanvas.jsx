@@ -199,15 +199,8 @@ export default function VeinRabbitHoleCanvas({
               stroke="#0f172a"
               strokeWidth="2"
             />
-            <text
-              x={474}
-              y={12}
-              fill="#fbbf24"
-              fontSize="11"
-              fontWeight="700"
-              style={{ letterSpacing: '0.05em' }}
-            >
-              👑 ÀÁRÍN ÌMỌ̀ ({graph.rootQuery || nodes[0]?.title})
+            <text x={474} y={12} fill="#fbbf24" fontSize="11" fontWeight="700" style={{ letterSpacing: '0.05em' }}>
+              ◉ ÀÁRÍN ÌMỌ̀ ({graph.rootQuery || nodes[0]?.title})
             </text>
           </g>
 
@@ -215,64 +208,17 @@ export default function VeinRabbitHoleCanvas({
           {nodes.map((node) => {
             const coord = layout.nodeCoords[node.nodeId];
             if (!coord) return null;
-
             const isCurrent = activeNode?.nodeId === node.nodeId;
             const isInLineage = activeLineageIds.has(node.nodeId);
             const pillW = 196;
             const pillH = 44;
 
             return (
-              <g
-                key={node.nodeId}
-                transform={`translate(${coord.x - pillW / 2}, ${coord.y - pillH / 2})`}
-                style={{ cursor: 'pointer' }}
-                onClick={() => onRetraceToNode(node.nodeId)}
-              >
-                <rect
-                  width={pillW}
-                  height={pillH}
-                  rx={12}
-                  ry={12}
-                  fill={
-                    isCurrent
-                      ? 'rgba(217, 119, 6, 0.28)'
-                      : isInLineage
-                      ? 'rgba(22, 32, 54, 0.96)'
-                      : 'rgba(15, 23, 42, 0.78)'
-                  }
-                  stroke={
-                    isCurrent
-                      ? '#fbbf24'
-                      : isInLineage
-                      ? 'rgba(217, 119, 6, 0.65)'
-                      : 'rgba(148, 163, 184, 0.25)'
-                  }
-                  strokeWidth={isCurrent ? 2.2 : 1.3}
-                />
-                <circle
-                  cx={16}
-                  cy={pillH / 2}
-                  r={5}
-                  fill={isCurrent ? '#34d399' : isInLineage ? '#fbbf24' : '#64748b'}
-                />
-                <text
-                  x={28}
-                  y={18}
-                  fill="#fbbf24"
-                  fontSize="9.5"
-                  fontWeight="700"
-                >
-                  {`HOP #${node.depth} • ${(node.relationLabel || 'VEIN NODE').toUpperCase().slice(0, 18)}`}
-                </text>
-                <text
-                  x={28}
-                  y={33}
-                  fill="#f8fafc"
-                  fontSize="12.5"
-                  fontWeight="700"
-                >
-                  {node.title.length > 20 ? node.title.slice(0, 19) + '…' : node.title}
-                </text>
+              <g key={node.nodeId} transform={`translate(${coord.x - pillW / 2}, ${coord.y - pillH / 2})`} style={{ cursor: 'pointer' }} onClick={() => onRetraceToNode(node.nodeId)}>
+                <rect width={pillW} height={pillH} rx={12} ry={12} fill={isCurrent ? 'rgba(217, 119, 6, 0.28)' : isInLineage ? 'rgba(22, 32, 54, 0.96)' : 'rgba(15, 23, 42, 0.78)'} stroke={isCurrent ? '#fbbf24' : isInLineage ? 'rgba(217, 119, 6, 0.65)' : 'rgba(148, 163, 184, 0.25)'} strokeWidth={isCurrent ? 2.2 : 1.3} />
+                <circle cx={16} cy={pillH / 2} r={5} fill={isCurrent ? '#34d399' : isInLineage ? '#fbbf24' : '#64748b'} />
+                <text x={28} y={18} fill="#fbbf24" fontSize="9.5" fontWeight="700">{`HOP #${node.depth} • ${(node.relationLabel || 'VEIN NODE').toUpperCase().slice(0, 18)}`}</text>
+                <text x={28} y={33} fill="#f8fafc" fontSize="12.5" fontWeight="700">{node.title.length > 20 ? node.title.slice(0, 19) + '…' : node.title}</text>
               </g>
             );
           })}
@@ -280,55 +226,19 @@ export default function VeinRabbitHoleCanvas({
       </div>
 
       {/* Breadcrumb Quick-Jump Strip for Mobile & Rapid Ancestor Retracing */}
-      <div
-        style={{
-          marginTop: '8px',
-          display: 'flex',
-          alignItems: 'center',
-          gap: '6px',
-          flexWrap: 'wrap',
-          fontSize: '0.78rem',
-          color: 'var(--text-secondary)'
-        }}
-      >
+      <div style={{ marginTop: '8px', display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap', fontSize: '0.78rem', color: 'var(--text-secondary)' }}>
         <span style={{ color: 'var(--text-muted)', display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
           <Sparkles size={12} color="#d4af37" /> Click any node on the vein to retrace:
         </span>
-        <button
-          type="button"
-          onClick={() => onRetraceToNode('AARIN_ROOT')}
-          style={{
-            background: 'rgba(212, 175, 55, 0.12)',
-            border: '1px solid rgba(212, 175, 55, 0.35)',
-            color: 'var(--gold-light)',
-            borderRadius: '999px',
-            padding: '2px 9px',
-            fontSize: '0.74rem',
-            cursor: 'pointer',
-            fontWeight: 700
-          }}
-        >
-          👑 Àárín Ìmọ̀
+        <button type="button" onClick={() => onRetraceToNode('AARIN_ROOT')} style={{ background: 'rgba(212, 175, 55, 0.12)', border: '1px solid rgba(212, 175, 55, 0.35)', color: 'var(--gold-light)', borderRadius: '999px', padding: '2px 9px', fontSize: '0.74rem', cursor: 'pointer', fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+          <Compass size={11} color="#fbbf24" /> Àárín Ìmọ̀
         </button>
         {nodes.map((n, idx) => {
           const isCurrent = activeNode?.nodeId === n.nodeId;
           return (
             <React.Fragment key={n.nodeId}>
               <span style={{ color: '#d97706' }}>──►</span>
-              <button
-                type="button"
-                onClick={() => onRetraceToNode(n.nodeId)}
-                style={{
-                  background: isCurrent ? 'rgba(16, 185, 129, 0.2)' : 'rgba(255, 255, 255, 0.05)',
-                  border: isCurrent ? '1px solid #10b981' : '1px solid rgba(255, 255, 255, 0.12)',
-                  color: isCurrent ? '#34d399' : '#f8fafc',
-                  borderRadius: '999px',
-                  padding: '2px 10px',
-                  fontSize: '0.75rem',
-                  cursor: 'pointer',
-                  fontWeight: isCurrent ? 700 : 500
-                }}
-              >
+              <button type="button" onClick={() => onRetraceToNode(n.nodeId)} style={{ background: isCurrent ? 'rgba(16, 185, 129, 0.2)' : 'rgba(255, 255, 255, 0.05)', border: isCurrent ? '1px solid #10b981' : '1px solid rgba(255, 255, 255, 0.12)', color: isCurrent ? '#34d399' : '#f8fafc', borderRadius: '999px', padding: '2px 10px', fontSize: '0.75rem', cursor: 'pointer', fontWeight: isCurrent ? 700 : 500 }}>
                 {idx + 1}. {n.title}
               </button>
             </React.Fragment>

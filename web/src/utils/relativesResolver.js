@@ -100,12 +100,20 @@ export function resolveKnowledgeGraphRelatives(topMatch, masterCorpus, limit = 6
   const selfTitleNFC = normalizeNFC(topMatch.title || details.title);
   const selfTitleClean = stripAccents(topMatch.title || details.title);
   const seenIds = new Set([topMatch.id, topMatch.title, details.id, details.title].filter(Boolean));
+  const blockedSV = new Set();
+  for (const sv of [...(topMatch.sub_variants || []), ...(details.sub_variants || [])]) {
+    const svTitle = typeof sv === 'string' ? sv : (sv?.title || sv?.id || '');
+    if (!svTitle) continue;
+    seenIds.add(svTitle);
+    if (typeof sv === 'object' && sv?.id) seenIds.add(sv.id);
+    blockedSV.add(normalizeNFC(svTitle));
+    blockedSV.add(stripAccents(svTitle));
+  }
   const resolved = [];
 
   const pushUnique = (cand) => {
-    if (!cand) return;
-    if (seenIds.has(cand.id) || seenIds.has(cand.title)) return;
-    if (normalizeNFC(cand.title) === selfTitleNFC) return;
+    if (!cand || seenIds.has(cand.id) || seenIds.has(cand.title) || normalizeNFC(cand.title) === selfTitleNFC) return;
+    if (blockedSV.has(normalizeNFC(cand.title)) || blockedSV.has(stripAccents(cand.title))) return;
     seenIds.add(cand.id);
     seenIds.add(cand.title);
     resolved.push(cand);

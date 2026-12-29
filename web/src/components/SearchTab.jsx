@@ -8,8 +8,8 @@ import TonalDisambiguationFork from './TonalDisambiguationFork';
 import ZeroHitCard from './ZeroHitCard';
 import { detectTonalHomographs } from '../utils/tonalDisambiguator';
 import { resolveKnowledgeGraphRelatives } from '../utils/relativesResolver';
-import { hydrateSubVariantFromParent, findSubVariantMatchInCorpus } from '../utils/subVariantHydrator';
-import { extractTonalContour } from '../utils/tonalContour';
+import { findSubVariantMatchInCorpus, slugifyVariant } from '../utils/subVariantHydrator';
+import { extractTonalContour, stripAccents } from '../utils/tonalContour';
 import { searchRankedCorpusWithScores, syncDeepLinkUrl, readDeepLinkParams } from '../utils/localRankedSearch';
 import { hydrateEntityForBento } from '../utils/bentoHydrator';
 import { resolveOnomasticZeroShot } from '../utils/onomasticBridge';
@@ -27,6 +27,8 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
   const [isFocused, setIsFocused] = useState(false);
   const [orukoMode, setOrukoMode] = useState(false);
   const [pendingFork, setPendingFork] = useState(null);
+  const [sentenceBridgeQuery, setSentenceBridgeQuery] = useState(null);
+  const [activeUnindexedVariant, setActiveUnindexedVariant] = useState(null);
 
   const busyRef = useRef(false);
   const searchSeq = useRef(0);
@@ -51,75 +53,90 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
       setHasSearched(true);
       setIsFocused(false);
       setOrukoMode(false);
+      setSentenceBridgeQuery(null);
+      setActiveUnindexedVariant(null);
 
       try {
-        // Submit-time Disambiguation Fork Gate: pause Trail & BentoDeck until seeker selects a path
+        // 1. Submit-time Disambiguation Fork Gate
         const forkHits = !options.forkSelected && !options.isBranchHop ? detectTonalHomographs(q, masterCorpus) : [];
         if (forkHits.length > 1) {
           setResults(null);
           setPendingFork({ query: q, candidates: forkHits });
-          logFieldEvent({ raw_query: q, is_zero_hit: false, fork_triggered: true, latency_ms: performance.now() - t0 });
+          logFieldEvent({ event_type: 'TONAL_FORK', raw_query: q, is_zero_hit: false, fork_triggered: true, latency_ms: performance.now() - t0 });
           return;
         }
         setPendingFork(null);
 
         let rankedEntities = [];
+        let unindexedVariantHit = null;
+        let usedSentenceBridge = false;
+
+        // 2. STANDALONE PREEMPTION ABSOLUTE: Exact ID or local ranked corpus ALWAYS beats sub-variants!
         const exactById = CORPUS_BY_ID.get(q);
         if (exactById) {
           rankedEntities = [hydrateEntityForBento(exactById, 1.0)];
+          if (options.variantSlug && Array.isArray(exactById.sub_variants)) {
+            const matchedSv = exactById.sub_variants.find((sv) => slugifyVariant(typeof sv === 'string' ? sv : sv?.title) === options.variantSlug);
+            if (matchedSv) unindexedVariantHit = { variantTitle: typeof matchedSv === 'string' ? matchedSv : matchedSv.title, variantSlug: options.variantSlug };
+          }
         } else {
-          const svMatch = findSubVariantMatchInCorpus(q, masterCorpus);
-          if (svMatch) {
-            rankedEntities = [hydrateEntityForBento(hydrateSubVariantFromParent(svMatch.variantTitle, svMatch.parent), 1.0)];
+          const localScored = searchRankedCorpusWithScores(q, masterCorpus);
+          const topLocal = localScored[0];
+
+          if (topLocal && topLocal.score >= 120) {
+            rankedEntities = localScored.slice(0, 6).map((m, idx) =>
+              hydrateEntityForBento(m.entity, idx === 0 ? 0.995 : Math.max(0.70, 0.90 - idx * 0.05))
+            );
           } else {
-            const localScored = searchRankedCorpusWithScores(q, masterCorpus);
-            const topLocal = localScored[0];
-
-            if (topLocal && topLocal.score >= 120) {
+            // 3. Honest Parent-Anchor for unindexed sub-variants (ZERO fake 14-tier cloning!)
+            const svMatch = findSubVariantMatchInCorpus(q, masterCorpus);
+            if (svMatch) {
+              unindexedVariantHit = svMatch;
+              rankedEntities = [hydrateEntityForBento(svMatch.parent, 1.0)];
+            } else if (topLocal && topLocal.score >= 40) {
+              // 4. Sub-25ms local Sentence-Query Bridge (no hanging 1,200ms dead timeout!)
               rankedEntities = localScored.slice(0, 6).map((m, idx) =>
-                hydrateEntityForBento(m.entity, idx === 0 ? 0.995 : Math.max(0.70, 0.90 - idx * 0.05))
+                hydrateEntityForBento(m.entity, idx === 0 ? 0.96 : 0.85 - idx * 0.05)
               );
-            } else if (apiBaseUrl && !apiBaseUrl.includes('localhost')) {
-              const controller = new AbortController();
-              const timeoutId = setTimeout(() => controller.abort(), 1200);
-              try {
-                const headers = {
-                  'Content-Type': 'application/json',
-                  ...(import.meta.env.VITE_AGBA_API_KEY ? { 'X-AGBA-API-KEY': import.meta.env.VITE_AGBA_API_KEY } : {})
-                };
-                const res = await fetch(`${apiBaseUrl.replace(/\/$/, '')}/v6/retrieve/deep-context`, {
-                  method: 'POST', signal: controller.signal, headers,
-                  body: JSON.stringify({ query: q, cultural_domain: 'Comprehensive', top_k: 6 })
-                });
-                if (res.ok) {
-                  const data = await res.json();
-                  if (data?.ranked_entities?.length > 0) {
-                    rankedEntities = data.ranked_entities.map((e, idx) => hydrateEntityForBento(e, e.fusion_score || (idx === 0 ? 0.995 : 0.88 - idx * 0.05)));
-                  }
-                }
-              } catch (_) { /* offline / timeout safe */ } finally { clearTimeout(timeoutId); }
-            }
-
-            if (rankedEntities.length === 0 && topLocal && topLocal.score >= 40) {
-              rankedEntities = localScored.slice(0, 6).map((m, idx) => hydrateEntityForBento(m.entity, idx === 0 ? 0.96 : 0.85 - idx * 0.05));
+              const qWords = q.split(/\s+/).filter(Boolean).length;
+              if (qWords >= 3 && !stripAccents(topLocal.entity.title).includes(stripAccents(q))) usedSentenceBridge = true;
             }
           }
         }
 
-        const onomasticEntity = resolveOnomasticZeroShot(q, masterCorpus, rankedEntities);
-        if (onomasticEntity) {
-          const synth = hydrateEntityForBento(onomasticEntity, 0.99);
-          rankedEntities = [synth, ...rankedEntities.filter((e) => e.id !== synth.id)].slice(0, 6);
+        if (!unindexedVariantHit) {
+          const onomasticEntity = resolveOnomasticZeroShot(q, masterCorpus, rankedEntities);
+          if (onomasticEntity) {
+            const synth = hydrateEntityForBento(onomasticEntity, 0.99);
+            rankedEntities = [synth, ...rankedEntities.filter((e) => e.id !== synth.id)].slice(0, 6);
+          }
         }
 
         if (seq !== searchSeq.current) return;
         const primaryEntity = rankedEntities[0] || null;
-        logFieldEvent({ raw_query: q, top_match_id: primaryEntity?.id, top_match_title: primaryEntity?.title, category: primaryEntity?.category, fusion_score: primaryEntity?.fusion_score, is_zero_hit: !primaryEntity, fork_triggered: false, fork_selected: options.forkSelected || null, clicked_relative_or_variant: options.isBranchHop ? (primaryEntity?.title || q) : null, latency_ms: performance.now() - t0 });
+        const eventType = !primaryEntity ? 'ZERO_HIT' : unindexedVariantHit ? 'UNINDEXED_SUBVARIANT_HONEST_PARENT' : 'STANDALONE_HIT';
+
+        logFieldEvent({
+          event_type: eventType,
+          raw_query: q,
+          top_match_id: primaryEntity?.id,
+          top_match_title: primaryEntity?.title,
+          category: primaryEntity?.category,
+          fusion_score: primaryEntity?.fusion_score,
+          is_zero_hit: !primaryEntity,
+          fork_triggered: false,
+          fork_selected: options.forkSelected || null,
+          unindexed_variant_requested: unindexedVariantHit?.variantTitle || null,
+          clicked_relative_or_variant: options.isBranchHop ? (unindexedVariantHit?.variantTitle || primaryEntity?.title || q) : null,
+          latency_ms: performance.now() - t0
+        });
 
         if (primaryEntity) {
           setResults({ status: 'success', ranked_entities: rankedEntities });
-          syncDeepLinkUrl(primaryEntity.id);
-          if (options.isBranchHop) branchVeinToRelative(primaryEntity, options.relationLabel || 'Rabbit-Hole Hop');
+          setActiveUnindexedVariant(unindexedVariantHit?.variantTitle || null);
+          setSentenceBridgeQuery(usedSentenceBridge ? q : null);
+          syncDeepLinkUrl(primaryEntity.id, unindexedVariantHit?.variantSlug || null);
+          if (options.isBranchHop && !unindexedVariantHit) branchVeinToRelative(primaryEntity, options.relationLabel || 'Rabbit-Hole Hop');
           else (startVeinFromHearth || startVeinFromOpon || startVeinFromTooth)(q, primaryEntity);
         } else {
           setErrorMsg(q);
@@ -131,15 +148,15 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
         busyRef.current = false;
       }
     },
-    [apiBaseUrl, branchVeinToRelative, query, startVeinFromHearth, startVeinFromOpon, startVeinFromTooth]
+    [branchVeinToRelative, query, startVeinFromHearth, startVeinFromOpon, startVeinFromTooth]
   );
 
-  // Prototype-safe Immutable-ID Deep Link hydration (?id= / ?entity= / ?q=)
+  // Reload-safe Immutable-ID + Variant Deep Link hydration (?id=<parentId>&variant=<slug> | ?q=)
   useEffect(() => {
     if (deepLinkRanRef.current) return;
     deepLinkRanRef.current = true;
-    const { directEntity, rawQ } = readDeepLinkParams(CORPUS_BY_ID, masterCorpus);
-    if (directEntity) { setQuery(directEntity.title); executeSearch(directEntity.id, { isBranchHop: false }); }
+    const { directEntity, rawQ, rawVariant } = readDeepLinkParams(CORPUS_BY_ID, masterCorpus);
+    if (directEntity) { setQuery(directEntity.title); executeSearch(directEntity.id, { isBranchHop: false, variantSlug: rawVariant || null }); }
     else if (rawQ) { setQuery(rawQ); executeSearch(rawQ, { isBranchHop: false }); }
   }, [executeSearch]);
 
@@ -154,6 +171,8 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
   const handleRetraceVeinNode = useCallback((nodeId) => {
     setPendingFork(null);
     setOrukoMode(false);
+    setActiveUnindexedVariant(null);
+    setSentenceBridgeQuery(null);
     const retraced = retraceToNode(nodeId);
     if (retraced?.entityData) {
       setQuery(retraced.title);
@@ -174,7 +193,8 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
 
   const handleClearAll = () => {
     setQuery(''); setResults(null); setErrorMsg(''); setPendingFork(null);
-    setOrukoMode(false); setHasSearched(false); resetRabbitHole(); syncDeepLinkUrl(null);
+    setOrukoMode(false); setHasSearched(false); setSentenceBridgeQuery(null);
+    setActiveUnindexedVariant(null); resetRabbitHole(); syncDeepLinkUrl(null);
   };
 
   const topMatch = results?.ranked_entities?.[0] || (activeNode?.entityData ? hydrateEntityForBento(activeNode.entityData) : null);
@@ -237,6 +257,8 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
             relatedMatches={relatedMatches} onBranchToRelative={handleBranchToRelative}
             onOpenFeedback={onOpenFeedback} masterCorpus={masterCorpus}
             prevNode={prevNode} onRetracePrev={handleRetraceVeinNode}
+            sentenceBridgeQuery={sentenceBridgeQuery}
+            activeUnindexedVariant={activeUnindexedVariant}
           />
         </>
       )}
