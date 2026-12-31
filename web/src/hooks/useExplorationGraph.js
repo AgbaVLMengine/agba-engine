@@ -1,7 +1,9 @@
 import { useState, useRef, useCallback, useEffect, useMemo } from 'react';
 import masterCorpus from '../data/yoruba_master_corpus.json';
+import { loadRecentTrails, saveRecentTrail, clearRecentTrailsStorage } from '../utils/recentTrailsStorage';
 
 const STORAGE_KEY = 'agba_vein_rabbit_hole_v1';
+const CORPUS_BY_ID = new Map(masterCorpus.filter((e) => e && e.id).map((e) => [e.id, e]));
 
 export const PEER_CULTURES = {
   yoruba: {
@@ -56,6 +58,7 @@ export const PEER_CULTURES = {
 
 export function useExplorationGraph(activeCulture = 'yoruba') {
   const navLockRef = useRef(false);
+  const [recentTrails, setRecentTrails] = useState(() => loadRecentTrails(CORPUS_BY_ID));
 
   const [graph, setGraph] = useState(() => {
     try {
@@ -69,61 +72,36 @@ export function useExplorationGraph(activeCulture = 'yoruba') {
     } catch (_) {
       // ignore sessionStorage read issues
     }
-    return {
-      rootQuery: '',
-      cultureId: activeCulture,
-      nodes: [],
-      edges: [],
-      activeNodeId: null
-    };
+    return { rootQuery: '', cultureId: activeCulture, nodes: [], edges: [], activeNodeId: null };
   });
 
   useEffect(() => {
-    try {
-      sessionStorage.setItem(STORAGE_KEY, JSON.stringify(graph));
-    } catch (_) {
-      // ignore quota limits
-    }
+    try { sessionStorage.setItem(STORAGE_KEY, JSON.stringify(graph)); } catch (_) { /* noop */ }
   }, [graph]);
 
   // Seed the primary arterial vein from the Central Tooth to Node 1
   const startVeinFromTooth = useCallback((queryText, firstEntity) => {
     if (navLockRef.current || !firstEntity) return;
     navLockRef.current = true;
-
     const entityId = firstEntity.id || firstEntity.entity_id || firstEntity.title;
     const firstNodeId = `node_1_0_${entityId}`;
     const firstNode = {
-      nodeId: firstNodeId,
-      entityId,
-      title: firstEntity.title,
-      category: firstEntity.category || 'Sovereign Concept',
-      depth: 1,
-      parentNodeId: 'AARIN_ROOT',
-      branchIndex: 0,
-      relationLabel: 'Root Search Anchor',
-      queryContext: queryText,
-      entityData: firstEntity
+      nodeId: firstNodeId, entityId, title: firstEntity.title,
+      category: firstEntity.category || 'Sovereign Concept', depth: 1,
+      parentNodeId: 'AARIN_ROOT', branchIndex: 0, relationLabel: 'Root Search Anchor',
+      queryContext: queryText, entityData: firstEntity
     };
-
-    setGraph({
-      rootQuery: queryText,
-      cultureId: activeCulture,
-      nodes: [firstNode],
-      edges: [
-        {
-          edgeId: `edge_TOOTH_ROOT_to_${firstNodeId}`,
-          fromId: 'TOOTH_ROOT',
-          toId: firstNodeId,
-          relationType: 'PRIMARY_SEARCH_VEIN'
-        }
-      ],
-      activeNodeId: firstNodeId
+    setGraph((prev) => {
+      if (prev.nodes.length >= 1 && (prev.nodes.length > 1 || prev.nodes[0]?.entityId !== entityId)) {
+        setRecentTrails(saveRecentTrail(prev.nodes, CORPUS_BY_ID));
+      }
+      return {
+        rootQuery: queryText, cultureId: activeCulture, nodes: [firstNode],
+        edges: [{ edgeId: `edge_TOOTH_ROOT_to_${firstNodeId}`, fromId: 'TOOTH_ROOT', toId: firstNodeId, relationType: 'PRIMARY_SEARCH_VEIN' }],
+        activeNodeId: firstNodeId
+      };
     });
-
-    setTimeout(() => {
-      navLockRef.current = false;
-    }, 120);
+    setTimeout(() => { navLockRef.current = false; }, 120);
   }, [activeCulture]);
 
   // Grow/branch a new vein thread when clicking deeper into related entries or variants
@@ -204,14 +182,49 @@ export function useExplorationGraph(activeCulture = 'yoruba') {
   }, [graph.nodes]);
 
   const resetRabbitHole = useCallback(() => {
-    setGraph({
-      rootQuery: '',
-      cultureId: activeCulture,
-      nodes: [],
-      edges: [],
-      activeNodeId: null
+    setGraph((prev) => {
+      if (prev.nodes.length >= 1) setRecentTrails(saveRecentTrail(prev.nodes, CORPUS_BY_ID));
+      return { rootQuery: '', cultureId: activeCulture, nodes: [], edges: [], activeNodeId: null };
     });
   }, [activeCulture]);
+
+  const restoreTrailFromIds = useCallback((nodeIds, corpusMap = CORPUS_BY_ID) => {
+    if (!Array.isArray(nodeIds) || nodeIds.length === 0) return null;
+    const entities = nodeIds
+      .map((id) => (corpusMap instanceof Map ? corpusMap.get(id) : corpusMap?.[id]))
+      .filter(Boolean);
+    if (entities.length === 0) return null;
+    const nodes = [];
+    const edges = [];
+    entities.forEach((ent, idx) => {
+      const nodeId = `node_${idx + 1}_0_${ent.id}`;
+      const parentNodeId = idx === 0 ? 'AARIN_ROOT' : nodes[idx - 1].nodeId;
+      nodes.push({
+        nodeId, entityId: ent.id, title: ent.title,
+        category: ent.category || 'Heritage Canon', depth: idx + 1,
+        parentNodeId, branchIndex: 0,
+        relationLabel: idx === 0 ? 'Root Search Anchor' : 'Restored Trail Step',
+        queryContext: ent.title, entityData: ent
+      });
+      edges.push({
+        edgeId: `edge_${idx === 0 ? 'TOOTH_ROOT' : parentNodeId}_to_${nodeId}`,
+        fromId: idx === 0 ? 'TOOTH_ROOT' : parentNodeId,
+        toId: nodeId,
+        relationType: idx === 0 ? 'PRIMARY_SEARCH_VEIN' : 'Restored Trail Step'
+      });
+    });
+    const lastNode = nodes[nodes.length - 1];
+    setGraph({
+      rootQuery: entities[0].title,
+      cultureId: activeCulture,
+      nodes, edges, activeNodeId: lastNode.nodeId
+    });
+    return entities[entities.length - 1];
+  }, [activeCulture]);
+
+  const clearRecentTrails = useCallback(() => {
+    setRecentTrails(clearRecentTrailsStorage());
+  }, []);
 
   const activeNode = useMemo(
     () => graph.nodes.find((n) => n.nodeId === graph.activeNodeId) || null,
@@ -233,11 +246,14 @@ export function useExplorationGraph(activeCulture = 'yoruba') {
     graph,
     activeNode,
     activeLineageIds,
+    recentTrails,
     startVeinFromHearth: startVeinFromTooth,
     startVeinFromOpon: startVeinFromTooth,
     startVeinFromTooth,
     branchVeinToRelative,
     retraceToNode,
-    resetRabbitHole
+    resetRabbitHole,
+    restoreTrailFromIds,
+    clearRecentTrails
   };
 }

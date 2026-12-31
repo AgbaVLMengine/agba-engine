@@ -10,19 +10,19 @@ export default function DiacritizerCard({
 }) {
   return (
     <div className="glass-panel" style={{ padding: '32px', borderRadius: '18px' }}>
-      <div style={{ marginBottom: '24px' }}>
-        <h3 className="font-royal text-gold" style={{ fontSize: '1.6rem', marginBottom: '6px' }}>
-          Universal 25-Letter Yorùbá Orthographic Restorer
+      <div style={{ marginBottom: '22px' }}>
+        <h3 className="font-royal text-gold" style={{ fontSize: '1.55rem', marginBottom: '6px' }}>
+          Tonal &amp; Orthographic Restorer
         </h3>
         <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
-          Restores authentic sub-dots (ẹ, ọ, ṣ) and tonal contours (Àmì Ohùn: Re, Mi, Do) from ASCII input.
+          Restores tonal diacritics and indigenous orthography from plain ASCII text (inaugural canon: 25-letter Yorùbá with sub-dots ẹ, ọ, ṣ and Àmì Ohùn).
         </p>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '24px', marginBottom: '24px' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '20px', marginBottom: '22px' }}>
         <div>
           <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--gold-light)', marginBottom: '8px', fontWeight: 600 }}>
-            Raw ASCII Yorùbá Input:
+            Plain ASCII Input:
           </label>
           <textarea
             value={asciiInput}
@@ -45,7 +45,7 @@ export default function DiacritizerCard({
 
         <div>
           <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--gold-light)', marginBottom: '8px', fontWeight: 600 }}>
-            Pristine 25-Letter Restored Output:
+            Restored Orthographic Output:
           </label>
           <div
             style={{

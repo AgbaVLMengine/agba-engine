@@ -10,24 +10,24 @@ export default function CulturalGlossCard({
 }) {
   return (
     <div className="glass-panel" style={{ padding: '32px', borderRadius: '18px' }}>
-      <div style={{ marginBottom: '24px' }}>
-        <h3 className="font-royal text-gold" style={{ fontSize: '1.6rem', marginBottom: '6px' }}>
-          Sacred Translation & Deep Metaphysical Glossing
+      <div style={{ marginBottom: '22px' }}>
+        <h3 className="font-royal text-gold" style={{ fontSize: '1.55rem', marginBottom: '6px' }}>
+          Cultural Translation &amp; Deep Glossing
         </h3>
         <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
-          Dual-action translation that preserves indigenous philosophical depth without flat colonial truncation.
+          Contextual translation that preserves indigenous philosophical depth rather than flat literal reduction.
         </p>
       </div>
 
-      <div style={{ marginBottom: '24px' }}>
+      <div style={{ marginBottom: '22px' }}>
         <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--gold-light)', marginBottom: '8px', fontWeight: 600 }}>
-          Yorùbá Phrase or Odù Ifá Verse:
+          Heritage Phrase, Proverb, or Verse:
         </label>
         <input
           type="text"
           value={culturalInput}
           onChange={(e) => setCulturalInput(e.target.value)}
-          placeholder="e.g. Èjì Ogbè lori Ọpọ́n Ifá"
+          placeholder="e.g. Èjì Ogbè lórí Ọpọ́n Ifá or Ìwà l'ẹwà"
           style={{
             width: '100%',
             background: 'rgba(15, 23, 42, 0.85)',

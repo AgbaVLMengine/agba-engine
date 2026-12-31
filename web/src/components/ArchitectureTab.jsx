@@ -10,7 +10,7 @@ const FULL_24_SOURCES = [
   '3. Prof. Wándé Abímbọ́lá (1976) — Ifá: An Exposition of Ifá Literary Corpus (Structural mechanics of 256 Odù)',
   '4. Prof. Rowland Abíọ́dún (2014) — Yoruba Art and Language: Seeking the African in African Art (Àṣẹ, Ìwà, Ojú-Inú)',
   '5. Prof. Babátúndé Lawal (1996) — The Gẹ̀lẹ̀dẹ́ Spectacle: Art, Gender, and Social Harmony in an African Culture',
-  '6. Prof. Babátúndé Lawal (2001) — Awòrán: Representing the Self inenga & Yorùbá Classical Statuary',
+  '6. Prof. Babátúndé Lawal (2001) — Awòrán: Representing the Self and Its Metaphysical Other in Yorùbá Art',
   '7. Prof. William Bascom (1969) — Ifa Divination: Communication Between Gods and Men in West Africa',
   '8. Prof. William Bascom (1980) — Sixteen Cowries: Yoruba Divination from Africa to the New World (Ẹẹ́rìndínlógún)',
   '9. Prof. Robert Farris Thompson (1983) — Flash of the Spirit: African & Afro-American Art and Philosophy',
@@ -42,47 +42,48 @@ export default function ArchitectureTab() {
         <h2 className="font-royal text-gold" style={{ fontSize: '2.1rem', marginBottom: '8px', fontWeight: 800 }}>
           Àgbà Engine Operational Matrix
         </h2>
-        <p style={{ color: 'var(--text-secondary)', maxWidth: '780px', margin: '0 auto', fontSize: '0.98rem' }}>
-          Engineered by <strong>Àrùnà Ọlànrewájú Kábírù</strong>. Cross-modal retrieval framework designed to index indigenous knowledge, tonal orthographies, and cultural regalia without sub-token drift or Unicode degradation.
+        <p style={{ color: 'var(--text-secondary)', maxWidth: '780px', margin: '0 auto', fontSize: '0.96rem', lineHeight: 1.55 }}>
+          A cross-modal cultural retrieval framework designed to steward indigenous knowledge, tonal orthographies, and heritage regalia without sub-token drift or Unicode degradation.
         </p>
       </div>
 
       {/* Grid of Core Pillars */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '22px', marginBottom: '32px' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '20px', marginBottom: '30px' }}>
         {/* Pillar 1: Orthography */}
-        <div className="glass-panel" style={{ padding: '24px', borderLeft: '4px solid var(--gold-primary)' }}>
-          <h3 className="font-royal text-gold" style={{ fontSize: '1.25rem', marginBottom: '8px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <Code2 size={20} /> 25-Letter Yorùbá Primacy
+        <div className="glass-panel" style={{ padding: '22px', borderLeft: '4px solid var(--gold-primary)' }}>
+          <h3 className="font-royal text-gold" style={{ fontSize: '1.2rem', marginBottom: '8px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <Code2 size={19} /> Tonal &amp; Indigenous Orthography Fidelity
           </h3>
-          <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: '14px' }}>
-            Standard AI LLMs strip under-dots (`ẹ`, `ọ`, `ṣ`) and tonal accents (`á`, `à`), corrupting tonal semantic meaning. Àgbà Engine enforces dual-retrieval parity: exact tonal match (`1.0000`) and ASCII folding fallback (`0.9600`).
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.88rem', lineHeight: 1.6, marginBottom: '12px' }}>
+            Standard search engines strip under-dots (ẹ, ọ, ṣ) and tonal accents (á, à), collapsing distinct words. Àgbà Engine preserves exact tonal fidelity alongside ASCII-first disambiguation.
           </p>
-          <div style={{ background: 'rgba(0,0,0,0.3)', padding: '10px 14px', borderRadius: '6px', fontSize: '0.85rem' }}>
+          <div style={{ background: 'rgba(0,0,0,0.3)', padding: '9px 12px', borderRadius: '6px', fontSize: '0.82rem' }}>
+            <span style={{ color: 'var(--text-muted)', display: 'block', fontSize: '0.72rem', marginBottom: '3px' }}>Inaugural Canon Examples:</span>
             <code style={{ color: 'var(--gold-light)' }}>Agbádá • Adé Ààrẹ • Ìyùn • Èwù Ìlèkè • Gọ̀mbọ́ • Ọpọ́n Ifá</code>
           </div>
         </div>
 
-        {/* Pillar 2: Architectural Tier Separation */}
-        <div className="glass-panel" style={{ padding: '24px', borderLeft: '4px solid #3b82f6' }}>
-          <h3 className="font-royal text-gold" style={{ fontSize: '1.25rem', marginBottom: '8px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <Lock size={20} /> Tiered Access Separation
+        {/* Pillar 2: Open Public Sanctuary & Institutional Stewardship */}
+        <div className="glass-panel" style={{ padding: '22px', borderLeft: '4px solid #3b82f6' }}>
+          <h3 className="font-royal text-gold" style={{ fontSize: '1.2rem', marginBottom: '8px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <Lock size={19} /> Open Public Sanctuary · Institutional Stewardship
           </h3>
-          <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: '14px' }}>
-            Under sovereign cultural governance, the <strong>Open Source Web Client</strong> is strictly limited to Text & Vision. All <strong>143 Authentic Audio Tokens</strong> (human spoken vocalizations & talking drum glissando) are withheld from client web bundles and reserved exclusively for authorized Enterprise/Institutional API access.
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.88rem', lineHeight: 1.6, marginBottom: '12px' }}>
+            Public cultural discovery—text, provenance, and cleared custodial audio—remains openly accessible for non-commercial educational exploration. Institutional, research, and high-volume API partnerships help sustain long-term archival stewardship.
           </p>
-          <div style={{ display: 'flex', gap: '8px' }}>
-            <span className="badge-emerald">Web: Text & Vision Only</span>
-            <span className="badge-gold">API: Tri-Modal Gated</span>
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+            <span className="badge-emerald">Public Sanctuary: Open Access</span>
+            <span className="badge-gold">Institutional API: Stewarded</span>
           </div>
         </div>
 
-        {/* Pillar 3: Enterprise Hybrid Cloud & Sovereign Global Edge CDN */}
-        <div className="glass-panel" style={{ padding: '24px', borderLeft: '4px solid #10b981' }}>
-          <h3 className="font-royal text-gold" style={{ fontSize: '1.25rem', marginBottom: '8px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <Globe size={20} /> Enterprise Hybrid Cloud & Sovereign Global Edge CDN
+        {/* Pillar 3: Global Archival Infrastructure */}
+        <div className="glass-panel" style={{ padding: '22px', borderLeft: '4px solid #10b981' }}>
+          <h3 className="font-royal text-gold" style={{ fontSize: '1.2rem', marginBottom: '8px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <Globe size={19} /> Global Archival Infrastructure
           </h3>
-          <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: '14px' }}>
-            Deployed on high-concurrency containerized microservices with sub-10ms response latency, pre-baked neural embedding weights, multi-region failover, and global edge caching for museum-grade reliability.
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.88rem', lineHeight: 1.6, marginBottom: '12px' }}>
+            Designed for fast local-first search responsiveness alongside cloud-hosted archival services for dependable cultural access across desktop and mobile devices.
           </p>
           <a
             href="https://agba-enterprise-api-dgefvzanqq-uc.a.run.app/health"
@@ -91,7 +92,7 @@ export default function ArchitectureTab() {
             className="btn-ghost"
             style={{ fontSize: '0.82rem', padding: '6px 12px', textDecoration: 'none' }}
           >
-            Inspect Cloud Run Health Probe <ExternalLink size={14} />
+            Check Archive Service Status <ExternalLink size={14} />
           </a>
         </div>
       </div>
@@ -209,17 +210,17 @@ export default function ArchitectureTab() {
       </div>
 
       {/* Invariants & Ethical Standards */}
-      <div className="glass-panel" style={{ padding: '28px', marginBottom: '36px' }}>
-        <h3 className="font-royal text-gold" style={{ fontSize: '1.4rem', marginBottom: '16px' }}>
-          🏛️ Supreme Corpus Invariants & Ethical Governance
+      <div className="glass-panel" style={{ padding: '26px', marginBottom: '32px' }}>
+        <h3 className="font-royal text-gold" style={{ fontSize: '1.35rem', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <Landmark size={20} color="#d4af37" /> Archive Stewardship &amp; Ethical Governance
         </h3>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '16px', fontSize: '0.92rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '16px', fontSize: '0.9rem' }}>
           <div style={{ display: 'flex', gap: '10px' }}>
             <CheckCircle2 color="#10b981" size={20} style={{ flexShrink: 0, marginTop: '2px' }} />
             <div>
-              <strong style={{ color: 'var(--text-primary)' }}>Supreme Corpus Primacy:</strong>
+              <strong style={{ color: 'var(--text-primary)' }}>Living Heritage Primacy:</strong>
               <p style={{ color: 'var(--text-secondary)', margin: '2px 0 0 0' }}>
-                All visual and acoustic assets are strictly subordinated to Yorùbá canonical ground truth. Museum descriptions yield to native historical records.
+                Visual and acoustic records are anchored to living community traditions and documented indigenous historiography rather than unexamined external labels.
               </p>
             </div>
           </div>
@@ -227,9 +228,9 @@ export default function ArchitectureTab() {
           <div style={{ display: 'flex', gap: '10px' }}>
             <CheckCircle2 color="#10b981" size={20} style={{ flexShrink: 0, marginTop: '2px' }} />
             <div>
-              <strong style={{ color: 'var(--text-primary)' }}>Mandatory Human-in-the-Loop Gate:</strong>
+              <strong style={{ color: 'var(--text-primary)' }}>Curatorial Gatekeeping:</strong>
               <p style={{ color: 'var(--text-secondary)', margin: '2px 0 0 0' }}>
-                Zero unverified images or logic updates enter the master corpus autonomously. All candidate additions require Lead Architect (`Àrùnà Ọlànrewájú Kábírù`) signoff.
+                No unreviewed images, audio stems, or entries enter the archive autonomously. Every addition undergoes structured curatorial review and editorial signoff.
               </p>
             </div>
           </div>
@@ -237,9 +238,9 @@ export default function ArchitectureTab() {
           <div style={{ display: 'flex', gap: '10px' }}>
             <Scale color="#10b981" size={20} style={{ flexShrink: 0, marginTop: '2px' }} />
             <div>
-              <strong style={{ color: 'var(--text-primary)' }}>Sacred Cosmology Reverence & Awo Exclusion:</strong>
+              <strong style={{ color: 'var(--text-primary)' }}>Sacred Boundary Protocol:</strong>
               <p style={{ color: 'var(--text-secondary)', margin: '2px 0 0 0' }}>
-                Strictly excludes restricted initiatory secrets (<em>Ọ̀rọ̀ Awo</em>) from public datasets and upholds sovereign reverence across all Òrìṣà and ancestral lineages.
+                Strictly excludes restricted initiatory knowledge (<em>Ọ̀rọ̀ Awo</em>) from public archives and upholds reverence across all ancestral and spiritual lineages.
               </p>
             </div>
           </div>
@@ -249,7 +250,7 @@ export default function ArchitectureTab() {
             <div>
               <strong style={{ color: 'var(--text-primary)' }}>RAIL-Cultural-Heritage-v1.0 License:</strong>
               <p style={{ color: 'var(--text-secondary)', margin: '2px 0 0 0' }}>
-                Protects indigenous intellectual property and sacred regalia against uncredited commercial exploitation or synthetic model distillation.
+                Protects indigenous intellectual heritage and documented regalia against uncredited commercial exploitation or unauthorized synthetic distillation.
               </p>
             </div>
           </div>

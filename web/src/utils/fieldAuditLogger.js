@@ -1,4 +1,3 @@
-const ENABLED_KEY = 'agba_field_audit_enabled_v1';
 const LOG_KEY = 'agba_field_audit_log_v1';
 const MAX_EVENTS = 500;
 const UPDATE_EVENT = 'agba-field-audit-updated';
@@ -6,22 +5,19 @@ const UPDATE_EVENT = 'agba-field-audit-updated';
 const EMAIL_RX = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
 const PHONE_RX = /(?:\+?\d[\s\-().]*){10,16}/g;
 
-function sanitizeZeroPii(val) {
+export function sanitizeZeroPii(val, maxLen = 120) {
   if (typeof val !== 'string') return '';
-  return val.replace(EMAIL_RX, '[redacted-email]').replace(PHONE_RX, '[redacted-phone]').slice(0, 120);
+  return val.replace(EMAIL_RX, '[redacted-email]').replace(PHONE_RX, '[redacted-phone]').slice(0, maxLen);
 }
 
 function emitUpdate() {
   try { window.dispatchEvent(new Event(UPDATE_EVENT)); } catch (_) { /* noop */ }
 }
 
-// Visibility switch ONLY (?field_audit=1 reveals FieldAuditPill; telemetry records silently always-on)
+// URL-only visibility switch (?field_audit=1 reveals FieldAuditPill; never persisted in localStorage)
 export function isFieldAuditEnabled() {
   try {
-    const param = new URLSearchParams(window.location.search).get('field_audit');
-    if (param === '1') { localStorage.setItem(ENABLED_KEY, '1'); return true; }
-    if (param === '0') { localStorage.removeItem(ENABLED_KEY); return false; }
-    return localStorage.getItem(ENABLED_KEY) === '1';
+    return new URLSearchParams(window.location.search).get('field_audit') === '1';
   } catch (_) {
     return false;
   }

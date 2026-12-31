@@ -1,13 +1,16 @@
-import React, { useMemo } from 'react';
-import { GitBranch, RotateCcw, Sparkles, Compass } from 'lucide-react';
+import React, { useMemo, useState } from 'react';
+import { GitBranch, RotateCcw, Sparkles, Compass, History } from 'lucide-react';
 
 export default function VeinRabbitHoleCanvas({
   graph,
   activeNode,
   activeLineageIds,
   onRetraceToNode,
-  onResetRabbitHole
+  onResetRabbitHole,
+  recentTrails = [],
+  onRestoreTrail
 }) {
+  const [trailsOpen, setTrailsOpen] = useState(false);
   const nodes = graph?.nodes || [];
   const edges = graph?.edges || [];
 
@@ -89,45 +92,33 @@ export default function VeinRabbitHoleCanvas({
           </span>
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
           {nodes.length > 1 && (
-            <button
-              type="button"
-              onClick={() => onRetraceToNode('TOOTH_ROOT')}
-              className="btn-ghost-gold"
-              style={{
-                padding: '5px 12px',
-                fontSize: '0.76rem',
-                borderRadius: '999px',
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '5px'
-              }}
-              title="Retrace the vein back to your first search entry"
-            >
-              <Compass size={13} />
-              Retrace to Origin Anchor (#1: {nodes[0]?.title})
+            <button type="button" onClick={() => onRetraceToNode('TOOTH_ROOT')} className="btn-ghost-gold" style={{ padding: '5px 12px', fontSize: '0.76rem', borderRadius: '999px', display: 'inline-flex', alignItems: 'center', gap: '5px' }} title="Retrace the vein back to your first search entry">
+              <Compass size={13} /> Retrace to Origin Anchor (#1: {nodes[0]?.title})
             </button>
           )}
-          <button
-            type="button"
-            onClick={onResetRabbitHole}
-            className="btn-ghost"
-            style={{
-              padding: '5px 11px',
-              fontSize: '0.75rem',
-              borderRadius: '999px',
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '5px'
-            }}
-            title="Clear vascular trail"
-          >
-            <RotateCcw size={12} />
-            Prune Trail
+          {recentTrails.length > 0 && onRestoreTrail && (
+            <button type="button" onClick={() => setTrailsOpen((v) => !v)} className="btn-ghost" style={{ padding: '5px 11px', fontSize: '0.75rem', borderRadius: '999px', display: 'inline-flex', alignItems: 'center', gap: '5px', borderColor: trailsOpen ? 'rgba(212,175,55,0.55)' : undefined, color: trailsOpen ? '#fbbf24' : undefined }}>
+              <History size={12} /> Recent Trails ({recentTrails.length})
+            </button>
+          )}
+          <button type="button" onClick={onResetRabbitHole} className="btn-ghost" style={{ padding: '5px 11px', fontSize: '0.75rem', borderRadius: '999px', display: 'inline-flex', alignItems: 'center', gap: '5px' }} title="Clear vascular trail">
+            <RotateCcw size={12} /> Prune Trail
           </button>
         </div>
       </div>
+
+      {trailsOpen && recentTrails.length > 0 && (
+        <div className="animate-fade-in" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '6px', marginBottom: '12px', padding: '8px 10px', borderRadius: '10px', background: 'rgba(6, 9, 16, 0.72)', border: '1px solid rgba(212, 175, 55, 0.25)' }}>
+          <span style={{ fontSize: '0.7rem', color: 'var(--text-muted)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em' }}>Jump back to:</span>
+          {recentTrails.map((t) => (
+            <button key={t.rootId} type="button" onClick={() => { setTrailsOpen(false); onRestoreTrail(t); }} style={{ padding: '3px 10px', borderRadius: '999px', background: 'rgba(212, 175, 55, 0.12)', border: '1px solid rgba(212, 175, 55, 0.35)', color: '#fef08a', fontSize: '0.74rem', fontWeight: 600, cursor: 'pointer' }}>
+              {t.count > 1 ? `${t.rootTitle} → ${t.lastTitle} (${t.count})` : t.rootTitle}
+            </button>
+          ))}
+        </div>
+      )}
 
       {/* =====================================================================
           DYNAMIC CUBIC BÉZIER VASCULAR VEIN GRAPH (SVG + INTERACTIVE NODES)

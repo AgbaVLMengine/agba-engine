@@ -30,11 +30,9 @@ export default function EntityBentoDeck({
   if (!topMatch) return null;
 
   const classification = getOntologicalClassification(topMatch, masterCorpus);
-  const effectiveParent = classification?.parentTitle || topMatch.sovereign_parent || topMatch.details?.sovereign_parent;
   const isParent = classification?.tier === ONTOLOGICAL_TIER.SOVEREIGN_PARENT;
-  const isVariant = (classification?.tier === ONTOLOGICAL_TIER.LIVING_VARIANT) ||
-    Boolean(effectiveParent && stripAccents(effectiveParent) !== stripAccents(topMatch.title));
-  const parentTitleToDisplay = classification?.parentTitle || effectiveParent;
+  const parentTitleToDisplay = classification?.parentTitle || null;
+  const isVariant = classification?.tier === ONTOLOGICAL_TIER.LIVING_VARIANT && Boolean(parentTitleToDisplay);
   const etymologyText = topMatch.details?.etymology_and_philosophy || topMatch.etymology_and_philosophy || 'Rooted in ancestral Yorùbá philosophy and cultural identity.';
 
   const currentTitleClean = stripAccents(topMatch.title || '');
@@ -81,7 +79,7 @@ export default function EntityBentoDeck({
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px' }}>
             <span className="badge-gold">
               <Sparkles size={13} />
-              {isParent ? 'SOVEREIGN PARENT CONCEPT' : topMatch.details?.sovereign_parent_status || 'PRIME CANONICAL MATCH (#1)'}
+              {isParent ? 'SOVEREIGN PARENT CONCEPT' : isVariant ? 'LIVING SUB-VARIANT' : 'PRIME CANONICAL MATCH (#1)'}
             </span>
             <span className="badge-emerald">
               Fusion Score: {topMatch.fusion_score ? topMatch.fusion_score.toFixed(4) : '0.9920'}

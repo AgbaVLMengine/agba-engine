@@ -1,4 +1,5 @@
 import React, { useState, useMemo, useRef, useCallback, useEffect } from 'react';
+import { History } from 'lucide-react';
 import masterCorpus from '../data/yoruba_master_corpus.json';
 import { useExplorationGraph, PEER_CULTURES } from '../hooks/useExplorationGraph';
 import AarinimoSearchCore from './AarinimoSearchCore';
@@ -35,9 +36,9 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
   const deepLinkRanRef = useRef(false);
 
   const {
-    graph, activeNode, activeLineageIds,
+    graph, activeNode, activeLineageIds, recentTrails,
     startVeinFromHearth, startVeinFromOpon, startVeinFromTooth,
-    branchVeinToRelative, retraceToNode, resetRabbitHole
+    branchVeinToRelative, retraceToNode, resetRabbitHole, restoreTrailFromIds
   } = useExplorationGraph(activeCulture);
 
   const executeSearch = useCallback(
@@ -117,15 +118,10 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
         const eventType = !primaryEntity ? 'ZERO_HIT' : unindexedVariantHit ? 'UNINDEXED_SUBVARIANT_HONEST_PARENT' : 'STANDALONE_HIT';
 
         logFieldEvent({
-          event_type: eventType,
-          raw_query: q,
-          top_match_id: primaryEntity?.id,
-          top_match_title: primaryEntity?.title,
-          category: primaryEntity?.category,
-          fusion_score: primaryEntity?.fusion_score,
-          is_zero_hit: !primaryEntity,
-          fork_triggered: false,
-          fork_selected: options.forkSelected || null,
+          event_type: eventType, raw_query: q, top_match_id: primaryEntity?.id,
+          top_match_title: primaryEntity?.title, category: primaryEntity?.category,
+          fusion_score: primaryEntity?.fusion_score, is_zero_hit: !primaryEntity,
+          fork_triggered: false, fork_selected: options.forkSelected || null,
           unindexed_variant_requested: unindexedVariantHit?.variantTitle || null,
           clicked_relative_or_variant: options.isBranchHop ? (unindexedVariantHit?.variantTitle || primaryEntity?.title || q) : null,
           latency_ms: performance.now() - t0
@@ -191,6 +187,17 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
     executeSearch(randomConcept, { isBranchHop: false, relationLabel: 'Curated Anchor' });
   };
 
+  const handleRestoreTrail = useCallback((trail) => {
+    const restored = restoreTrailFromIds(trail?.nodeIds, CORPUS_BY_ID);
+    if (!restored) return;
+    const hydrated = hydrateEntityForBento(restored, 0.995);
+    setQuery(hydrated.title); setPendingFork(null); setOrukoMode(false); setErrorMsg('');
+    setActiveUnindexedVariant(null); setSentenceBridgeQuery(null); setHasSearched(true);
+    setResults({ status: 'success', ranked_entities: [hydrated] });
+    syncDeepLinkUrl(hydrated.id);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [restoreTrailFromIds]);
+
   const handleClearAll = () => {
     setQuery(''); setResults(null); setErrorMsg(''); setPendingFork(null);
     setOrukoMode(false); setHasSearched(false); setSentenceBridgeQuery(null);
@@ -224,25 +231,33 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
         corpusCount={masterCorpus.length}
       />
 
+      {activeView === 'IDLE' && recentTrails.length > 0 && (
+        <div className="animate-fade-in" style={{ maxWidth: '680px', margin: '0 auto 18px auto', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: '6px' }}>
+          <span style={{ fontSize: '0.72rem', color: 'var(--text-muted)', display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+            <History size={12} color="#d4af37" /> Recent Trails:
+          </span>
+          {recentTrails.map((t) => (
+            <button key={t.rootId} type="button" onClick={() => handleRestoreTrail(t)} style={{ padding: '4px 11px', borderRadius: '999px', background: 'rgba(15, 23, 42, 0.72)', border: '1px solid rgba(212, 175, 55, 0.3)', color: '#fef08a', fontSize: '0.74rem', fontWeight: 600, cursor: 'pointer' }}>
+              {t.count > 1 ? `${t.rootTitle} → ${t.lastTitle} (${t.count})` : t.rootTitle}
+            </button>
+          ))}
+        </div>
+      )}
+
       {activeView === 'DISAMBIGUATION_FORK' && (
         <TonalDisambiguationFork
-          candidates={pendingFork.candidates}
-          query={pendingFork.query}
-          onSelectCandidate={(candidate) => {
-            setQuery(candidate.title);
-            setPendingFork(null);
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-            executeSearch(candidate.title, { isBranchHop: false, forkSelected: candidate.title });
+          candidates={pendingFork.candidates} query={pendingFork.query}
+          onSelectCandidate={(c) => {
+            setQuery(c.title); setPendingFork(null); window.scrollTo({ top: 0, behavior: 'smooth' });
+            executeSearch(c.title, { isBranchHop: false, forkSelected: c.title });
           }}
         />
       )}
 
       {activeView === 'ZERO_HIT' && (
         <ZeroHitCard
-          query={errorMsg}
-          onTryOrukoMi={() => { setErrorMsg(''); setOrukoMode(true); }}
-          onExploreTrail={handleCuratedDiscovery}
-          onSuggestEntry={() => onOpenFeedback(errorMsg, '')}
+          query={errorMsg} onTryOrukoMi={() => { setErrorMsg(''); setOrukoMode(true); }}
+          onExploreTrail={handleCuratedDiscovery} onSuggestEntry={() => onOpenFeedback(errorMsg, '', 'suggest')}
         />
       )}
 
@@ -251,6 +266,7 @@ export default function SearchTab({ apiBaseUrl, onOpenFeedback }) {
           <VeinRabbitHoleCanvas
             graph={graph} activeNode={activeNode} activeLineageIds={activeLineageIds}
             onRetraceToNode={handleRetraceVeinNode} onResetRabbitHole={handleClearAll}
+            recentTrails={recentTrails} onRestoreTrail={handleRestoreTrail}
           />
           <EntityBentoDeck
             topMatch={topMatch} query={query} tonalContour={tonalContour}

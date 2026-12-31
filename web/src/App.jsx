@@ -12,13 +12,13 @@ import FieldAuditPill from './components/FieldAuditPill';
 export default function App() {
   const [activeTab, setActiveTab] = useState('search');
   const [feedbackOpen, setFeedbackOpen] = useState(false);
-  const [feedbackTarget, setFeedbackTarget] = useState({ concept: '', entityId: '' });
+  const [feedbackTarget, setFeedbackTarget] = useState({ concept: '', entityId: '', mode: 'correction' });
 
   // Dynamically resolve API URL: local port 8000 or production Cloud Run
   const apiBaseUrl = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
-  const handleOpenFeedback = (concept, entityId) => {
-    setFeedbackTarget({ concept, entityId });
+  const handleOpenFeedback = (concept, entityId, mode = 'correction') => {
+    setFeedbackTarget({ concept, entityId, mode });
     setFeedbackOpen(true);
   };
 
@@ -49,12 +49,13 @@ export default function App() {
         )}
       </main>
 
-      {/* Interactive Feedback / Mismatch Reporting Modal */}
+      {/* Interactive Feedback / Suggestion Modal */}
       <FeedbackModal
         isOpen={feedbackOpen}
         onClose={() => setFeedbackOpen(false)}
         defaultConcept={feedbackTarget.concept}
         defaultEntityId={feedbackTarget.entityId}
+        initialMode={feedbackTarget.mode}
         apiBaseUrl={apiBaseUrl}
       />
 

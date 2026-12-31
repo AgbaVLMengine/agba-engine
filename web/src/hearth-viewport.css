@@ -56,7 +56,7 @@
 .opon-search-core-container {
   width: 100%;
   max-width: 100vw;
-  overflow: hidden;
+  overflow: visible;
   box-sizing: border-box;
 }
 

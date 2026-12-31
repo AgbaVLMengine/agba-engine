@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
-import { Search, Image, Cpu, MessageSquare, Languages, ExternalLink, Menu, X } from 'lucide-react';
+import { Search, Image, Cpu, MessageSquare, Languages, Menu, X } from 'lucide-react';
 
 export default function Navbar({ activeTab, setActiveTab }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const tabs = [
     { id: 'search', label: 'Heritage Search', icon: Search },
-    { id: 'chat', label: 'Ọgbọ́n (Cultural Guide)', icon: MessageSquare, badge: 'Guide' },
+    { id: 'chat', label: 'Ọgbọ́n', icon: MessageSquare, badge: 'Guide' },
     { id: 'translate', label: 'Tone & Translate', icon: Languages },
     { id: 'gallery', label: 'Heritage Gallery', icon: Image },
     { id: 'architecture', label: 'How It Works', icon: Cpu }
@@ -125,23 +125,8 @@ export default function Navbar({ activeTab, setActiveTab }) {
           })}
         </nav>
 
-        {/* Right Section: Cloud Run Status & Mobile Hamburger */}
+        {/* Right Section: Mobile Hamburger */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexShrink: 0 }}>
-          <a
-            href="https://agba-enterprise-api-dgefvzanqq-uc.a.run.app/health"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ textDecoration: 'none' }}
-            title="Verify live Cloud Run endpoint"
-            className="cloud-run-badge"
-          >
-            <div className="badge-emerald" style={{ display: 'flex', alignItems: 'center', gap: '5px', cursor: 'pointer', padding: '4px 8px', fontSize: '0.72rem' }}>
-              <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10b981', display: 'inline-block', boxShadow: '0 0 8px #10b981' }}></span>
-              <span className="cloud-run-text">Cloud Run</span>
-              <ExternalLink size={10} />
-            </div>
-          </a>
-
           {/* Mobile Hamburger Toggle Button */}
           <button
             type="button"

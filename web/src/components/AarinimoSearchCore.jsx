@@ -35,7 +35,7 @@ export default function AarinimoSearchCore({
   const handleCultureClick = (cult) => {
     setCultureMenuOpen(false);
     if (!cult.productionUnlocked) {
-      setLockedCultureNotice(`🔒 ${cult.label} Canon is queued for sequential 14-Tier ingestion.`);
+      setLockedCultureNotice(`${cult.label} heritage archive is currently in curatorial preparation.`);
       setTimeout(() => setLockedCultureNotice(''), 4000);
       return;
     }
@@ -89,11 +89,13 @@ export default function AarinimoSearchCore({
 
       {/* 2. CANONICAL BRAND CREST */}
       <div style={{ marginBottom: hasSearched ? '8px' : '14px' }}>
-        <h1 className="font-royal text-gold mobile-heading-compact" style={{ fontSize: hasSearched ? '1.6rem' : '2.45rem', fontWeight: 800, letterSpacing: '0.04em', marginBottom: '3px' }}>
+        <h1 className="font-royal text-gold mobile-heading-compact" style={{ fontSize: hasSearched ? '1.6rem' : '2.45rem', fontWeight: 800, letterSpacing: '0.04em', marginBottom: '4px' }}>
           ÀGBÀ ENGINE
         </h1>
-        <p className="mobile-subtitle-compact" style={{ color: 'var(--text-secondary)', fontSize: hasSearched ? '0.8rem' : '0.9rem', maxWidth: '640px', margin: '0 auto' }}>
-          {cultureMeta.subtitle}
+        <p className="mobile-subtitle-compact" style={{ color: 'var(--text-secondary)', fontSize: hasSearched ? '0.8rem' : '0.9rem', maxWidth: '640px', margin: '0 auto', lineHeight: 1.45 }}>
+          {activeCulture === 'yoruba'
+            ? 'Search any Yorùbá concept, regalia, Odù Ifá, or lineage—with or without tone marks.'
+            : 'Search any cultural concept, royal regalia, oral tradition, or lineage—with or without diacritics.'}
         </p>
       </div>
 
@@ -163,16 +165,17 @@ export default function AarinimoSearchCore({
               </button>
             </div>
 
-            <p style={{ marginTop: '7px', fontSize: '0.72rem', color: '#94a3b8', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', flexWrap: 'wrap', lineHeight: 1.4 }}>
-              <span>Search any Yorùbá concept, regalia, Odù Ifá, or lineage—with or without tone marks.</span>
-              <button
-                type="button"
-                onClick={() => { const next = !orukoMode; setOrukoMode(next); if (next && !query) setQuery('Oyegunle'); }}
-                style={{ background: orukoMode ? 'rgba(212, 175, 55, 0.25)' : 'transparent', border: orukoMode ? '1px solid #fbbf24' : '1px solid rgba(212,175,55,0.35)', borderRadius: '999px', padding: '2px 9px', color: orukoMode ? '#fef08a' : 'var(--gold-light)', fontSize: '0.69rem', fontWeight: 700, cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '4px' }}
-              >
-                <UserCheck size={11} color="#fbbf24" /> {orukoMode ? 'Exit Orúkọ Mi' : 'Orúkọ Mi'}
-              </button>
-            </p>
+            {activeCulture === 'yoruba' && (
+              <div style={{ marginTop: '7px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <button
+                  type="button"
+                  onClick={() => { const next = !orukoMode; setOrukoMode(next); if (next && !query) setQuery('Oyegunle'); }}
+                  style={{ background: orukoMode ? 'rgba(212, 175, 55, 0.25)' : 'transparent', border: orukoMode ? '1px solid #fbbf24' : '1px solid rgba(212,175,55,0.35)', borderRadius: '999px', padding: '2px 10px', color: orukoMode ? '#fef08a' : 'var(--gold-light)', fontSize: '0.7rem', fontWeight: 700, cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '4px' }}
+                >
+                  <UserCheck size={11} color="#fbbf24" /> {orukoMode ? 'Exit Orúkọ Mi' : 'Orúkọ Mi'}
+                </button>
+              </div>
+            )}
 
             {showDiacritics && (
               <div className="opon-diacritics-grid animate-fade-in" style={{ width: '100%', marginTop: '6px', padding: '6px 8px', borderRadius: '12px', background: 'rgba(10, 14, 24, 0.95)', border: '1px solid rgba(212, 175, 55, 0.35)', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '4px', boxShadow: '0 8px 24px rgba(0, 0, 0, 0.85)' }}>
@@ -206,10 +209,10 @@ export default function AarinimoSearchCore({
             <div style={{ fontSize: '0.8rem', color: '#f8fafc', marginBottom: '8px', lineHeight: 1.45 }}><strong>Lineage Covenant:</strong> {onomasticMatch.lineage_meaning}</div>
             {onomasticMatch.sovereign_parents?.length > 0 && (
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
-                <span style={{ fontSize: '0.72rem', color: 'var(--gold-light)', fontWeight: 700 }}>Enter Ancestral Root in {corpusCount.toLocaleString()} Corpus:</span>
+                <span style={{ fontSize: '0.72rem', color: 'var(--gold-light)', fontWeight: 700 }}>Explore Ancestral Root in the Archive:</span>
                 {onomasticMatch.sovereign_parents.map((sp) => (
                   <button key={sp} type="button" onClick={() => { setOrukoMode(false); setQuery(sp); onExecuteSearch(sp); }} style={{ padding: '3px 10px', borderRadius: '999px', background: 'rgba(212, 175, 55, 0.2)', border: '1px solid #fbbf24', color: '#fef08a', fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer' }}>
-                    ⚡ Explore {sp} →
+                    Explore {sp} →
                   </button>
                 ))}
               </div>
